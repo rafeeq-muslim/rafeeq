@@ -5,7 +5,8 @@
   "title": {
     "ar": "الرسل واليوم الآخر",
     "en": "The Messengers and the Last Day",
-    "tl": "Ang mga Sugo at ang Huling Araw"
+    "tl": "Ang mga Sugo at ang Huling Araw",
+    "ur": "رسول اور آخرت کا دن"
   },
   "source": {
     "site_section": "أتعرف على أركان الإيمان › الركن الرابع والخامس (tab6_4, tab6_5)",
@@ -17,7 +18,8 @@
   "review_status": {
     "ar": "in_review",
     "en": "in_review",
-    "tl": "in_review"
+    "tl": "in_review",
+    "ur": "in_review"
   },
   "cards": [
     {
@@ -26,7 +28,8 @@
       "text": {
         "ar": "الركن الرابع: الإيمانُ بالرسل\nقال تعالى:",
         "en": "Fourth Pillar: Belief in the Messengers\nAllah Almighty says:",
-        "tl": "Ang Pang-apat na Haligi\nAng Paniniwala sa mga Sugo\nSinabi ng Allah:"
+        "tl": "Ang Pang-apat na Haligi\nAng Paniniwala sa mga Sugo\nSinabi ng Allah:",
+        "ur": "چوتھا رکن: رسولوں پر ایمان لانا\nاللہ تعالیٰ نے فرمایا:"
       },
       "image_url": null,
       "quran": {
@@ -55,6 +58,13 @@
               11
             ],
             "translation": "At katiyakan, Aming ipinadala sa bawa’t pamayanan ang isang sugo [na nag-aanyaya]: “Sambahin ang Allah [tanging Siya], at iwasan ang [pagsamba sa] mga huwad na diyos.”"
+          },
+          "ur": {
+            "words": [
+              1,
+              11
+            ],
+            "translation": "ہم نے ہر امت میں رسول بھیجا کہ (لوگو!) صرف اللہ کی عبادت کرو اور اس کے سوا تمام معبودوں سے بچو"
           }
         }
       },
@@ -66,7 +76,8 @@
       "text": {
         "ar": "التصديق الجازم بأن الله تعالى بعث في كل أمةٍ رسولاً يدعوهم إلى عبادة الله وحده لا شريك له، والكفر بما يُعبد من دونه تعالى.",
         "en": "We firmly believe that Allah sent a messenger to every nation to call them to worshiping Allah alone without associating any partners with Him, and disbelieving in any deity that is worshiped other than Him.",
-        "tl": "Ito ay ang matibay na paniniwala na ang Allah ay nagpadala sa bawat sambayanan ng Sugo na nag-aanyaya sa pagsamba lamang sa Allah at pagtakwil ng pagsamba sa iba."
+        "tl": "Ito ay ang matibay na paniniwala na ang Allah ay nagpadala sa bawat sambayanan ng Sugo na nag-aanyaya sa pagsamba lamang sa Allah at pagtakwil ng pagsamba sa iba.",
+        "ur": "رسولوں پر ایمان کا مطلب ہے اس بات کی پختہ تصدیق کہ اللہ نے ہر امت کے اندر ایک رسول بھیجا ہے، تاکہ وہ لوگوں کو صرف ایک اللہ کی عبادت کرنے کی طرف بلائیں اور اللہ کے علاوہ جن باطل معبودوں کی پوجا کی جاتی ہے ان کے انکار کرنے کی دعوت دیں۔"
       },
       "image_url": null,
       "quran": null,
@@ -78,7 +89,8 @@
       "text": {
         "ar": "وأَنَّ جميعهم بشرٌ رجالٌ عبيدٌ لله، وأنَّهم صادقون مصدَّقون، أتقياء أمناء، هداة مهتدون، أيَّدهم الله بالمعجزات الدالة على صدقهم، وأنهم بلَّغوا جميع ما أرسلهم الله به، وأنهم جميعًا كانوا على الحق المبين، والهُدى المستبين.",
         "en": "We believe that all the messengers were humans, men, servants of Allah, honest and trusted, pious, guides and guided, and that Allah supported them with miracles that prove their truthfulness. We believe that they conveyed all that Allah sent them with, and that they were all upon the evident truth and guidance.",
-        "tl": "Ang paniniwala na silang lahat ay mga tao lamang na tagapaglingkod ng Allah, sila ay makatotohanan at pinatotohanan, mga mabubuting mga tao at matitino, mga mararangal at dalisay, mga matakutin sa Allah at mapagkakatiwalaan. Mga nag-gagabay at ginabayan, sila ay pinagkalooban ng mga himala ng Allah bilang patunay na sila ay mga tunay na sugo. Kanilang ipinaabot kung ano ang iniutos ng Allah sa kanila, lahat sila ay nasa matuwid na landas at malinaw na katotohanan."
+        "tl": "Ang paniniwala na silang lahat ay mga tao lamang na tagapaglingkod ng Allah, sila ay makatotohanan at pinatotohanan, mga mabubuting mga tao at matitino, mga mararangal at dalisay, mga matakutin sa Allah at mapagkakatiwalaan. Mga nag-gagabay at ginabayan, sila ay pinagkalooban ng mga himala ng Allah bilang patunay na sila ay mga tunay na sugo. Kanilang ipinaabot kung ano ang iniutos ng Allah sa kanila, lahat sila ay nasa matuwid na landas at malinaw na katotohanan.",
+        "ur": "یہ سارے نبی، انسان، مرد اور اللہ کے بندے تھے، سچ بولتے تھے، لوگ انھیں سچا مانتے تھے، متقی تھے، امانت دار تھے، خود اللہ کی راہ پر چلتے تھے اور لوگوں کو اللہ کی راہ کی جانب بلاتے تھے، اللہ نے انھیں کچھ معجزے عطا کیے تھے، جو ان کی سچائی پر دلالت کرتے تھے، انھوں نے اللہ کے پیغام کو ہوبہو پہنچا دیا، یہ سارے انبیاء واضح حق اور روشن ہدایت پر گامزن تھے۔"
       },
       "image_url": null,
       "quran": null,
@@ -90,7 +102,8 @@
       "text": {
         "ar": "وقد اتفقت دعوتهم من أولهم إلى آخرهم في أصل الدين، وهو توحيد الله عزَّ وجلَّ في العبادة وعدم الإشراك به.",
         "en": "Their messages from the first to the last of them shared the same principle of religion, which is to worship Allah alone without associating any partners with Him.",
-        "tl": "Katotohanang nagkaisa ang paanyaya ng naunang mga Sugo at ang mga nahuli sa pagpapatupad ng pundasyon ng pananampalataya, na kung saan ito ang paanyaya sa kaisahan ng Allah, sa pagsamba, at paglayo sa gawaing pagtatambal sa Kanya."
+        "tl": "Katotohanang nagkaisa ang paanyaya ng naunang mga Sugo at ang mga nahuli sa pagpapatupad ng pundasyon ng pananampalataya, na kung saan ito ang paanyaya sa kaisahan ng Allah, sa pagsamba, at paglayo sa gawaing pagtatambal sa Kanya.",
+        "ur": "شروع سے آخر تک تمام رسولوں کی دعوت بنیادی طور پر ایک تھی، ان کی اصل دعوت تھی صرف ایک اللہ کی عبادت کرنا اور کسی کو اس کا شریک نہ بنانا۔"
       },
       "image_url": null,
       "quran": null,
@@ -102,7 +115,8 @@
       "text": {
         "ar": "الركن الخامس :الإيمانُ باليوم الآخر\nقال تعالى:",
         "en": "Fifth Pillar: Belief in the Day of Judgment.\nAllah Almighty says:",
-        "tl": "Ang Panglimang Haligi\nAng Paniniwala sa Araw ng Paghuhukom.\nSinabi ng Allah:"
+        "tl": "Ang Panglimang Haligi\nAng Paniniwala sa Araw ng Paghuhukom.\nSinabi ng Allah:",
+        "ur": "پانچواں رکن: یومِ آخرت پر ایمان\nاللہ تعالیٰ نے فرمایا:"
       },
       "image_url": null,
       "quran": {
@@ -120,7 +134,8 @@
       "text": {
         "ar": "التصديقُ الجازم بكلِّ ما يتعلق باليوم الآخر، مما أخبر به ربنا عز وجل في كتابه الكريم أو حدثنا عنه نبينا محمد ﷺ، كوفاة الإنسان والبعث والنشور والشفاعة والميزان والحساب والجنة والنار، وغير ذلك مما يتعلق باليوم الآخر.",
         "en": "The firm belief in all the details related to the Day of Judgment which our Lord mentions in the Qur'an or Prophet Muhammad (pbuh) related to us, like the death of humans, resurrection, intercession, the Scale (weighing of deeds), reckoning, Paradise, Hell, etc.",
-        "tl": "Ito ay ang paniniwala sa lahat ng bagay na may kaugnay sa huling araw na ibinalita sa atin ng Allah sa Kanyang banal na aklat at sinabi sa atin ng Propeta Muhammad ﷺ tulad ng kamatayan ng isang tao, biyaya at kaparusahan sa libingan, ang pagbangon muli, ang pagtitipon ng buong sangkatauhan, ang timbangan, ang paglilitis, ang Paraiso, ang Impiyerno at iba pang mga pangyayari sa Araw ng Paghuhukom."
+        "tl": "Ito ay ang paniniwala sa lahat ng bagay na may kaugnay sa huling araw na ibinalita sa atin ng Allah sa Kanyang banal na aklat at sinabi sa atin ng Propeta Muhammad ﷺ tulad ng kamatayan ng isang tao, biyaya at kaparusahan sa libingan, ang pagbangon muli, ang pagtitipon ng buong sangkatauhan, ang timbangan, ang paglilitis, ang Paraiso, ang Impiyerno at iba pang mga pangyayari sa Araw ng Paghuhukom.",
+        "ur": "یوم آخرت پر ایمان کا مطلب ہے آخرت کے دن سے تعلق رکھنے والی ان تمام باتوں کی پختہ تصدیق جن کے بارے میں اللہ تعالیٰ نے اپنی کتاب میں معلومات فراہم کی ہیں یا ہمارے نبی محمد صلی اللہ علیہ و سلم نے ہمیں بتایا ہے۔ جیسے انسان کی موت، قیامت کے دن دوبارہ اٹھایا جانا، میدان حشر میں جمع کیا جانا، شفاعت، میزان، حساب و کتاب اور جنت و جہنم، نیز ہر وہ چیز جس کا تعلق یوم آخرت سے ہو۔"
       },
       "image_url": null,
       "quran": null,
@@ -133,12 +148,14 @@
       "text": {
         "ar": "يعرف أن الله بعث في كل أمة رسولًا يدعو إلى عبادة الله وحده",
         "en": "Knows that Allah sent a messenger to every nation calling to worship Allah alone",
-        "tl": "Alam na nagpadala ang Allah sa bawat sambayanan ng Sugo na nag-aanyaya sa pagsamba sa Allah lamang"
+        "tl": "Alam na nagpadala ang Allah sa bawat sambayanan ng Sugo na nag-aanyaya sa pagsamba sa Allah lamang",
+        "ur": "جانتا ہے کہ اللہ نے ہر امت میں ایک رسول بھیجا جو صرف اللہ کی عبادت کی دعوت دیتا تھا"
       },
       "label": {
         "ar": "في كل أمة رسول",
         "en": "A messenger to every nation",
-        "tl": "Isang sugo sa bawat bansa"
+        "tl": "Isang sugo sa bawat bansa",
+        "ur": "ہر امت میں ایک رسول"
       },
       "cards": [
         "u4-l3-c2",
@@ -151,12 +168,14 @@
       "text": {
         "ar": "يعرف صفات الرسل كما في الدرس",
         "en": "Knows the qualities of the messengers given in the lesson",
-        "tl": "Alam ang mga katangian ng mga sugo ayon sa aralin"
+        "tl": "Alam ang mga katangian ng mga sugo ayon sa aralin",
+        "ur": "سبق کے مطابق رسولوں کے اوصاف جانتا ہے"
       },
       "label": {
         "ar": "صفات الرسل",
         "en": "Qualities of the messengers",
-        "tl": "Mga katangian ng mga sugo"
+        "tl": "Mga katangian ng mga sugo",
+        "ur": "رسولوں کے اوصاف"
       },
       "cards": [
         "u4-l3-c3"
@@ -168,12 +187,14 @@
       "text": {
         "ar": "يعرف أن دعوة الرسل كلهم واحدة في أصل الدين",
         "en": "Knows that all the messengers called to the same principle of religion",
-        "tl": "Alam na iisa ang paanyaya ng lahat ng mga sugo sa pundasyon ng pananampalataya"
+        "tl": "Alam na iisa ang paanyaya ng lahat ng mga sugo sa pundasyon ng pananampalataya",
+        "ur": "جانتا ہے کہ تمام رسولوں کی دعوت دین کی بنیاد میں ایک تھی"
       },
       "label": {
         "ar": "دعوة الرسل واحدة",
         "en": "The messengers’ one message",
-        "tl": "Iisang mensahe ng mga sugo"
+        "tl": "Iisang mensahe ng mga sugo",
+        "ur": "رسولوں کی دعوت ایک"
       },
       "cards": [
         "u4-l3-c4"
@@ -185,12 +206,14 @@
       "text": {
         "ar": "يذكر أمثلة مما يشمله الإيمان باليوم الآخر",
         "en": "Gives examples of what belief in the Last Day includes",
-        "tl": "Nakapagbibigay ng mga halimbawa ng kasama sa paniniwala sa Huling Araw"
+        "tl": "Nakapagbibigay ng mga halimbawa ng kasama sa paniniwala sa Huling Araw",
+        "ur": "یوم آخرت پر ایمان میں شامل باتوں کی مثالیں دیتا ہے"
       },
       "label": {
         "ar": "الإيمان باليوم الآخر",
         "en": "Belief in the Last Day",
-        "tl": "Ang paniniwala sa Huling Araw"
+        "tl": "Ang paniniwala sa Huling Araw",
+        "ur": "یوم آخرت پر ایمان"
       },
       "cards": [
         "u4-l3-c6",
@@ -216,7 +239,8 @@
       "prompt": {
         "ar": "صِل كل عبارة بما يتمّ معناها",
         "en": "Match each statement with what completes its meaning",
-        "tl": "Itugma ang bawat pahayag sa kukumpleto ng kahulugan nito"
+        "tl": "Itugma ang bawat pahayag sa kukumpleto ng kahulugan nito",
+        "ur": "ہر جملے کو اس حصے سے ملائیں جو اس کا مطلب پورا کرے"
       },
       "left": [
         {
@@ -224,7 +248,8 @@
           "text": {
             "ar": "بعث الله في كل أمة",
             "en": "Allah sent to every nation",
-            "tl": "Nagpadala ang Allah sa bawat sambayanan"
+            "tl": "Nagpadala ang Allah sa bawat sambayanan",
+            "ur": "اللہ نے ہر امت میں بھیجا"
           }
         },
         {
@@ -232,7 +257,8 @@
           "text": {
             "ar": "أيّد الله الرسل",
             "en": "Allah supported the messengers",
-            "tl": "Pinagkalooban ng Allah ang mga sugo"
+            "tl": "Pinagkalooban ng Allah ang mga sugo",
+            "ur": "اللہ نے رسولوں کی تائید کی"
           }
         },
         {
@@ -240,7 +266,8 @@
           "text": {
             "ar": "اتفقت دعوة الرسل من أولهم إلى آخرهم",
             "en": "The call of the messengers, from the first to the last",
-            "tl": "Ang paanyaya ng mga naunang Sugo at ng mga nahuli"
+            "tl": "Ang paanyaya ng mga naunang Sugo at ng mga nahuli",
+            "ur": "شروع سے آخر تک تمام رسولوں کی دعوت"
           }
         }
       ],
@@ -250,7 +277,8 @@
           "text": {
             "ar": "في أصل الدين: توحيد الله في العبادة",
             "en": "shared one principle: worshipping Allah alone",
-            "tl": "ay nagkaisa sa pundasyon: ang kaisahan ng Allah sa pagsamba"
+            "tl": "ay nagkaisa sa pundasyon: ang kaisahan ng Allah sa pagsamba",
+            "ur": "دین کی بنیاد میں ایک تھی: صرف ایک اللہ کی عبادت"
           }
         },
         {
@@ -258,7 +286,8 @@
           "text": {
             "ar": "رسولًا يدعوهم إلى عبادة الله وحده",
             "en": "a messenger to call them to worship Allah alone",
-            "tl": "ng Sugo na nag-aanyaya sa pagsamba lamang sa Allah"
+            "tl": "ng Sugo na nag-aanyaya sa pagsamba lamang sa Allah",
+            "ur": "ایک رسول جو انہیں صرف اللہ کی عبادت کی طرف بلائے"
           }
         },
         {
@@ -266,7 +295,8 @@
           "text": {
             "ar": "بالمعجزات الدالة على صدقهم",
             "en": "with miracles that prove their truthfulness",
-            "tl": "ng mga himala bilang patunay na sila ay tunay na sugo"
+            "tl": "ng mga himala bilang patunay na sila ay tunay na sugo",
+            "ur": "ایسے معجزوں سے جو ان کی سچائی پر دلالت کرتے تھے"
           }
         }
       ],
@@ -298,7 +328,8 @@
       "prompt": {
         "ar": "إلى ماذا دعا كل رسول أمته؟",
         "en": "What did every messenger call his nation to?",
-        "tl": "Saan nag-anyaya ang bawat sugo sa kanyang sambayanan?"
+        "tl": "Saan nag-anyaya ang bawat sugo sa kanyang sambayanan?",
+        "ur": "ہر رسول نے اپنی امت کو کس چیز کی دعوت دی؟"
       },
       "options": [
         {
@@ -306,7 +337,8 @@
           "text": {
             "ar": "إلى أصل دين يختلف من رسول إلى آخر",
             "en": "To a principle of religion that differed from one messenger to another",
-            "tl": "Sa pundasyon ng pananampalataya na iba-iba sa bawat sugo"
+            "tl": "Sa pundasyon ng pananampalataya na iba-iba sa bawat sugo",
+            "ur": "دین کی ایسی بنیاد کی جو ہر رسول کے ساتھ بدلتی رہی"
           }
         },
         {
@@ -314,7 +346,8 @@
           "text": {
             "ar": "إلى عبادة الله وحده لا شريك له، والكفر بما يُعبد من دونه",
             "en": "To worship Allah alone, and to reject anything worshiped other than Him",
-            "tl": "Sa pagsamba lamang sa Allah at pagtakwil ng pagsamba sa iba"
+            "tl": "Sa pagsamba lamang sa Allah at pagtakwil ng pagsamba sa iba",
+            "ur": "صرف ایک اللہ کی عبادت کی، جس کا کوئی شریک نہیں، اور اس کے سوا پوجے جانے والوں کے انکار کی"
           }
         },
         {
@@ -322,7 +355,8 @@
           "text": {
             "ar": "إلى عبادة الملائكة",
             "en": "To worship the angels",
-            "tl": "Sa pagsamba sa mga anghel"
+            "tl": "Sa pagsamba sa mga anghel",
+            "ur": "فرشتوں کی عبادت کی"
           }
         }
       ],
@@ -340,7 +374,8 @@
       "prompt": {
         "ar": "الرسل جميعهم:",
         "en": "All the messengers were:",
-        "tl": "Ang lahat ng mga sugo ay:"
+        "tl": "Ang lahat ng mga sugo ay:",
+        "ur": "سارے رسول:"
       },
       "options": [
         {
@@ -348,7 +383,8 @@
           "text": {
             "ar": "ليسوا من البشر",
             "en": "not human beings",
-            "tl": "hindi mga tao"
+            "tl": "hindi mga tao",
+            "ur": "انسان نہیں تھے"
           }
         },
         {
@@ -356,7 +392,8 @@
           "text": {
             "ar": "ملائكة في صورة بشر",
             "en": "Angels in human form",
-            "tl": "Mga anghel na nasa anyong tao"
+            "tl": "Mga anghel na nasa anyong tao",
+            "ur": "انسانی شکل میں فرشتے تھے"
           }
         },
         {
@@ -364,7 +401,8 @@
           "text": {
             "ar": "بشر عبيد لله، صادقون مصدَّقون",
             "en": "humans, servants of Allah, honest and trusted",
-            "tl": "mga tao lamang na tagapaglingkod ng Allah, makatotohanan at pinatotohanan"
+            "tl": "mga tao lamang na tagapaglingkod ng Allah, makatotohanan at pinatotohanan",
+            "ur": "انسان اور اللہ کے بندے تھے، سچے تھے اور لوگ انہیں سچا مانتے تھے"
           }
         }
       ],
@@ -382,7 +420,8 @@
       "prompt": {
         "ar": "هل بلّغ الرسل جميع ما أرسلهم الله به؟",
         "en": "Did the messengers convey all that Allah sent them with?",
-        "tl": "Ipinaabot ba ng mga sugo ang lahat ng iniutos ng Allah sa kanila?"
+        "tl": "Ipinaabot ba ng mga sugo ang lahat ng iniutos ng Allah sa kanila?",
+        "ur": "کیا رسولوں نے اللہ کا پورا پیغام پہنچا دیا؟"
       },
       "options": [
         {
@@ -390,7 +429,8 @@
           "text": {
             "ar": "نعم، بلّغوه جميعًا",
             "en": "Yes, they conveyed all of it",
-            "tl": "Oo, ipinaabot nila ang lahat ng ito"
+            "tl": "Oo, ipinaabot nila ang lahat ng ito",
+            "ur": "ہاں، پورا پیغام ہوبہو پہنچا دیا"
           }
         },
         {
@@ -398,7 +438,8 @@
           "text": {
             "ar": "بلّغوا بعضه وكتموا بعضه",
             "en": "They conveyed some of it and hid some",
-            "tl": "Ipinaabot nila ang ilan at itinago ang iba"
+            "tl": "Ipinaabot nila ang ilan at itinago ang iba",
+            "ur": "کچھ پہنچایا اور کچھ چھپا لیا"
           }
         },
         {
@@ -406,7 +447,8 @@
           "text": {
             "ar": "لم يبلّغوا شيئًا",
             "en": "They conveyed nothing",
-            "tl": "Wala silang ipinarating"
+            "tl": "Wala silang ipinarating",
+            "ur": "کچھ نہیں پہنچایا"
           }
         }
       ],
@@ -424,7 +466,8 @@
       "prompt": {
         "ar": "ما أصل الدين الذي اتفقت عليه دعوة الرسل؟",
         "en": "What is the principle of religion that all the messengers called to?",
-        "tl": "Ano ang pundasyon ng pananampalataya na ipinanawagan ng lahat ng mga sugo?"
+        "tl": "Ano ang pundasyon ng pananampalataya na ipinanawagan ng lahat ng mga sugo?",
+        "ur": "تمام رسولوں کی دعوت دین کی کس بنیاد پر ایک تھی؟"
       },
       "options": [
         {
@@ -432,7 +475,8 @@
           "text": {
             "ar": "اختلفت دعوتهم في أصل الدين",
             "en": "They differed on the principle of religion",
-            "tl": "Nagkaiba-iba sila sa pundasyon ng pananampalataya"
+            "tl": "Nagkaiba-iba sila sa pundasyon ng pananampalataya",
+            "ur": "دین کی بنیاد میں ان کی دعوت الگ الگ تھی"
           }
         },
         {
@@ -440,7 +484,8 @@
           "text": {
             "ar": "توحيد الله في العبادة وعدم الإشراك به",
             "en": "Worshipping Allah alone without associating partners with Him",
-            "tl": "Ang kaisahan ng Allah sa pagsamba at paglayo sa pagtatambal sa Kanya"
+            "tl": "Ang kaisahan ng Allah sa pagsamba at paglayo sa pagtatambal sa Kanya",
+            "ur": "صرف ایک اللہ کی عبادت کرنا اور کسی کو اس کا شریک نہ بنانا"
           }
         },
         {
@@ -448,7 +493,8 @@
           "text": {
             "ar": "كثرة العبادات دون توحيد",
             "en": "Many acts of worship without tawhid",
-            "tl": "Maraming pagsamba nang walang tawhid"
+            "tl": "Maraming pagsamba nang walang tawhid",
+            "ur": "توحید کے بغیر زیادہ عبادتیں"
           }
         }
       ],
@@ -467,7 +513,8 @@
       "prompt": {
         "ar": "مما يتعلق باليوم الآخر:",
         "en": "Among the things related to the Last Day:",
-        "tl": "Kabilang sa mga may kaugnayan sa Huling Araw:"
+        "tl": "Kabilang sa mga may kaugnayan sa Huling Araw:",
+        "ur": "یوم آخرت سے تعلق رکھنے والی باتوں میں سے:"
       },
       "options": [
         {
@@ -475,7 +522,8 @@
           "text": {
             "ar": "بعث رسول إلى كل أمة",
             "en": "Sending a messenger to every nation",
-            "tl": "Ang pagpapadala ng Sugo sa bawat sambayanan"
+            "tl": "Ang pagpapadala ng Sugo sa bawat sambayanan",
+            "ur": "ہر امت کی طرف رسول بھیجنا"
           }
         },
         {
@@ -483,7 +531,8 @@
           "text": {
             "ar": "الأعمال اليومية في الدنيا",
             "en": "Daily work in this world",
-            "tl": "Ang pang-araw-araw na gawain sa mundong ito"
+            "tl": "Ang pang-araw-araw na gawain sa mundong ito",
+            "ur": "دنیا کے روزمرہ کام"
           }
         },
         {
@@ -491,7 +540,8 @@
           "text": {
             "ar": "البعث والميزان والحساب والجنة والنار",
             "en": "Resurrection, the Scale, reckoning, Paradise and Hell",
-            "tl": "Ang pagbangon muli, ang timbangan, ang paglilitis, ang Paraiso at ang Impiyerno"
+            "tl": "Ang pagbangon muli, ang timbangan, ang paglilitis, ang Paraiso at ang Impiyerno",
+            "ur": "دوبارہ اٹھایا جانا، میزان، حساب و کتاب اور جنت و جہنم"
           }
         }
       ],
@@ -509,7 +559,8 @@
       "prompt": {
         "ar": "الإيمان باليوم الآخر هو التصديق الجازم بكل ما يتعلق به مما:",
         "en": "Belief in the Last Day is firm belief in everything about it that:",
-        "tl": "Ang paniniwala sa Huling Araw ay paniniwala sa lahat ng tungkol dito na:"
+        "tl": "Ang paniniwala sa Huling Araw ay paniniwala sa lahat ng tungkol dito na:",
+        "ur": "یوم آخرت پر ایمان اس سے تعلق رکھنے والی ان تمام باتوں کی پختہ تصدیق ہے:"
       },
       "options": [
         {
@@ -517,7 +568,8 @@
           "text": {
             "ar": "أخبر به ربنا في كتابه، أو حدّثنا عنه نبينا محمد ﷺ",
             "en": "our Lord mentions in the Qur’an or Prophet Muhammad told us",
-            "tl": "ibinalita sa atin ng Allah sa Kanyang aklat at sinabi sa atin ng Propeta Muhammad ﷺ"
+            "tl": "ibinalita sa atin ng Allah sa Kanyang aklat at sinabi sa atin ng Propeta Muhammad ﷺ",
+            "ur": "جن کے بارے میں اللہ نے اپنی کتاب میں بتایا ہے یا ہمارے نبی محمد ﷺ نے ہمیں بتایا ہے"
           }
         },
         {
@@ -525,7 +577,8 @@
           "text": {
             "ar": "لم يخبر به الله ولا رسوله",
             "en": "neither Allah nor His Messenger told us",
-            "tl": "hindi ibinalita ng Allah o ng Kanyang Sugo"
+            "tl": "hindi ibinalita ng Allah o ng Kanyang Sugo",
+            "ur": "جن کے بارے میں نہ اللہ نے بتایا نہ اس کے رسول نے"
           }
         },
         {
@@ -533,7 +586,8 @@
           "text": {
             "ar": "اتفق عليه الناس",
             "en": "Whatever people agreed on",
-            "tl": "Anumang napagkasunduan ng mga tao"
+            "tl": "Anumang napagkasunduan ng mga tao",
+            "ur": "جن پر لوگ متفق ہو جائیں"
           }
         }
       ],
@@ -541,5 +595,21 @@
     }
   ],
   "dropped": [],
-  "notes": "Pillars 4 and 5. The Filipino list of Last-Day matters adds items not in the Arabic (blessing and punishment in the grave, the gathering); exercises use only items present in all three languages."
+  "notes": "Pillars 4 and 5. The Filipino list of Last-Day matters adds items not in the Arabic (blessing and punishment in the grave, the gathering); exercises use only items present in all three languages.",
+  "edited": [
+    {
+      "card": "u4-l3-c3",
+      "lang": "ur",
+      "from": "لوگوں کی اللہ کی راہ",
+      "to": "لوگوں کو اللہ کی راہ",
+      "why": "typing slip in the Urdu edition corrected (letters only)"
+    },
+    {
+      "card": "u4-l3-c3",
+      "lang": "ur",
+      "from": "ہدایت پر مطلب رواں دواں تھے۔ گامزن تھے۔",
+      "to": "ہدایت پر گامزن تھے۔",
+      "why": "an editor's note left in the Urdu edition's text removed (two wordings of one phrase)"
+    }
+  ]
 }

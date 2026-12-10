@@ -5,7 +5,8 @@
   "title": {
     "ar": "سعادتي في ديني (2)",
     "en": "My Happiness in My Religion (2)",
-    "tl": "Ang Aking Kaligayahan sa Aking Relihiyon (2)"
+    "tl": "Ang Aking Kaligayahan sa Aking Relihiyon (2)",
+    "ur": "میری سعادت میرے دین میں ہے (2)"
   },
   "source": {
     "site_section": "سعادتي في ديني الإسلام (second half)",
@@ -17,7 +18,8 @@
   "review_status": {
     "ar": "in_review",
     "en": "in_review",
-    "tl": "in_review"
+    "tl": "in_review",
+    "ur": "in_review"
   },
   "cards": [
     {
@@ -26,7 +28,8 @@
       "text": {
         "ar": "تلك الحلاوة التي لا يمكن أن يصف لذتها إلا من ذاقها بفعل الطاعات واجتناب السيئات، لذلك يقول النبي محمد ﷺ: (ذاق طعم الإيمان من رضي بالله ربًا وبالإسلام دينًا وبمحمد رسولًا).",
         "en": "That is the sweetness whose delight cannot be described except by someone who tasted it by doing good deeds and shunning evil ones. The Prophet (pbuh) said: “He who is content with Allah as his Lord, has truly found the taste of faith, with Islam as his religion, and Muhammad as his Prophet.”",
-        "tl": "Ang tamis na iyon, na mailalarawan lamang ng taong nakatikim nito sa pamamagitan ng pagsunod at pag-iwas sa kasamaan, kaya’t sinabi ng Propeta Mohammad ﷺ: “Tunay na matitikman ang tamis ng pananampalataya ng sinumang nalugod sa Allah bilang kanyang Panginoon, ang Islam bilang kanyang relihiyon, at si Muhammad bilang kanyang sugo.”"
+        "tl": "Ang tamis na iyon, na mailalarawan lamang ng taong nakatikim nito sa pamamagitan ng pagsunod at pag-iwas sa kasamaan, kaya’t sinabi ng Propeta Mohammad ﷺ: “Tunay na matitikman ang tamis ng pananampalataya ng sinumang nalugod sa Allah bilang kanyang Panginoon, ang Islam bilang kanyang relihiyon, at si Muhammad bilang kanyang sugo.”",
+        "ur": "وہ چاشنی جسے وہی بیان کر سکتا ہے جو اس سے اطاعت گزاری میں منہمک ہوکر اور برائیوں سے بچ کر شاد کام ہوا ہو، یہی وجہ ہے کہ اللہ کے نبی صلی اللہ علیہ و سلم نے فرمایا ہے: «جس نے اللہ کو رب، اسلام کو دین اور محمد ﷺ کو اپنا رسول تسلیم کرلیا اس نے ایمان کی چاشنی پالی۔»"
       },
       "image_url": null,
       "quran": null,
@@ -38,7 +41,8 @@
       "text": {
         "ar": "نعم إذا استشعر الإنسان حضوره الدائم بين يدي خالقه، وعرفه بأسمائه وصفاته الحسنى، وعبده كأنه يراه، وأخلص في عبادته لله، ولم يرد بها غير الله جلَّ جلاله عاش الحياة الطيبة السعيدة في الدنيا وحسن العاقبة في الآخرة.",
         "en": "Verily, if a person is mindful that he is ever in the presence of His Creator, and he knows His Creator by knowing His Beautiful Names and Attributes, and He worships Him as if he sees Him, dedicating his worship sincerely to Allah and seeking by it none other than Him, he would live a happy and blissful life in this world and enjoy the best outcome in the Hereafter.",
-        "tl": "Oo, kung ang isang tao ay laging nararamdaman ang pag-iral ng kanyang Panginoon, nakilala Siya sa pamamagitan ng Kanyang mabubuting pangalan at katangian, sinamba Siya na para bang nakikita Siya at naging dalisay sa kanyang pagsamba sa Allah, at walang ibang hinangad kundi ang lugod ng Allah, tiyak na siya ay mamumuhay nang mabuti at masayang buhay sa mundong ito at mayroong mabuting kalalabasan sa hinaharap."
+        "tl": "Oo, kung ang isang tao ay laging nararamdaman ang pag-iral ng kanyang Panginoon, nakilala Siya sa pamamagitan ng Kanyang mabubuting pangalan at katangian, sinamba Siya na para bang nakikita Siya at naging dalisay sa kanyang pagsamba sa Allah, at walang ibang hinangad kundi ang lugod ng Allah, tiyak na siya ay mamumuhay nang mabuti at masayang buhay sa mundong ito at mayroong mabuting kalalabasan sa hinaharap.",
+        "ur": "سچ مچ جب انسان اپنے خالق کے سامنے ہمیشہ رہنے کا احساس اپنے دل میں رکھتا ہے، اسے اس کے اسماء و صفات کے ذریعے پہچانتا ہے، اس کی عبادت ایسے کرتا ہے جیسے اسے دیکھ رہا ہو، عبادت خالص اللہ کے لئے انجام دیتا ہے اور عبادت کے ذریعہ غیر اللہ سے کوئی بھی آرزو اور امید نہیں رکھتا ہے تو دنیا میں سعادت سے بھری ہوئی زندگی گزارتا ہے اور آخرت میں بہتر انجام کا حق دار بنتا ہے۔"
       },
       "image_url": null,
       "quran": null,
@@ -50,7 +54,8 @@
       "text": {
         "ar": "حتى المصائب التي تقع على المؤمن في الدنيا فإنَّ حرَّها يزول ببرد اليقين، والرضا بقدر الله تعالى، وحمده على كل أقداره خيرها وشرها، والرضا التام بها.",
         "en": "Even the calamities that befall a believer in the life of this world, their intensity is alleviated by the comfort of certitude and perfect contentment with Allah’s predestination and praising Him for all that He decrees.",
-        "tl": "Kahit na ang mga pagsubok at sakuna na sinapit ng isang mananampalataya sa mundong ito, ang init nito ay maaalis ng lamig ng katiyakan, nalulugod sya sa kapalaran at tadhana ng Allah, at pinuri at pinasalamatan ang Allah sa lahat ng mga tadhana sa kanya, mabuti man o masama."
+        "tl": "Kahit na ang mga pagsubok at sakuna na sinapit ng isang mananampalataya sa mundong ito, ang init nito ay maaalis ng lamig ng katiyakan, nalulugod sya sa kapalaran at tadhana ng Allah, at pinuri at pinasalamatan ang Allah sa lahat ng mga tadhana sa kanya, mabuti man o masama.",
+        "ur": "یہاں تک کہ وہ مصائب بھی جو مومن کو دنیا میں لاحق ہوتے ہیں، ان کی گرمی، یقین کی ٹھنڈک، اللہ کے فیصلے پر رضامندی اور ہر حال میں اس کی حمد و ثنا کی بنا پر زائل ہو جاتی ہے۔"
       },
       "image_url": null,
       "quran": null,
@@ -62,7 +67,8 @@
       "text": {
         "ar": "ومما ينبغي أن يحرص عليه المسلم لتزداد سعادته وطمأنينته كثرة ذكره لله تعالى، وتلاوته للقرآن الكريم، كما قال تعالى:",
         "en": "Among the deeds that the Muslim should maintain in order to add to his happiness and reassurance is to remember Allah often and to read the Noble Qur’an. Allah says:",
-        "tl": "Kabilang sa mga bagay na dapat maging masigasig ang isang Muslim upang madagdagan ang kanyang kaligayahan at kapanatagan ng sarili, ay ang madalas na pag-alaala sa Allah at pagbabasa sa banal na Qur’an, katulad ng sinabi ng Allah:"
+        "tl": "Kabilang sa mga bagay na dapat maging masigasig ang isang Muslim upang madagdagan ang kanyang kaligayahan at kapanatagan ng sarili, ay ang madalas na pag-alaala sa Allah at pagbabasa sa banal na Qur’an, katulad ng sinabi ng Allah:",
+        "ur": "خوشی اور اطمینان کے حصول کے لیے ایک مسلمان کو چاہیے کہ اللہ کے ذکر اور قرآن کی تلاوت میں زیادہ سے زیادہ مشغول رہے، اللہ تعالیٰ کا فرمان ہے:"
       },
       "image_url": null,
       "quran": {
@@ -80,7 +86,8 @@
       "text": {
         "ar": "وكلما زاد المسلم من ذكره لله وتلاوته للقرآن زاد ارتباطه بالله تعالى، وزكَّت نفسه وقوي إيمانه.",
         "en": "The more the Muslim remembers Allah and read s the Qur’an, the stronger his bond with Allah becomes; his heart becomes purified and his faith becomes stronger.",
-        "tl": "Kaya’t sa tuwing pinaparami ng isang muslim ang pag-alaala sa Allah at pagbabasa ng banal na Qur’an ay lalong tumitibay ang koneskyon niya sa Allah, at nagiging dalisay ang kanyang sarili at lumalakas ang kanyang pananampalataya."
+        "tl": "Kaya’t sa tuwing pinaparami ng isang muslim ang pag-alaala sa Allah at pagbabasa ng banal na Qur’an ay lalong tumitibay ang koneskyon niya sa Allah, at nagiging dalisay ang kanyang sarili at lumalakas ang kanyang pananampalataya.",
+        "ur": "مسلمان جتنا زیادہ اللہ کے ذکر اور قرآن کی تلاوت میں مشغول ہوتا جائے گا اللہ سے اس کے ربط اور اس کے نفس کی پاکی میں اتنا ہی اضافہ ہوتا جائے گا اور اس کا ایمان اتنا ہی مضبوط ہوتا جائے گا۔"
       },
       "image_url": null,
       "quran": null,
@@ -92,7 +99,8 @@
       "text": {
         "ar": "كذلك ينبغي على المسلم أن يحرص على تعلُّم أمور دينه من المصادر الصحيحة حتى يعبد الله تعالى على بصيرة، فقد قال النبي ﷺ: (طلب العلم فريضة على كل مسلم)، وأن يكون مستسلمًا منقادًا لأوامر الله تعالى الذي خلقه، سواء عرف الحكمة منها أو لم يعرف، فقد قال تعالى في كتابه الكريم:",
         "en": "The Muslim should also be keen on learning his religion from the correct reliable sources in order to worship Allah based on sure knowledge; the Prophet (pbuh) said: “Seeking knowledge is a duty upon every Muslim.” The Muslim should be submissive and yielding to the commands of Allah who created him, whether he knows the wisdom behind them or not; Allah (SWT) says:",
-        "tl": "Gayundin, dapat magsikap ang isang Muslim na alamin ang mga bagay ng kanyang relihiyon mula sa tamang mga mapagkukunan, upang sumamba sa Allah na may sapat na kaalaman at kaunawaan, tunay na sinabi ng Propeta ﷺ: “Ang pagsasaliksik ng kaalaman ay obligado sa bawat muslim.” Marapat lamang sa isang Muslim na tumalima at sumunod sa kautusan ng Allah na lumikha sa kanya, napag-alaman man ang karunungan nito o hindi, sinabi ng Allah sa maluwalhating Qur’an:"
+        "tl": "Gayundin, dapat magsikap ang isang Muslim na alamin ang mga bagay ng kanyang relihiyon mula sa tamang mga mapagkukunan, upang sumamba sa Allah na may sapat na kaalaman at kaunawaan, tunay na sinabi ng Propeta ﷺ: “Ang pagsasaliksik ng kaalaman ay obligado sa bawat muslim.” Marapat lamang sa isang Muslim na tumalima at sumunod sa kautusan ng Allah na lumikha sa kanya, napag-alaman man ang karunungan nito o hindi, sinabi ng Allah sa maluwalhating Qur’an:",
+        "ur": "اسی طرح ایک مسلمان کی کوشش یہ ہونی چاہیے کہ وہ اپنے دین کو اس کے صحیح مصادر سے سیکھنے کی کوشش کرے تاکہ اللہ کی عبادت بصیرت کے ساتھ کر سکے، اللہ کے نبی صلی اللہ علیہ و سلم نے فرمایا ہے: «علم حاصل کرنا ہر مسلمان پر فرض ہے۔» اسے چاہیے کہ اللہ کے اوامر کو جس نے اسے پیدا کیا ہے، بجا لائے، چاہے ان کی حکمت سے واقف ہو یا نہ ہو۔ کیوں کہ اللہ تعالیٰ نے اپنی کتاب میں فرمایا ہے:"
       },
       "image_url": null,
       "quran": {
@@ -110,7 +118,8 @@
       "text": {
         "ar": "وصلى الله وسلم على نبينا محمد وعلى آله وصحبه أجمعين.",
         "en": "May Allah’s peace and blessings be upon our Prophet Muhammad and upon his household and Companions!",
-        "tl": "‘’Ang mga pagpapala at kapayapaan ng Allah ay mapasa-kay Muhammad, sa kanyang pamilya at sa lahat ng kanyang kasamahan.‘’"
+        "tl": "‘’Ang mga pagpapala at kapayapaan ng Allah ay mapasa-kay Muhammad, sa kanyang pamilya at sa lahat ng kanyang kasamahan.‘’",
+        "ur": "وصلّى الله وسلّم على نبيّنا محمّدٍ وعلى آله وصحبه أجمعين۔"
       },
       "image_url": null,
       "quran": null,
@@ -123,12 +132,14 @@
       "text": {
         "ar": "يعرف أن مَن رضي بالله ربًا وبالإسلام دينًا وبمحمد ﷺ رسولًا ذاق طعم الإيمان",
         "en": "Knows that whoever is content with Allah as Lord, Islam as religion and Muhammad ﷺ as Messenger has tasted faith",
-        "tl": "Alam na matitikman ang tamis ng pananampalataya ng sinumang nalugod sa Allah bilang Panginoon, sa Islam bilang relihiyon, at kay Muhammad ﷺ bilang sugo"
+        "tl": "Alam na matitikman ang tamis ng pananampalataya ng sinumang nalugod sa Allah bilang Panginoon, sa Islam bilang relihiyon, at kay Muhammad ﷺ bilang sugo",
+        "ur": "جانتا ہے کہ جس نے اللہ کو رب، اسلام کو دین اور محمد ﷺ کو رسول تسلیم کر لیا اس نے ایمان کی چاشنی پا لی"
       },
       "label": {
         "ar": "طعم الإيمان",
         "en": "The sweetness of faith",
-        "tl": "Ang tamis ng pananampalataya"
+        "tl": "Ang tamis ng pananampalataya",
+        "ur": "ایمان کی چاشنی"
       },
       "cards": [
         "u6-l4-c1"
@@ -140,12 +151,14 @@
       "text": {
         "ar": "يعرف أن مَن عبد الله كأنه يراه وأخلص له عاش الحياة الطيبة",
         "en": "Knows that whoever worships Allah as if he sees Him, sincerely, lives a good life",
-        "tl": "Alam na ang sumasamba sa Allah na para bang nakikita Siya, nang taos-puso, ay mamumuhay nang mabuti"
+        "tl": "Alam na ang sumasamba sa Allah na para bang nakikita Siya, nang taos-puso, ay mamumuhay nang mabuti",
+        "ur": "جانتا ہے کہ جو اللہ کی عبادت ایسے کرے جیسے اسے دیکھ رہا ہو اور خالص اسی کے لیے کرے، وہ اچھی زندگی گزارتا ہے"
       },
       "label": {
         "ar": "الحياة الطيبة",
         "en": "The good life",
-        "tl": "Ang mabuting buhay"
+        "tl": "Ang mabuting buhay",
+        "ur": "اچھی زندگی"
       },
       "cards": [
         "u6-l4-c2"
@@ -157,12 +170,14 @@
       "text": {
         "ar": "يعرف أن حرّ المصائب يزول ببرد اليقين والرضا بقدر الله",
         "en": "Knows that the pain of calamities is eased by certainty and contentment with Allah’s decree",
-        "tl": "Alam na naiibsan ang init ng pagsubok sa lamig ng katiyakan at pagkalugod sa tadhana ng Allah"
+        "tl": "Alam na naiibsan ang init ng pagsubok sa lamig ng katiyakan at pagkalugod sa tadhana ng Allah",
+        "ur": "جانتا ہے کہ مصیبتوں کی گرمی یقین کی ٹھنڈک اور اللہ کے فیصلے پر رضامندی سے زائل ہو جاتی ہے"
       },
       "label": {
         "ar": "اليقين والرضا عند المصائب",
         "en": "Certainty and contentment in hardship",
-        "tl": "Ang katiyakan at pagtanggap sa panahon ng pagsubok"
+        "tl": "Ang katiyakan at pagtanggap sa panahon ng pagsubok",
+        "ur": "مصیبت میں یقین اور رضامندی"
       },
       "cards": [
         "u6-l4-c3"
@@ -174,12 +189,14 @@
       "text": {
         "ar": "يعرف ما يزيد سعادة المسلم: ذكر الله وتلاوة القرآن وتعلّم دينه من المصادر الصحيحة",
         "en": "Knows what adds to a Muslim’s happiness: remembering Allah, reading the Qur’an, and learning his religion from correct sources",
-        "tl": "Alam ang nagdaragdag sa kaligayahan ng Muslim: pag-alaala sa Allah, pagbasa ng Qur’an at pag-aaral ng relihiyon mula sa tamang mapagkukunan"
+        "tl": "Alam ang nagdaragdag sa kaligayahan ng Muslim: pag-alaala sa Allah, pagbasa ng Qur’an at pag-aaral ng relihiyon mula sa tamang mapagkukunan",
+        "ur": "جانتا ہے کہ مسلمان کی سعادت کس چیز سے بڑھتی ہے: اللہ کا ذکر، قرآن کی تلاوت اور صحیح مصادر سے دین سیکھنا"
       },
       "label": {
         "ar": "ما يزيد سعادة المسلم",
         "en": "What adds to a Muslim’s happiness",
-        "tl": "Ang nagdaragdag sa kaligayahan ng Muslim"
+        "tl": "Ang nagdaragdag sa kaligayahan ng Muslim",
+        "ur": "مسلمان کی سعادت کیا بڑھاتا ہے"
       },
       "cards": [
         "u6-l4-c4",
@@ -203,7 +220,8 @@
       "prompt": {
         "ar": "أكمل قول النبي ﷺ: «ذاق طعم الإيمان من رضي…»",
         "en": "Complete the Prophet’s saying (peace be upon him): “He has tasted the sweetness of faith who is pleased…”",
-        "tl": "Kumpletuhin ang sinabi ng Propeta: “Natikman ang tamis ng pananampalataya ng sinumang nalugod…”"
+        "tl": "Kumpletuhin ang sinabi ng Propeta: “Natikman ang tamis ng pananampalataya ng sinumang nalugod…”",
+        "ur": "نبی ﷺ کا فرمان مکمل کریں: «اس نے ایمان کی چاشنی پا لی جس نے تسلیم کر لیا…»"
       },
       "left": [
         {
@@ -211,7 +229,8 @@
           "text": {
             "ar": "بالله",
             "en": "Allah",
-            "tl": "Allah"
+            "tl": "Allah",
+            "ur": "اللہ کو"
           }
         },
         {
@@ -219,7 +238,8 @@
           "text": {
             "ar": "وبالإسلام",
             "en": "Islam",
-            "tl": "Islam"
+            "tl": "Islam",
+            "ur": "اسلام کو"
           }
         },
         {
@@ -227,7 +247,8 @@
           "text": {
             "ar": "وبمحمد ﷺ",
             "en": "Muhammad ﷺ",
-            "tl": "Muhammad ﷺ"
+            "tl": "Muhammad ﷺ",
+            "ur": "محمد ﷺ کو"
           }
         }
       ],
@@ -237,7 +258,8 @@
           "text": {
             "ar": "رسولًا",
             "en": "as his Prophet",
-            "tl": "bilang kanyang sugo"
+            "tl": "bilang kanyang sugo",
+            "ur": "اپنا رسول"
           }
         },
         {
@@ -245,7 +267,8 @@
           "text": {
             "ar": "ربًا",
             "en": "as his Lord",
-            "tl": "bilang kanyang Panginoon"
+            "tl": "bilang kanyang Panginoon",
+            "ur": "رب"
           }
         },
         {
@@ -253,7 +276,8 @@
           "text": {
             "ar": "دينًا",
             "en": "as his religion",
-            "tl": "bilang kanyang relihiyon"
+            "tl": "bilang kanyang relihiyon",
+            "ur": "دین"
           }
         }
       ],
@@ -284,7 +308,8 @@
       "prompt": {
         "ar": "ماذا يذوق مَن رضي بالله ربًا وبالإسلام دينًا وبمحمد ﷺ رسولًا؟",
         "en": "What does the one content with Allah as Lord, Islam as religion and Muhammad ﷺ as Prophet find?",
-        "tl": "Ano ang matitikman ng sinumang nalugod sa Allah bilang Panginoon, sa Islam bilang relihiyon at kay Muhammad ﷺ bilang sugo?"
+        "tl": "Ano ang matitikman ng sinumang nalugod sa Allah bilang Panginoon, sa Islam bilang relihiyon at kay Muhammad ﷺ bilang sugo?",
+        "ur": "جس نے اللہ کو رب، اسلام کو دین اور محمد ﷺ کو رسول تسلیم کر لیا، وہ کیا پاتا ہے؟"
       },
       "options": [
         {
@@ -292,7 +317,8 @@
           "text": {
             "ar": "حرّ المصائب",
             "en": "the pain of calamities",
-            "tl": "ang init ng mga pagsubok"
+            "tl": "ang init ng mga pagsubok",
+            "ur": "مصیبتوں کی گرمی"
           }
         },
         {
@@ -300,7 +326,8 @@
           "text": {
             "ar": "طعم الإيمان",
             "en": "the taste of faith",
-            "tl": "ang tamis ng pananampalataya"
+            "tl": "ang tamis ng pananampalataya",
+            "ur": "ایمان کی چاشنی"
           }
         },
         {
@@ -308,7 +335,8 @@
           "text": {
             "ar": "مرارة الحياة",
             "en": "The bitterness of life",
-            "tl": "Ang pait ng buhay"
+            "tl": "Ang pait ng buhay",
+            "ur": "زندگی کی کڑواہٹ"
           }
         }
       ],
@@ -326,7 +354,8 @@
       "prompt": {
         "ar": "مَن عبد الله كأنه يراه وأخلص له ولم يرد بعبادته غيره:",
         "en": "Whoever worships Allah as if he sees Him, sincerely, seeking none other than Him:",
-        "tl": "Sinuman ang sumamba sa Allah na para bang nakikita Siya, taos-puso at walang ibang hinangad:"
+        "tl": "Sinuman ang sumamba sa Allah na para bang nakikita Siya, taos-puso at walang ibang hinangad:",
+        "ur": "جو اللہ کی عبادت ایسے کرے جیسے اسے دیکھ رہا ہو، خالص اسی کے لیے، اور اس سے غیر اللہ سے کوئی امید نہ رکھے:"
       },
       "options": [
         {
@@ -334,7 +363,8 @@
           "text": {
             "ar": "عاش حياة شقية",
             "en": "lives a miserable life",
-            "tl": "mamumuhay nang miserable"
+            "tl": "mamumuhay nang miserable",
+            "ur": "وہ بدبختی کی زندگی گزارتا ہے"
           }
         },
         {
@@ -342,7 +372,8 @@
           "text": {
             "ar": "لا ينفعه ذلك في الآخرة",
             "en": "It does not help him in the Hereafter",
-            "tl": "Hindi ito makabubuti sa kanya sa Kabilang Buhay"
+            "tl": "Hindi ito makabubuti sa kanya sa Kabilang Buhay",
+            "ur": "آخرت میں اسے اس کا کوئی فائدہ نہیں"
           }
         },
         {
@@ -350,7 +381,8 @@
           "text": {
             "ar": "عاش الحياة الطيبة السعيدة في الدنيا، وحسن العاقبة في الآخرة",
             "en": "lives a happy, blissful life in this world and has the best outcome in the Hereafter",
-            "tl": "mamumuhay nang mabuti at masaya sa mundong ito at may mabuting kalalabasan sa hinaharap"
+            "tl": "mamumuhay nang mabuti at masaya sa mundong ito at may mabuting kalalabasan sa hinaharap",
+            "ur": "دنیا میں سعادت سے بھری زندگی گزارتا ہے، اور آخرت میں بہتر انجام کا حق دار بنتا ہے"
           }
         }
       ],
@@ -368,7 +400,8 @@
       "prompt": {
         "ar": "كيف يعبد المؤمن ربه؟",
         "en": "How does the believer worship his Lord?",
-        "tl": "Paano sumasamba ang mananampalataya sa kanyang Panginoon?"
+        "tl": "Paano sumasamba ang mananampalataya sa kanyang Panginoon?",
+        "ur": "مومن اپنے رب کی عبادت کیسے کرتا ہے؟"
       },
       "options": [
         {
@@ -376,7 +409,8 @@
           "text": {
             "ar": "كأنه يراه، مخلصًا له",
             "en": "as if he sees Him, sincerely",
-            "tl": "na para bang nakikita Siya, nang taos-puso"
+            "tl": "na para bang nakikita Siya, nang taos-puso",
+            "ur": "ایسے جیسے اسے دیکھ رہا ہو، خالص اسی کے لیے"
           }
         },
         {
@@ -384,7 +418,8 @@
           "text": {
             "ar": "يريد بعبادته غير الله",
             "en": "seeking someone other than Allah by it",
-            "tl": "na may ibang hinahangad bukod sa Allah"
+            "tl": "na may ibang hinahangad bukod sa Allah",
+            "ur": "عبادت سے غیر اللہ کو چاہتا ہے"
           }
         },
         {
@@ -392,7 +427,8 @@
           "text": {
             "ar": "ليراه الناس",
             "en": "So that people see him",
-            "tl": "Upang makita siya ng mga tao"
+            "tl": "Upang makita siya ng mga tao",
+            "ur": "تاکہ لوگ اسے دیکھیں"
           }
         }
       ],
@@ -410,7 +446,8 @@
       "prompt": {
         "ar": "بماذا يزول حرّ المصائب التي تقع على المؤمن؟",
         "en": "What eases the calamities that befall a believer?",
-        "tl": "Ano ang nag-aalis ng init ng mga pagsubok na sinasapit ng mananampalataya?"
+        "tl": "Ano ang nag-aalis ng init ng mga pagsubok na sinasapit ng mananampalataya?",
+        "ur": "مومن پر آنے والی مصیبتوں کی گرمی کس چیز سے زائل ہوتی ہے؟"
       },
       "options": [
         {
@@ -418,7 +455,8 @@
           "text": {
             "ar": "بالسخط على قدر الله",
             "en": "being angry at Allah’s decree",
-            "tl": "ang pagkagalit sa tadhana ng Allah"
+            "tl": "ang pagkagalit sa tadhana ng Allah",
+            "ur": "اللہ کے فیصلے پر ناراضی سے"
           }
         },
         {
@@ -426,7 +464,8 @@
           "text": {
             "ar": "ببرد اليقين، والرضا بقدر الله، وحمده على أقداره",
             "en": "certitude, contentment with Allah’s predestination, and praising Him for what He decrees",
-            "tl": "ang lamig ng katiyakan, pagkalugod sa tadhana ng Allah, at pagpuri sa Kanya"
+            "tl": "ang lamig ng katiyakan, pagkalugod sa tadhana ng Allah, at pagpuri sa Kanya",
+            "ur": "یقین کی ٹھنڈک، اللہ کے فیصلے پر رضامندی اور ہر حال میں اس کی حمد سے"
           }
         },
         {
@@ -434,7 +473,8 @@
           "text": {
             "ar": "بنسيان الله",
             "en": "By forgetting Allah",
-            "tl": "Sa paglimot kay Allah"
+            "tl": "Sa paglimot kay Allah",
+            "ur": "اللہ کو بھول جانے سے"
           }
         }
       ],
@@ -455,7 +495,8 @@
       "prompt": {
         "ar": "صِل كل عبارة بما يتمّ معناها",
         "en": "Match each statement with what completes its meaning",
-        "tl": "Itugma ang bawat pahayag sa kukumpleto ng kahulugan nito"
+        "tl": "Itugma ang bawat pahayag sa kukumpleto ng kahulugan nito",
+        "ur": "ہر جملے کو اس حصے سے ملائیں جو اس کا مطلب پورا کرے"
       },
       "left": [
         {
@@ -463,7 +504,8 @@
           "text": {
             "ar": "حرّ المصائب",
             "en": "The intensity of calamities",
-            "tl": "Ang init ng mga pagsubok"
+            "tl": "Ang init ng mga pagsubok",
+            "ur": "مصیبتوں کی گرمی"
           }
         },
         {
@@ -471,7 +513,8 @@
           "text": {
             "ar": "كثرة ذكر الله وتلاوة القرآن",
             "en": "Remembering Allah often and reading the Qur’an",
-            "tl": "Ang madalas na pag-alaala sa Allah at pagbasa ng Qur’an"
+            "tl": "Ang madalas na pag-alaala sa Allah at pagbasa ng Qur’an",
+            "ur": "اللہ کا زیادہ ذکر اور قرآن کی تلاوت"
           }
         },
         {
@@ -479,7 +522,8 @@
           "text": {
             "ar": "كلما زاد المسلم من ذكر الله",
             "en": "The more the Muslim remembers Allah",
-            "tl": "Sa tuwing pinaparami ng Muslim ang pag-alaala sa Allah"
+            "tl": "Sa tuwing pinaparami ng Muslim ang pag-alaala sa Allah",
+            "ur": "مسلمان جتنا زیادہ اللہ کا ذکر کرے"
           }
         }
       ],
@@ -489,7 +533,8 @@
           "text": {
             "ar": "تزداد بهما سعادة المسلم وطمأنينته",
             "en": "add to the Muslim’s happiness and reassurance",
-            "tl": "ay nagdaragdag sa kaligayahan at kapanatagan ng Muslim"
+            "tl": "ay nagdaragdag sa kaligayahan at kapanatagan ng Muslim",
+            "ur": "ان سے مسلمان کی خوشی اور اطمینان بڑھتا ہے"
           }
         },
         {
@@ -497,7 +542,8 @@
           "text": {
             "ar": "زاد ارتباطه بالله وقوي إيمانه",
             "en": "the stronger his bond with Allah and his faith",
-            "tl": "lalong tumitibay ang koneksyon niya sa Allah at ang kanyang pananampalataya"
+            "tl": "lalong tumitibay ang koneksyon niya sa Allah at ang kanyang pananampalataya",
+            "ur": "اتنا ہی اللہ سے اس کا تعلق بڑھتا ہے اور اس کا ایمان مضبوط ہوتا ہے"
           }
         },
         {
@@ -505,7 +551,8 @@
           "text": {
             "ar": "يزول ببرد اليقين والرضا بقدر الله",
             "en": "is eased by certitude and contentment with Allah’s decree",
-            "tl": "ay naaalis ng lamig ng katiyakan at pagkalugod sa tadhana ng Allah"
+            "tl": "ay naaalis ng lamig ng katiyakan at pagkalugod sa tadhana ng Allah",
+            "ur": "یقین کی ٹھنڈک اور اللہ کے فیصلے پر رضامندی سے زائل ہو جاتی ہے"
           }
         }
       ],
@@ -536,7 +583,8 @@
       "prompt": {
         "ar": "من أين يتعلّم المسلم أمور دينه؟",
         "en": "Where does the Muslim learn about his religion?",
-        "tl": "Saan natututo ang Muslim tungkol sa kanyang relihiyon?"
+        "tl": "Saan natututo ang Muslim tungkol sa kanyang relihiyon?",
+        "ur": "مسلمان اپنا دین کہاں سے سیکھتا ہے؟"
       },
       "options": [
         {
@@ -544,7 +592,8 @@
           "text": {
             "ar": "من المصادر الصحيحة",
             "en": "from the correct, reliable sources",
-            "tl": "mula sa tamang mga mapagkukunan"
+            "tl": "mula sa tamang mga mapagkukunan",
+            "ur": "صحیح مصادر سے"
           }
         },
         {
@@ -552,7 +601,8 @@
           "text": {
             "ar": "من أي مصدر كان",
             "en": "from any source at all",
-            "tl": "mula sa kahit anong mapagkukunan"
+            "tl": "mula sa kahit anong mapagkukunan",
+            "ur": "کسی بھی ذریعے سے"
           }
         },
         {
@@ -560,7 +610,8 @@
           "text": {
             "ar": "مما يتناقله الناس دون تحقّق",
             "en": "From whatever people pass around without checking",
-            "tl": "Mula sa anumang ipinapasa ng mga tao nang hindi sinusuri"
+            "tl": "Mula sa anumang ipinapasa ng mga tao nang hindi sinusuri",
+            "ur": "لوگوں کی پھیلائی ہوئی باتوں سے، بغیر تحقیق کے"
           }
         }
       ],
@@ -579,7 +630,8 @@
       "prompt": {
         "ar": "صِل كل عبارة بما يتمّ معناها",
         "en": "Match each statement with what completes its meaning",
-        "tl": "Itugma ang bawat pahayag sa kukumpleto ng kahulugan nito"
+        "tl": "Itugma ang bawat pahayag sa kukumpleto ng kahulugan nito",
+        "ur": "ہر جملے کو اس حصے سے ملائیں جو اس کا مطلب پورا کرے"
       },
       "left": [
         {
@@ -587,7 +639,8 @@
           "text": {
             "ar": "طلب العلم",
             "en": "Seeking knowledge",
-            "tl": "Ang pagsasaliksik ng kaalaman"
+            "tl": "Ang pagsasaliksik ng kaalaman",
+            "ur": "علم حاصل کرنا"
           }
         },
         {
@@ -595,7 +648,8 @@
           "text": {
             "ar": "المسلم مع أوامر الله",
             "en": "The Muslim, with Allah’s commands,",
-            "tl": "Ang Muslim, sa kautusan ng Allah,"
+            "tl": "Ang Muslim, sa kautusan ng Allah,",
+            "ur": "اللہ کے احکام کے ساتھ مسلمان"
           }
         },
         {
@@ -603,7 +657,8 @@
           "text": {
             "ar": "صلى الله وسلم",
             "en": "May Allah’s peace and blessings be",
-            "tl": "Ang mga pagpapala at kapayapaan ng Allah ay"
+            "tl": "Ang mga pagpapala at kapayapaan ng Allah ay",
+            "ur": "اللہ کی رحمت اور سلامتی ہو"
           }
         }
       ],
@@ -613,7 +668,8 @@
           "text": {
             "ar": "مستسلم منقاد لها، عرف الحكمة منها أو لم يعرف",
             "en": "is submissive and yielding, whether he knows the wisdom or not",
-            "tl": "ay tumatalima at sumusunod, napag-alaman man ang karunungan nito o hindi"
+            "tl": "ay tumatalima at sumusunod, napag-alaman man ang karunungan nito o hindi",
+            "ur": "انہیں بجا لاتا ہے، چاہے ان کی حکمت سے واقف ہو یا نہ ہو"
           }
         },
         {
@@ -621,7 +677,8 @@
           "text": {
             "ar": "على نبينا محمد وعلى آله وصحبه",
             "en": "upon our Prophet Muhammad, his household and Companions",
-            "tl": "mapasa-kay Muhammad, sa kanyang pamilya at sa lahat ng kanyang kasamahan"
+            "tl": "mapasa-kay Muhammad, sa kanyang pamilya at sa lahat ng kanyang kasamahan",
+            "ur": "ہمارے نبی محمد ﷺ پر، اور آپ کی آل اور صحابہ پر"
           }
         },
         {
@@ -629,7 +686,8 @@
           "text": {
             "ar": "فريضة على كل مسلم",
             "en": "is a duty upon every Muslim",
-            "tl": "ay obligado sa bawat Muslim"
+            "tl": "ay obligado sa bawat Muslim",
+            "ur": "ہر مسلمان پر فرض ہے"
           }
         }
       ],

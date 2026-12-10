@@ -5,7 +5,8 @@
   "title": {
     "ar": "أركان الإسلام الخمسة",
     "en": "The Five Pillars of Islam",
-    "tl": "Ang Limang Haligi ng Islam"
+    "tl": "Ang Limang Haligi ng Islam",
+    "ur": "اسلام کے پانچ ارکان"
   },
   "source": {
     "site_section": "أتعرف على أركان الإسلام (intro) + الركن الأول (review)",
@@ -17,7 +18,8 @@
   "review_status": {
     "ar": "in_review",
     "en": "in_review",
-    "tl": "in_review"
+    "tl": "in_review",
+    "ur": "in_review"
   },
   "cards": [
     {
@@ -26,7 +28,8 @@
       "text": {
         "ar": "قال ﷺ: (بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ، شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ، وَإِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَصَوْمِ رَمَضَانَ، وَحَجِّ البَيْتِ).",
         "en": "The Prophet (pbuh) said: “Islam is built on five (pillars): the testimony that there is no god except Allah and that Muhammad is the Messenger of Allah, establishing prayer, giving Zakat, fasting the month of Ramadan, and pilgrimage to the (Sacred) House.”",
-        "tl": "Sinabi ng Propeta Muhammad ﷺ: “Itinayo ang Islam sa limang haligi: 1) Pagsasaksi na walang ibang Diyos na karapat-dapat sambahin maliban sa Allah at si Muhamamad ay sugo ng Allah, 2) Pagtataguyod ng pagdarasal limang beses sa isang araw, 3) Pagbibigay ng Zakah (Obligadong kawang-gawa), 4) Pag-aayuno sa buwan ng Ramadhan, at 5) Pagsasagawa ng Hajj sa Makkah.”"
+        "tl": "Sinabi ng Propeta Muhammad ﷺ: “Itinayo ang Islam sa limang haligi: 1) Pagsasaksi na walang ibang Diyos na karapat-dapat sambahin maliban sa Allah at si Muhamamad ay sugo ng Allah, 2) Pagtataguyod ng pagdarasal limang beses sa isang araw, 3) Pagbibigay ng Zakah (Obligadong kawang-gawa), 4) Pag-aayuno sa buwan ng Ramadhan, at 5) Pagsasagawa ng Hajj sa Makkah.”",
+        "ur": "نبی اکرم ﷺ نے فرمایا ہے: «اسلام کی بنیاد پانچ ارکان پر رکھی گئی ہے، اس بات کی گواہی دینا کہ اللہ کے سوا کوئی معبود برحق نہیں ہے اور محمد (ﷺ) اللہ کے رسول ہیں، نماز قائم کرنا، زکاۃ دینا، رمضان کے روزے رکھنا اور بیت اللہ کا حج کرنا»۔"
       },
       "image_url": null,
       "quran": null,
@@ -38,7 +41,8 @@
       "text": {
         "ar": "أركان الإسلام عباداتٌ تلزم كل مسلم، ولا يصح إسلام الإنسان إلا باعتقاد وجوبها والإتيان بها جميعًا؛ لأنَّ الإسلامَ مبنيٌّ عليها، لذلك سُميت بأركانِ الإسلام.\nوهذه الأركان هي:",
         "en": "The pillars of Islam are the outward acts of worship that every Muslim must observe and believe in their obligation; otherwise, his belief is not valid, as Islam is built on them. That is why they are called the pillars of Islam.\nThese pillars are as follows:",
-        "tl": "Ang mga haligi ng Islam ay mga pagsamba na marapat gampanan ng bawat muslim. Hindi magiging wasto ang Islam ng isang tao kung hindi niya paniwalaan at itaguyod ang lahat ng mga haliging ito sapagka’t dito naitayo ang Islam, kaya’t tinawag itong mga haligi ng Islam.\nMaikling Pagpapaliwanag sa mga Haliging ito:"
+        "tl": "Ang mga haligi ng Islam ay mga pagsamba na marapat gampanan ng bawat muslim. Hindi magiging wasto ang Islam ng isang tao kung hindi niya paniwalaan at itaguyod ang lahat ng mga haliging ito sapagka’t dito naitayo ang Islam, kaya’t tinawag itong mga haligi ng Islam.\nMaikling Pagpapaliwanag sa mga Haliging ito:",
+        "ur": "ارکان اسلام ایسی عبادتیں ہیں جو ہر مسلمان پر لازم ہیں، ان کے وجوب کا عقیدہ رکھے اور ان پر عمل کیے بنا کسی انسان کا اسلام صحیح نہیں ہو سکتا، کیوںکہ اسلام کی عمارت انھیں ستونوں پر کھڑی ہے، اسی بنا پر انھیں ارکان اسلام کا نام بھی دیا گیا ہے۔\nیہ پانچ ارکان اس طرح ہیں:"
       },
       "image_url": null,
       "quran": null,
@@ -50,7 +54,8 @@
       "text": {
         "ar": "الركن الأول: شهادة أنَّ لا إله إلا الله وأنَّ محمدًا رسول الله.\nمعنى شهادة أنَّ لا إله إلا الله: لا معبودَ حقٌّ إلا الله.\nمعنى شهادة أنَّ محمدًا رسول الله: طاعته فيما أمر، وتصديقه فيما أخبر، واجتناب ما نهى عنه وزجر، وألا يُعَبد الله إلا بما شرع.",
         "en": "First Pillar: Shahādah (To bear witness that there is no god except Allah and that Muhammad is the Messenger of Allah).\nThe Shahādah that \"There is no god but Allah\" means that there is no deity worthy of worship except Allah.\nThe Shahādah that “Muhammad is the Messenger of Allah” means that it is obligatory to obey his orders, believe what he related, avoid what he forbade and warned against, and worship Allah only in the manner he instructed.",
-        "tl": "Ang Unang Haligi\nAng Shadatayn o pagsasaksi na walang diyos na karapat-dapat sambahin maliban sa Allah at si Muhammad ay Sugo ng Allah.\nAng kahulugan ng pagsasaksi ng (لا إله إلا الله): Walang ibang diyos na karapat-dapat sambahin maliban sa Allah.\nAng kahulugan ng pagsasaksi na si Muhammad ay Sugo ng Allah: Ang pagsunod sa kanyang utos, paniniwala sa kanyang ibinalita, pag-iwas sa kanyang ipinagbawal, at pagsamba sa Allah alinsunod sa kanyang itinuro."
+        "tl": "Ang Unang Haligi\nAng Shadatayn o pagsasaksi na walang diyos na karapat-dapat sambahin maliban sa Allah at si Muhammad ay Sugo ng Allah.\nAng kahulugan ng pagsasaksi ng (لا إله إلا الله): Walang ibang diyos na karapat-dapat sambahin maliban sa Allah.\nAng kahulugan ng pagsasaksi na si Muhammad ay Sugo ng Allah: Ang pagsunod sa kanyang utos, paniniwala sa kanyang ibinalita, pag-iwas sa kanyang ipinagbawal, at pagsamba sa Allah alinsunod sa kanyang itinuro.",
+        "ur": "پہلا رکن: اس بات کی گواہی دینا کہ اللہ کے سوا کوئی معبود برحق نہیں ہے اور محمد صلی اللہ علیہ و سلم اللہ کے رسول ہیں۔\nاللہ کے علاوہ کسی اور کے معبود نہ ہونے کی گواہی دینے کا مطلب یہ ہے کہ اس کے سوا کوئی برحق معبود نہیں ہے۔\nاور محمد صلی اللہ علیہ و سلم کے اللہ کے رسول ہونے کی گواہی دینے کا مطلب ہے: آپ کے حکموں کی تعمیل کرنا، آپ کی بتائی ہوئی باتوں کو سچ جاننا، آپ کی منع کی ہوئی چیزوں سے دور رہنا اور آپ کے بتائے ہوئے طریقے کے مطابق ہی اللہ کی عبادت کرنا۔"
       },
       "image_url": null,
       "quran": null,
@@ -63,12 +68,14 @@
       "text": {
         "ar": "يعدّد أركان الإسلام الخمسة بترتيبها",
         "en": "Lists the five pillars of Islam in order",
-        "tl": "Naiisa-isa ang limang haligi ng Islam ayon sa pagkakasunod"
+        "tl": "Naiisa-isa ang limang haligi ng Islam ayon sa pagkakasunod",
+        "ur": "اسلام کے پانچ ارکان ترتیب سے بتاتا ہے"
       },
       "label": {
         "ar": "أركان الإسلام الخمسة بترتيبها",
         "en": "The five pillars of Islam in order",
-        "tl": "Ang limang haligi ng Islam ayon sa pagkakasunod"
+        "tl": "Ang limang haligi ng Islam ayon sa pagkakasunod",
+        "ur": "اسلام کے پانچ ارکان ترتیب سے"
       },
       "cards": [
         "u3-l1-c1"
@@ -80,12 +87,14 @@
       "text": {
         "ar": "يعرف أن أركان الإسلام تلزم كل مسلم، ولماذا سُمّيت أركانًا",
         "en": "Knows that the pillars of Islam are required of every Muslim, and why they are called pillars",
-        "tl": "Alam na ang mga haligi ng Islam ay dapat gampanan ng bawat Muslim, at kung bakit tinawag itong mga haligi"
+        "tl": "Alam na ang mga haligi ng Islam ay dapat gampanan ng bawat Muslim, at kung bakit tinawag itong mga haligi",
+        "ur": "جانتا ہے کہ ارکان اسلام ہر مسلمان پر لازم ہیں، اور انہیں ارکان کیوں کہا جاتا ہے"
       },
       "label": {
         "ar": "لماذا سُمّيت أركانًا",
         "en": "Why they are called pillars",
-        "tl": "Kung bakit tinawag silang mga haligi"
+        "tl": "Kung bakit tinawag silang mga haligi",
+        "ur": "انہیں ارکان کیوں کہا جاتا ہے"
       },
       "cards": [
         "u3-l1-c2"
@@ -106,7 +115,8 @@
       "prompt": {
         "ar": "رتّب أركان الإسلام كما في الحديث",
         "en": "Put the pillars of Islam in the order of the hadith",
-        "tl": "Isaayos ang mga haligi ng Islam ayon sa hadith"
+        "tl": "Isaayos ang mga haligi ng Islam ayon sa hadith",
+        "ur": "اسلام کے ارکان کو حدیث کی ترتیب سے رکھیں"
       },
       "items": [
         {
@@ -114,7 +124,8 @@
           "text": {
             "ar": "صوم رمضان",
             "en": "Fasting the month of Ramadan",
-            "tl": "Ang pag-aayuno sa buwan ng Ramadhan"
+            "tl": "Ang pag-aayuno sa buwan ng Ramadhan",
+            "ur": "رمضان کے روزے رکھنا"
           }
         },
         {
@@ -122,7 +133,8 @@
           "text": {
             "ar": "إيتاء الزكاة",
             "en": "Giving Zakah",
-            "tl": "Ang pagbibigay ng Zakah"
+            "tl": "Ang pagbibigay ng Zakah",
+            "ur": "زکاۃ دینا"
           }
         },
         {
@@ -130,7 +142,8 @@
           "text": {
             "ar": "إقام الصلاة",
             "en": "Establishing prayer",
-            "tl": "Ang pagdarasal (Salah)"
+            "tl": "Ang pagdarasal (Salah)",
+            "ur": "نماز قائم کرنا"
           }
         },
         {
@@ -138,7 +151,8 @@
           "text": {
             "ar": "الشهادتان",
             "en": "The testimony of faith",
-            "tl": "Ang pagsasaksi"
+            "tl": "Ang pagsasaksi",
+            "ur": "شہادتین (گواہی دینا)"
           }
         },
         {
@@ -146,7 +160,8 @@
           "text": {
             "ar": "حج البيت",
             "en": "Pilgrimage to the House (Hajj)",
-            "tl": "Ang Hajj sa Makkah"
+            "tl": "Ang Hajj sa Makkah",
+            "ur": "بیت اللہ کا حج کرنا"
           }
         }
       ],
@@ -170,7 +185,8 @@
       "prompt": {
         "ar": "على كم بُني الإسلام؟",
         "en": "On how many pillars is Islam built?",
-        "tl": "Sa ilang haligi itinayo ang Islam?"
+        "tl": "Sa ilang haligi itinayo ang Islam?",
+        "ur": "اسلام کی بنیاد کتنے ارکان پر ہے؟"
       },
       "options": [
         {
@@ -178,7 +194,8 @@
           "text": {
             "ar": "على ثلاث",
             "en": "Three",
-            "tl": "Tatlo"
+            "tl": "Tatlo",
+            "ur": "تین"
           }
         },
         {
@@ -186,7 +203,8 @@
           "text": {
             "ar": "على خمس",
             "en": "Five",
-            "tl": "Lima"
+            "tl": "Lima",
+            "ur": "پانچ"
           }
         },
         {
@@ -194,7 +212,8 @@
           "text": {
             "ar": "على ست",
             "en": "Six",
-            "tl": "Anim"
+            "tl": "Anim",
+            "ur": "چھ"
           }
         }
       ],
@@ -212,7 +231,8 @@
       "prompt": {
         "ar": "لماذا سُمّيت أركان الإسلام بهذا الاسم؟",
         "en": "Why are they called the pillars of Islam?",
-        "tl": "Bakit tinawag itong mga haligi ng Islam?"
+        "tl": "Bakit tinawag itong mga haligi ng Islam?",
+        "ur": "انہیں ارکان اسلام کیوں کہا جاتا ہے؟"
       },
       "options": [
         {
@@ -220,7 +240,8 @@
           "text": {
             "ar": "لأنها لا تلزم المسلم",
             "en": "Because a Muslim does not have to do them",
-            "tl": "Sapagka’t hindi ito kailangang gawin ng Muslim"
+            "tl": "Sapagka’t hindi ito kailangang gawin ng Muslim",
+            "ur": "کیوں کہ یہ مسلمان پر لازم نہیں"
           }
         },
         {
@@ -228,7 +249,8 @@
           "text": {
             "ar": "لأنها من الآداب المستحبة فقط",
             "en": "Because they are only recommended manners",
-            "tl": "Dahil ang mga ito ay mabubuting asal lamang na hindi obligado"
+            "tl": "Dahil ang mga ito ay mabubuting asal lamang na hindi obligado",
+            "ur": "کیوں کہ یہ صرف مستحب آداب ہیں"
           }
         },
         {
@@ -236,7 +258,8 @@
           "text": {
             "ar": "لأن الإسلام مبنيّ عليها",
             "en": "Because Islam is built on them",
-            "tl": "Sapagka’t dito naitayo ang Islam"
+            "tl": "Sapagka’t dito naitayo ang Islam",
+            "ur": "کیوں کہ اسلام کی عمارت انہی ستونوں پر کھڑی ہے"
           }
         }
       ],
@@ -254,7 +277,8 @@
       "prompt": {
         "ar": "أركان الإسلام:",
         "en": "The pillars of Islam:",
-        "tl": "Ang mga haligi ng Islam:"
+        "tl": "Ang mga haligi ng Islam:",
+        "ur": "ارکان اسلام:"
       },
       "options": [
         {
@@ -262,7 +286,8 @@
           "text": {
             "ar": "تلزم كل مسلم، ولا يصح إسلامه إلا باعتقاد وجوبها والإتيان بها جميعًا",
             "en": "are required of every Muslim, who must observe all of them and believe they are obligatory",
-            "tl": "ay dapat gampanan ng bawat Muslim; kailangang paniwalaan at itaguyod ang lahat ng ito"
+            "tl": "ay dapat gampanan ng bawat Muslim; kailangang paniwalaan at itaguyod ang lahat ng ito",
+            "ur": "ہر مسلمان پر لازم ہیں، ان کے وجوب کا عقیدہ رکھے اور ان سب پر عمل کیے بغیر اس کا اسلام صحیح نہیں"
           }
         },
         {
@@ -270,7 +295,8 @@
           "text": {
             "ar": "يكفي المسلم أن يأتي ببعضها",
             "en": "it is enough for a Muslim to do some of them",
-            "tl": "sapat na sa Muslim ang gawin ang ilan lamang sa mga ito"
+            "tl": "sapat na sa Muslim ang gawin ang ilan lamang sa mga ito",
+            "ur": "مسلمان کے لیے ان میں سے کچھ پر عمل کافی ہے"
           }
         },
         {
@@ -278,7 +304,8 @@
           "text": {
             "ar": "تلزم العلماء وحدهم",
             "en": "They are required of scholars only",
-            "tl": "Obligado lamang ang mga ito sa mga iskolar"
+            "tl": "Obligado lamang ang mga ito sa mga iskolar",
+            "ur": "صرف علما پر لازم ہیں"
           }
         }
       ],
@@ -297,7 +324,8 @@
       "prompt": {
         "ar": "مراجعة: صِل كل شهادة بمعناها",
         "en": "Review: match each testimony with its meaning",
-        "tl": "Balik-aral: itugma ang bawat pagsaksi sa kahulugan nito"
+        "tl": "Balik-aral: itugma ang bawat pagsaksi sa kahulugan nito",
+        "ur": "دہرائی: ہر گواہی کو اس کے مطلب سے ملائیں"
       },
       "left": [
         {
@@ -305,7 +333,8 @@
           "text": {
             "ar": "شهادة أن لا إله إلا الله",
             "en": "The testimony that there is no god but Allah",
-            "tl": "Ang pagsaksi na walang diyos maliban sa Allah"
+            "tl": "Ang pagsaksi na walang diyos maliban sa Allah",
+            "ur": "اس بات کی گواہی کہ اللہ کے سوا کوئی معبود نہیں"
           }
         },
         {
@@ -313,7 +342,8 @@
           "text": {
             "ar": "شهادة أن محمدًا رسول الله",
             "en": "The testimony that Muhammad is the Messenger of Allah",
-            "tl": "Ang pagsaksi na si Muhammad ay Sugo ng Allah"
+            "tl": "Ang pagsaksi na si Muhammad ay Sugo ng Allah",
+            "ur": "اس بات کی گواہی کہ محمد ﷺ اللہ کے رسول ہیں"
           }
         }
       ],
@@ -323,7 +353,8 @@
           "text": {
             "ar": "طاعته فيما أمر، وتصديقه فيما أخبر",
             "en": "Obeying his orders and believing what he related",
-            "tl": "Ang pagsunod sa kanyang utos at paniniwala sa kanyang ibinalita"
+            "tl": "Ang pagsunod sa kanyang utos at paniniwala sa kanyang ibinalita",
+            "ur": "آپ کے حکموں کی تعمیل کرنا اور آپ کی بتائی ہوئی باتوں کو سچ جاننا"
           }
         },
         {
@@ -331,7 +362,8 @@
           "text": {
             "ar": "لا معبود حق إلا الله",
             "en": "There is no deity worthy of worship except Allah",
-            "tl": "Walang ibang diyos na karapat-dapat sambahin maliban sa Allah"
+            "tl": "Walang ibang diyos na karapat-dapat sambahin maliban sa Allah",
+            "ur": "اللہ کے سوا کوئی معبود برحق نہیں"
           }
         }
       ],

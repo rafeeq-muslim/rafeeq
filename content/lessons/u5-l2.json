@@ -5,7 +5,8 @@
   "title": {
     "ar": "الغسل",
     "en": "Ghusl (Ritual Bath)",
-    "tl": "Ang Ghusl (Pagligo)"
+    "tl": "Ang Ghusl (Pagligo)",
+    "ur": "غسل"
   },
   "source": {
     "site_section": "الغسل (intro + tab8_1, tab8_2)",
@@ -17,7 +18,8 @@
   "review_status": {
     "ar": "in_review",
     "en": "in_review",
-    "tl": "in_review"
+    "tl": "in_review",
+    "ur": "in_review"
   },
   "cards": [
     {
@@ -26,7 +28,8 @@
       "text": {
         "ar": "إذا حصل من الرجل أو المرأة جماعٌ، أو نزل المنيُّ منهما بشهوة حال اليقظة أو النوم؛ وجبَ عليهما الغُسل حتى يتمكنا من أداء الصلاة أو ما يلزم له الطهارة، وكذلك المرأة إذا طهرت من الحيض والنفاس وجبَ عليها الغُسل قبل أن تتمكن من أداء الصلاة أو ما يلزم له الطهارة.",
         "en": "If a man or a woman had sexual intercourse or ejaculated semen with lust while being awake or asleep, they must make Ghusl (take a ritual bath) in order to perform prayer or any worship that requires purification. Also, the woman must make Ghusl at the end of her menstrual period or postpartum period before she can perform prayer or any worship that requires purification.",
-        "tl": "Kapag nangyari ang pakikipagtalik sa lalaki at babae o di kaya’y lumabas ang semilya nila kahit hindi sa pagtatalik ay obligado na sila ay maligo upang pahintulutan sila mag-salah."
+        "tl": "Kapag nangyari ang pakikipagtalik sa lalaki at babae o di kaya’y lumabas ang semilya nila kahit hindi sa pagtatalik ay obligado na sila ay maligo upang pahintulutan sila mag-salah.",
+        "ur": "جب مرد یا عورت ہم بستری کریں یا دونوں میں سے کسی سے بیداری یا نیند کی حالت میں شہوت کے ساتھ منی نکل جائے، تو ان پر نماز ادا کرنے یا دوسرے کسی ایسے کام سے پہلے جس کے لیے طہارت ضروری ہے غسل کرنا واجب ہے۔ اسی طرح جب کوئی عورت حیض اور نفاس سے پاک ہو تو نماز پڑھنے یا کوئی اور کام کرنے سے پہلے جس کے لیے طہارت ضروری ہے غسل کرنا واجب ہے۔"
       },
       "image_url": null,
       "quran": null,
@@ -38,7 +41,8 @@
       "text": {
         "ar": "وصفة الغُسل كالتالي:\nأنْ يعمم المسلم بدنه كله بالماء على أي وجه كان، ومن ذلك المضمضة والاستنشاق، فإذا عمَّمَ بدنه بالماء ارتفع عنه الحدث الأكبر، وتمت طهارته.",
         "en": "The manner of performing Ghusl is as follows:\nThat the Muslim washes his whole body with water in any way, including rinsing the mouth and sniffing water into the nostrils. If the water reached his whole body, he becomes free of major impurity and his purification is complete.",
-        "tl": "Ang paraan ng gag-ghusl ay ang mga sumusunod:\nBabasain ng isang muslim ang kanyang buong katawan ng tubig kahit sa anong paraan, kalakip dito ang pagmumog at pagsinghot ng tubig. Kapag nabasa ang kanyang buong katawan ay ganap na siyang malinis."
+        "tl": "Ang paraan ng gag-ghusl ay ang mga sumusunod:\nBabasain ng isang muslim ang kanyang buong katawan ng tubig kahit sa anong paraan, kalakip dito ang pagmumog at pagsinghot ng tubig. Kapag nabasa ang kanyang buong katawan ay ganap na siyang malinis.",
+        "ur": "غسل کا طریقہ کچھ اس طرح ہے:\nپورے بدن کو چاہے جیسے بھی ہو پانی سے دھویا جائے، اس میں کلی اور ناک میں پانی ڈال کر جھاڑنا بھی شامل ہے، جب انسان اپنے پورے بدن کو پانی سے دھو لے تو اس کا حدث اکبر دور ہو جاتا ہے اور اس کی طہارت مکمل ہو جاتی ہے۔"
       },
       "image_url": null,
       "quran": null,
@@ -50,7 +54,8 @@
       "text": {
         "ar": "يحظر على الجُنب فعل ما يلي حتى يغتسل:\n01 الصلاة.\n02 الطواف بالكعبة.\n03 المكث في المسجد، ويجوز له العبور فقط من غير مكث.\n04 مس المصحف.\n05 قراءة القرآن.",
         "en": "The person in a state of Janābah (major ritual impurity) is not allowed to do the following until he makes Ghusl:\n1- Praying.\n2- Circumambulating the Ka‘bah (Tawāf).\n3- Staying in the Masjid (mosque), but he may only pass without staying therein.\n4- Touching the Mus-haf (bound copy of the Qur’an).\n5- Reciting the Qur’an.",
-        "tl": "Mga bagay na hindi maaring gawin ng isang Junub hanggang sa siya ay maligo:\n1 Ang Salah\n2 Pagtawaf sa Ka’bah\n3 Pananatili sa Masjid, ngunit pinapahintulutan lamang ang pagdaan dito na walang halong pananatili.\n4 Paghawak ng Mushaf ( Qur’an )\n5 Pagbasa ng Qur’an"
+        "tl": "Mga bagay na hindi maaring gawin ng isang Junub hanggang sa siya ay maligo:\n1 Ang Salah\n2 Pagtawaf sa Ka’bah\n3 Pananatili sa Masjid, ngunit pinapahintulutan lamang ang pagdaan dito na walang halong pananatili.\n4 Paghawak ng Mushaf ( Qur’an )\n5 Pagbasa ng Qur’an",
+        "ur": "جنبی شخص کے لیے غسل سے پہلے درج ذیل کام ممنوع ہیں:\n1. نماز۔\n2. کعبے کا طواف۔\n3. مسجد میں رکنا، بغیر رکے صرف گزر جانا جائز ہے۔\n4. مصحف کو چھونا۔\n5. قرآن پڑھنا۔"
       },
       "image_url": null,
       "quran": null,
@@ -62,7 +67,8 @@
       "text": {
         "ar": "وفي بعض مسائل هذا الدرس خلاف بين العلماء، وما ذُكر هنا قولٌ معتبر من أقوالهم، فتعلّم تفاصيلها مع مرشدك.",
         "en": "Scholars differ on some points in this lesson; what is given here is one recognised view among theirs. Learn the details with your mentor.",
-        "tl": "May pagkakaiba ng pananaw ang mga iskolar sa ilang punto ng araling ito; ang nakasaad dito ay isa sa kanilang kinikilalang pananaw. Pag-aralan ang mga detalye kasama ang iyong mentor."
+        "tl": "May pagkakaiba ng pananaw ang mga iskolar sa ilang punto ng araling ito; ang nakasaad dito ay isa sa kanilang kinikilalang pananaw. Pag-aralan ang mga detalye kasama ang iyong mentor.",
+        "ur": "اس سبق کے بعض مسائل میں علما کے درمیان اختلاف ہے، اور یہاں جو بیان ہوا ہے وہ ان کے معتبر اقوال میں سے ایک ہے۔ ان کی تفصیلات اپنے رہنما (مینٹر) کے ساتھ سیکھیں۔"
       },
       "image_url": null,
       "quran": null,
@@ -77,12 +83,14 @@
       "text": {
         "ar": "يعرف مما يوجب الغسل الجماعَ ونزول المني بشهوة",
         "en": "Knows that intercourse and ejaculation with desire require ghusl",
-        "tl": "Alam na ang pakikipagtalik at paglabas ng semilya ay nag-oobliga ng paligo"
+        "tl": "Alam na ang pakikipagtalik at paglabas ng semilya ay nag-oobliga ng paligo",
+        "ur": "جانتا ہے کہ ہم بستری اور شہوت کے ساتھ منی نکلنے سے غسل واجب ہوتا ہے"
       },
       "label": {
         "ar": "ما يوجب الغسل",
         "en": "What requires ghusl",
-        "tl": "Ang nag-oobliga ng ghusl"
+        "tl": "Ang nag-oobliga ng ghusl",
+        "ur": "غسل کن چیزوں سے واجب ہوتا ہے"
       },
       "cards": [
         "u5-l2-c1"
@@ -94,12 +102,14 @@
       "text": {
         "ar": "يصف صفة الغسل: تعميم البدن كله بالماء",
         "en": "Describes ghusl: washing the whole body with water",
-        "tl": "Nailalarawan ang ghusl: pagbasa ng buong katawan ng tubig"
+        "tl": "Nailalarawan ang ghusl: pagbasa ng buong katawan ng tubig",
+        "ur": "غسل کا طریقہ بیان کرتا ہے: پورے بدن کو پانی سے دھونا"
       },
       "label": {
         "ar": "صفة الغسل",
         "en": "How to do ghusl",
-        "tl": "Kung paano gawin ang ghusl"
+        "tl": "Kung paano gawin ang ghusl",
+        "ur": "غسل کا طریقہ"
       },
       "cards": [
         "u5-l2-c2"
@@ -111,12 +121,14 @@
       "text": {
         "ar": "يعرف ما يُحظر على الجنب حتى يغتسل",
         "en": "Knows what a person in janābah may not do until he makes ghusl",
-        "tl": "Alam ang mga bagay na hindi maaaring gawin ng isang junub hanggang siya ay maligo"
+        "tl": "Alam ang mga bagay na hindi maaaring gawin ng isang junub hanggang siya ay maligo",
+        "ur": "جانتا ہے کہ جنبی شخص کے لیے غسل سے پہلے کیا ممنوع ہے"
       },
       "label": {
         "ar": "ما يُمنع قبل الغسل",
         "en": "What is not allowed before ghusl",
-        "tl": "Ang hindi pinapayagan bago ang ghusl"
+        "tl": "Ang hindi pinapayagan bago ang ghusl",
+        "ur": "غسل سے پہلے کیا ممنوع ہے"
       },
       "cards": [
         "u5-l2-c3"
@@ -137,7 +149,8 @@
       "prompt": {
         "ar": "مما يوجب الغسل:",
         "en": "Among what makes ghusl obligatory:",
-        "tl": "Kabilang sa nag-oobliga ng paliligo:"
+        "tl": "Kabilang sa nag-oobliga ng paliligo:",
+        "ur": "غسل کو واجب کرنے والی چیزوں میں سے:"
       },
       "options": [
         {
@@ -145,7 +158,8 @@
           "text": {
             "ar": "الجماع، أو نزول المني بشهوة",
             "en": "Sexual intercourse, or ejaculating semen with lust",
-            "tl": "Pakikipagtalik, o paglabas ng semilya"
+            "tl": "Pakikipagtalik, o paglabas ng semilya",
+            "ur": "ہم بستری، یا شہوت کے ساتھ منی نکلنا"
           }
         },
         {
@@ -153,7 +167,8 @@
           "text": {
             "ar": "قراءة القرآن",
             "en": "Reciting the Qur’an",
-            "tl": "Pagbasa ng Qur’an"
+            "tl": "Pagbasa ng Qur’an",
+            "ur": "قرآن پڑھنا"
           }
         },
         {
@@ -161,7 +176,8 @@
           "text": {
             "ar": "الأكل والشرب",
             "en": "Eating and drinking",
-            "tl": "Pagkain at pag-inom"
+            "tl": "Pagkain at pag-inom",
+            "ur": "کھانا پینا"
           }
         }
       ],
@@ -183,7 +199,8 @@
       "prompt": {
         "ar": "صِل كل عبارة بما يناسبها",
         "en": "Match each phrase with what fits it",
-        "tl": "Itugma ang bawat parirala sa angkop dito"
+        "tl": "Itugma ang bawat parirala sa angkop dito",
+        "ur": "ہر جملے کو اس سے ملائیں جو اس کے مناسب ہو"
       },
       "left": [
         {
@@ -191,7 +208,8 @@
           "text": {
             "ar": "الجماع",
             "en": "Sexual intercourse",
-            "tl": "Pakikipagtalik"
+            "tl": "Pakikipagtalik",
+            "ur": "ہم بستری"
           }
         },
         {
@@ -199,7 +217,8 @@
           "text": {
             "ar": "تعميم البدن كله بالماء",
             "en": "Washing the whole body with water",
-            "tl": "Pagbasa ng buong katawan ng tubig"
+            "tl": "Pagbasa ng buong katawan ng tubig",
+            "ur": "پورے بدن کو پانی سے دھونا"
           }
         },
         {
@@ -207,7 +226,8 @@
           "text": {
             "ar": "المكث في المسجد",
             "en": "Staying in the masjid",
-            "tl": "Pananatili sa Masjid"
+            "tl": "Pananatili sa Masjid",
+            "ur": "مسجد میں رکنا"
           }
         }
       ],
@@ -217,7 +237,8 @@
           "text": {
             "ar": "صفة الغسل",
             "en": "how ghusl is done",
-            "tl": "paraan ng ghusl"
+            "tl": "paraan ng ghusl",
+            "ur": "غسل کا طریقہ"
           }
         },
         {
@@ -225,7 +246,8 @@
           "text": {
             "ar": "يُحظر على الجنب حتى يغتسل",
             "en": "not allowed for a junub until he makes ghusl",
-            "tl": "hindi maaari sa junub hanggang siya ay maligo"
+            "tl": "hindi maaari sa junub hanggang siya ay maligo",
+            "ur": "جنبی شخص کے لیے غسل سے پہلے ممنوع ہے"
           }
         },
         {
@@ -233,7 +255,8 @@
           "text": {
             "ar": "يوجب الغسل",
             "en": "requires ghusl",
-            "tl": "nag-oobliga ng paligo"
+            "tl": "nag-oobliga ng paligo",
+            "ur": "اس سے غسل واجب ہوتا ہے"
           }
         }
       ],
@@ -264,7 +287,8 @@
       "prompt": {
         "ar": "صفة الغسل:",
         "en": "The manner of ghusl:",
-        "tl": "Ang paraan ng ghusl:"
+        "tl": "Ang paraan ng ghusl:",
+        "ur": "غسل کا طریقہ:"
       },
       "options": [
         {
@@ -272,7 +296,8 @@
           "text": {
             "ar": "أن يغسل الوجه واليدين فقط",
             "en": "washing only the face and hands",
-            "tl": "paghuhugas lamang ng mukha at kamay"
+            "tl": "paghuhugas lamang ng mukha at kamay",
+            "ur": "صرف چہرہ اور ہاتھ دھونا"
           }
         },
         {
@@ -280,7 +305,8 @@
           "text": {
             "ar": "أن يمسح رأسه فقط",
             "en": "To wipe the head only",
-            "tl": "Ang pagpunas lamang ng ulo"
+            "tl": "Ang pagpunas lamang ng ulo",
+            "ur": "صرف سر کا مسح کرنا"
           }
         },
         {
@@ -288,7 +314,8 @@
           "text": {
             "ar": "أن يعمّم المسلم بدنه كله بالماء، ومن ذلك المضمضة والاستنشاق",
             "en": "the Muslim washes his whole body with water, including rinsing the mouth and sniffing water into the nose",
-            "tl": "babasain ng Muslim ang buong katawan ng tubig, kasama ang pagmumog at pagsinghot ng tubig"
+            "tl": "babasain ng Muslim ang buong katawan ng tubig, kasama ang pagmumog at pagsinghot ng tubig",
+            "ur": "مسلمان اپنے پورے بدن کو پانی سے دھوئے، اس میں کلی اور ناک میں پانی ڈالنا بھی شامل ہے"
           }
         }
       ],
@@ -306,7 +333,8 @@
       "prompt": {
         "ar": "إذا عمّم المسلم بدنه بالماء:",
         "en": "When the water has reached the whole body:",
-        "tl": "Kapag nabasa ang buong katawan ng tubig:"
+        "tl": "Kapag nabasa ang buong katawan ng tubig:",
+        "ur": "جب انسان اپنے پورے بدن کو پانی سے دھو لے:"
       },
       "options": [
         {
@@ -314,7 +342,8 @@
           "text": {
             "ar": "تمّت طهارته",
             "en": "his purification is complete",
-            "tl": "ganap na siyang malinis"
+            "tl": "ganap na siyang malinis",
+            "ur": "اس کی طہارت مکمل ہو جاتی ہے"
           }
         },
         {
@@ -322,7 +351,8 @@
           "text": {
             "ar": "لم تتم طهارته بعد",
             "en": "his purification is not complete yet",
-            "tl": "hindi pa siya malinis"
+            "tl": "hindi pa siya malinis",
+            "ur": "اس کی طہارت ابھی مکمل نہیں ہوئی"
           }
         },
         {
@@ -330,7 +360,8 @@
           "text": {
             "ar": "عليه أن يعيد الغسل مرة أخرى",
             "en": "He must repeat the ghusl",
-            "tl": "Kailangan niyang ulitin ang paliligo"
+            "tl": "Kailangan niyang ulitin ang paliligo",
+            "ur": "اسے دوبارہ غسل کرنا ہوگا"
           }
         }
       ],
@@ -348,7 +379,8 @@
       "prompt": {
         "ar": "مما يُحظر على الجنب حتى يغتسل:",
         "en": "Which of these may a junub not do until he makes ghusl?",
-        "tl": "Alin dito ang hindi maaaring gawin ng junub hanggang siya ay maligo?"
+        "tl": "Alin dito ang hindi maaaring gawin ng junub hanggang siya ay maligo?",
+        "ur": "جنبی شخص کے لیے غسل سے پہلے ممنوع کاموں میں سے:"
       },
       "options": [
         {
@@ -356,7 +388,8 @@
           "text": {
             "ar": "تعميم البدن بالماء",
             "en": "Washing the whole body with water",
-            "tl": "Pagbasa ng buong katawan ng tubig"
+            "tl": "Pagbasa ng buong katawan ng tubig",
+            "ur": "پورے بدن کو پانی سے دھونا"
           }
         },
         {
@@ -364,7 +397,8 @@
           "text": {
             "ar": "الصلاة، والطواف بالكعبة، ومسّ المصحف",
             "en": "Praying, circling the Ka‘bah, and touching the Mus-haf",
-            "tl": "Ang Salah, pagtawaf sa Ka’bah, at paghawak ng Mushaf"
+            "tl": "Ang Salah, pagtawaf sa Ka’bah, at paghawak ng Mushaf",
+            "ur": "نماز، کعبے کا طواف اور مصحف کو چھونا"
           }
         },
         {
@@ -372,7 +406,8 @@
           "text": {
             "ar": "الأكل والنوم",
             "en": "Eating and sleeping",
-            "tl": "Pagkain at pagtulog"
+            "tl": "Pagkain at pagtulog",
+            "ur": "کھانا اور سونا"
           }
         }
       ],
@@ -380,5 +415,14 @@
     }
   ],
   "dropped": [],
-  "notes": "Section «الغسل». The Filipino page translates only the first sentence of the intro (intercourse / emission of semen) and not the sentence on the end of menstruation and post-natal bleeding; exercises ask only about what all three languages say. The sentence «ويجوز له العبور فقط من غير مكث» is shown on the card but not used in an exercise (passing through a masjid is a matter scholars differ on)."
+  "notes": "Section «الغسل». The Filipino page translates only the first sentence of the intro (intercourse / emission of semen) and not the sentence on the end of menstruation and post-natal bleeding; exercises ask only about what all three languages say. The sentence «ويجوز له العبور فقط من غير مكث» is shown on the card but not used in an exercise (passing through a masjid is a matter scholars differ on).",
+  "edited": [
+    {
+      "card": "u5-l2-c4",
+      "lang": "ur",
+      "from": "",
+      "to": "اس سبق کے بعض مسائل میں علما کے درمیان اختلاف ہے، اور یہاں جو بیان ہوا ہے وہ ان کے معتبر اقوال میں سے ایک ہے۔ ان کی تفصیلات اپنے رہنما (مینٹر) کے ساتھ سیکھیں۔",
+      "why": "decision 2026-10-06: the madhhab note (edits.py NOTES), not in the Urdu edition; translated from the Arabic edition for Rafeeq (AUTHORED)"
+    }
+  ]
 }
