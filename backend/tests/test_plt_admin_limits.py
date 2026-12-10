@@ -186,7 +186,7 @@ async def test_a_changed_urgent_push_cap_takes_effect(client, admin):
     assert (await client.put(f"{URL}/urgent_pushes_per_hour", json={"value": 1}, headers=admin)).status_code == 200
     assert urgent.alert("request-1") == "all"
     assert urgent.alert("request-2") == "team"  # over the admin's cap: only the team hears
-    notify._pending.clear()
+    await notify.drain()  # the two pushes finish inside this test
 
 
 # --- AI concurrency: no global cap, no queue (owner 2026-10-10) ----------------------

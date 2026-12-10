@@ -6,7 +6,9 @@ what shows on a lock screen must not reveal anything (CMP-01 R5, Layla).
 
 import asyncio
 import logging
+import traceback
 import uuid
+import weakref
 
 from sqlalchemy import ARRAY, String, cast, select
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -65,6 +67,11 @@ _pending: set[asyncio.Task] = set()
 MAX_SENDING = 4
 MAX_WAITING = 500
 _sending: dict[int, asyncio.Semaphore] = {}  # one per event loop
+# Tests (conftest): remember where each notification was started, so a
+# `drain` that times out names its origin. Off in the app (no cost per push).
+TRACE_ORIGIN = False
+_origins: weakref.WeakKeyDictionary[asyncio.Task, traceback.StackSummary] = weakref.WeakKeyDictionary()
+DRAIN_TIMEOUT_S = 30.0
 
 
 def text(kind: str, locale: str | None) -> str:
@@ -142,17 +149,48 @@ def later(fn, *args) -> None:
         finally:
             turn.release()
 
-    task = loop.create_task(run())
+    task = loop.create_task(run(), name=f"notify:{getattr(fn, '__qualname__', fn)}")
+    if TRACE_ORIGIN:
+        _origins[task] = traceback.extract_stack(limit=12)[:-1]
     _pending.add(task)
     task.add_done_callback(_pending.discard)
 
 
-async def drain() -> None:
-    """Tests: wait for background notifications. A task left by an earlier
-    test belongs to that test's closed event loop and can never finish:
-    waiting for it would spin forever, so it is dropped."""
+class DrainTimeout(AssertionError):
+    """Tests: background notifications still running when `drain` gave up."""
+
+
+def _describe(task: asyncio.Task) -> str:
+    frames, aw = [], task.get_coro()
+    while aw is not None and getattr(aw, "cr_frame", None) is not None:  # down the chain of awaits
+        frames.append((aw.cr_frame, aw.cr_frame.f_lineno))
+        aw = aw.cr_await
+    where = "".join(traceback.format_list(traceback.StackSummary.extract(frames))) or "  (no frame)\n"
+    origin = "".join(traceback.format_list(_origins.get(task) or [])) or "  (not recorded)\n"
+    return f"{task.get_name()}\n  waiting at:\n{where}  started by:\n{origin}"
+
+
+async def drain(within: float = DRAIN_TIMEOUT_S) -> None:
+    """Tests: wait for background notifications, at most `within` seconds,
+    then fail naming every one still running (its coroutine, where it waits
+    and who started it) instead of hanging the suite.
+
+    CI hang 2026-12-10: a task that has finished stays in `_pending` until its
+    done callback (`_pending.discard`) runs on the loop's next turn. Python
+    3.12's `gather` of futures that are all done returns without giving the
+    loop that turn, so `while _pending: await gather(*_pending)` spun forever.
+    Finished tasks are dropped here, and only unfinished ones are awaited
+    (`asyncio.wait` always yields). A task of another (closed) event loop can
+    never finish and is dropped too."""
     loop = asyncio.get_running_loop()
-    for stale in [t for t in _pending if t.get_loop() is not loop]:
-        _pending.discard(stale)
-    while _pending:
-        await asyncio.gather(*list(_pending))
+    deadline = loop.time() + within
+    while True:
+        for t in [t for t in _pending if t.done() or t.get_loop() is not loop]:
+            _pending.discard(t)
+        if not _pending:
+            return
+        left = deadline - loop.time()
+        if left <= 0:
+            stuck = sorted(_pending, key=lambda t: t.get_name())
+            raise DrainTimeout(f"{len(stuck)} notification(s) still running after {within} s:\n" + "\n".join(map(_describe, stuck)))
+        await asyncio.wait(set(_pending), timeout=left)

@@ -7,14 +7,52 @@ os.environ.setdefault("JWT_SECRET", "test-secret-test-secret-test-secret-0")
 # live tests switch the policy on with fake sites (knw_live_fakes.live).
 os.environ.setdefault("ASK_SOURCE_POLICY", "local-index-v2")
 
+import asyncio  # noqa: E402
+import functools  # noqa: E402
+import inspect  # noqa: E402
+
 import pytest  # noqa: E402
 from httpx import ASGITransport, AsyncClient  # noqa: E402
 from sqlalchemy import text  # noqa: E402
 
+from app.companion import notify  # noqa: E402
 from app.core import ratelimit  # noqa: E402
 from app.core.db import engine  # noqa: E402
 from app.main import app  # noqa: E402
 from app.models import Base  # noqa: E402
+
+notify.TRACE_ORIGIN = True  # a drain that times out names who started each stuck notification
+
+# CI hang 2026-12-10: a stuck test fails on its own after TEST_TIMEOUT_S instead
+# of holding the job until its 30-minute limit (the slowest test takes ~20 s).
+# A test that never yields to the event loop cannot be cancelled this way:
+# `faulthandler_timeout` + `faulthandler_exit_on_timeout` (pyproject) stop the
+# run with every thread's stack in that case.
+TEST_TIMEOUT_S = float(os.environ.get("TEST_TIMEOUT_S", "120"))
+
+
+def _with_timeout(fn):
+    @functools.wraps(fn)
+    async def timed(*args, **kwargs):
+        limit = asyncio.timeout(TEST_TIMEOUT_S)
+        try:
+            async with limit:
+                return await fn(*args, **kwargs)
+        except TimeoutError:
+            if not limit.expired():
+                raise  # the test's own TimeoutError
+            pytest.fail(
+                f"still running after {TEST_TIMEOUT_S} s (TEST_TIMEOUT_S in tests/conftest.py); it was waiting where the traceback above ends"
+            )
+
+    return timed
+
+
+@pytest.hookimpl(trylast=True)
+def pytest_collection_modifyitems(items):
+    for item in items:
+        if isinstance(item, pytest.Function) and inspect.iscoroutinefunction(item.obj):
+            item.obj = _with_timeout(item.obj)
 
 
 @pytest.fixture(scope="session", autouse=True)
@@ -36,6 +74,9 @@ async def _clean():
     gate.reset()  # the per-client AI gate is per process, like the limiter
     limits.reset()  # plt-admin-limits: the cached admin values (tables are emptied below)
     yield
+    # A test's background notifications finish within the test: none runs on
+    # into the next one, against emptied tables (bounded: a stuck one fails here).
+    await notify.drain()
     # DELETE in reverse dependency order: far faster than TRUNCATE on near-empty tables.
     async with engine.begin() as conn:
         for t in reversed(Base.metadata.sorted_tables):

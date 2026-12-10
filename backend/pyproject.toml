@@ -35,9 +35,12 @@ asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "session"
 asyncio_default_test_loop_scope = "session"
 pythonpath = ["."]
-# A test stuck for 2 minutes prints every thread's stack (it does not fail it), so a
-# hang in CI shows where it waits instead of only reaching the job timeout.
-faulthandler_timeout = 120
+# A stuck async test fails by itself after 120 s (TEST_TIMEOUT_S, tests/conftest.py).
+# Last resort for a test that never yields to the event loop (setup, call and
+# teardown together past 4 minutes): print every thread's stack and stop the run,
+# so CI fails in minutes with the place it hung instead of at the 30-minute limit.
+faulthandler_timeout = 240
+faulthandler_exit_on_timeout = true
 
 [tool.ruff]
 line-length = 140
