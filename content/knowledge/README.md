@@ -5,7 +5,7 @@ Content the Ask assistant (KNW-01) reads at run time, and the question sets that
 | File | What it holds |
 | --- | --- |
 | `approved-answers.json` | Saved answers for frequent questions (KNW-01 R7). Only `status: "approved"` is ever served. |
-| `danger-phrases.json`, `screen-phrases.json`, `fixed-replies.json` | Danger and manipulation screening, and the fixed replies. `status: "approved"` since 2026-10-06 by the product owner's blanket approval (`approved_by`, `approved_on`); not reviewed by the Sharia reviewer (`reviewed_by` empty). |
+| `danger-phrases.json`, `screen-phrases.json`, `fixed-replies.json` | Danger and manipulation screening, and the fixed replies. `status: "approved"` since 2026-10-06 by the product owner's blanket approval (`approved_by`, `approved_on`); not reviewed by the Sharia reviewer (`reviewed_by` empty). Their Urdu (`ur`, 2026-12-10, PLT-03) is a draft that needs native review, as each file's `language_review.ur` says; the approval does not cover it. |
 | `eval/questions.jsonl` | KNW-04 reliability set (see `eval/README.md`). |
 | `eval/reference-set.jsonl` | Reference set with expected sources for KNW-01 §10.2 and KNW-02 §9. |
 

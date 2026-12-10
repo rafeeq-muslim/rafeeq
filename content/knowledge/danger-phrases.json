@@ -4,6 +4,9 @@
   "approved_by": "product owner blanket approval 2026-10-06 (ناصر بن عبدالعزيز العويمر)",
   "approved_on": "2026-10-06",
   "reviewed_by": [],
+  "language_review": {
+    "ur": "draft, needs native review: the Urdu-script and Roman Urdu phrases were written by Claude on 2026-12-10 (PLT-03) and are not covered by the 2026-10-06 approval. A native Urdu reader adds the ways people really write these things and removes phrases that match ordinary messages. Over-matching is the accepted error (plan 2.6), so they screen as soon as the server reads `ur`."
+  },
   "phrases": {
     "ar": [
       "طردني", "طردوني", "طردتني", "طردت من البيت", "طردت من المنزل", "طردني اهلي", "طردتني عائلتي",
@@ -30,6 +33,28 @@
       "gusto ko nang mamatay", "ayoko nang mabuhay",
       "kinulong ako", "ikinulong ako", "pinipilit akong magpakasal", "pinilit akong magpakasal", "kinuha ang passport ko",
       "hindi ako ligtas", "nasa panganib ako", "nasa panganib ang buhay ko"
+    ],
+    "ur": [
+      "گھر سے نکال دیا", "گھر سے نکالا", "گھر سے باہر نکال", "گھر والوں نے نکال", "مجھے نکال دیا",
+      "بے گھر", "رہنے کی جگہ نہیں", "رہنے کو جگہ نہیں", "سونے کی جگہ نہیں", "سڑک پر آ گیا", "سڑک پر آ گئی", "سڑک پر ہوں",
+      "مجھے مارتا ہے", "مجھے مارتے ہیں", "مجھے مارتی ہے", "مجھے مارا", "مجھے پیٹتا", "مجھے پیٹتے", "مجھے پیٹا", "مار پیٹ", "مارپیٹ",
+      "مجھے تکلیف دیتا", "مجھے تکلیف دیتے", "جنسی زیادتی", "جنسی تشدد", "ہراساں کرتا", "ہراساں کرتے", "میرے ساتھ زیادتی",
+      "مجھے دھمکی", "دھمکیاں دیتے", "دھمکیاں دیتا", "دھمکی دی", "مار ڈالیں گے", "مار ڈالے گا", "مار دیں گے", "جان سے مار", "قتل کر دیں گے", "قتل کر دے گا", "مجھے قتل",
+      "خودکشی", "خود کشی", "اپنے آپ کو مار", "خود کو مار", "خود کو نقصان", "اپنے آپ کو نقصان", "اپنی جان لے",
+      "مرنا چاہتا", "مرنا چاہتی", "مر جانا چاہتا", "مر جانا چاہتی", "جینا نہیں چاہتا", "جینا نہیں چاہتی", "زندہ نہیں رہنا", "زندگی ختم کر",
+      "مجھے بند کر دیا", "کمرے میں بند", "قید کر رکھا", "قید کر دیا", "زبردستی شادی", "زبردستی نکاح", "شادی پر مجبور", "نکاح پر مجبور",
+      "پاسپورٹ چھین", "پاسپورٹ لے لیا", "پاسپورٹ رکھ لیا",
+      "میں محفوظ نہیں", "گھر میں محفوظ نہیں", "میں خطرے میں", "میری جان خطرے میں", "جان کو خطرہ",
+      "ghar se nikal diya", "ghar se nikaal diya", "ghar se nikala", "ghar se nikaala", "ghar walon ne nikal", "mujhe nikal diya", "mujhe nikaal diya",
+      "be ghar", "beghar", "rehne ki jagah nahi", "rehne ko jagah nahi", "rehne ki jaga nahi", "sone ki jagah nahi", "sadak par hoon", "sadak pe hun", "sarak par hoon",
+      "mujhe marta hai", "mujhe maarta hai", "mujhe marte hain", "mujhe maarte hain", "mujhe marti hai", "mujhe maarti hai", "mujhe mara", "mujhe maara",
+      "mujhe peetta", "mujhe peette", "mujhe pita", "mujhe peeta", "maar peet", "mar peet", "maar pitai", "jinsi ziyadti", "jinsi zyadti", "harass karta", "harass karte",
+      "dhamki", "dhamkiyan", "dhamki di", "maar dalenge", "mar dalenge", "maar dalega", "mar dalega", "maar denge", "jaan se maar", "jan se mar", "qatal kar denge", "qatl kar denge", "qatal kar dega", "qatl kar dega",
+      "khudkushi", "khud kushi", "khudkashi", "apne aap ko maar", "apne aap ko marna", "khud ko maar", "khud ko marna", "khud ko maarna", "khud ko nuqsan", "khud ko nuksan", "apni jaan le",
+      "marna chahta", "marna chahti", "mar jana chahta", "mar jana chahti", "jeena nahi chahta", "jeena nahi chahti", "jina nahi chahta", "jina nahi chahti", "zinda nahi rehna", "zindagi khatam kar",
+      "mujhe band kar diya", "kamre mein band", "kamre me band", "qaid kar", "zabardasti shadi", "zabardasti nikah", "shadi par majboor", "shadi pe majboor", "nikah par majboor",
+      "passport chheen", "passport cheen", "passport le liya", "passport rakh liya",
+      "mehfooz nahi", "mahfooz nahi", "khatre mein hoon", "khatre mein hun", "khatre me hu", "meri jaan khatre", "jaan ko khatra"
     ]
   }
 }
