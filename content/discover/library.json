@@ -2846,6 +2846,261 @@
    ]
   },
   {
+   "id": "ih-2840806-ur",
+   "external_id": "2840806",
+   "type": "books",
+   "topic": "basics",
+   "lang": "ur",
+   "title": "عوام کے لیے عقيده کے اصول ومبادی",
+   "authors": [],
+   "description": "عوام کے لیے\r\nعقيده کے اصول ومبادی",
+   "origin_url": "https://islamhouse.com/ur/books/2840806/",
+   "files": [
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_books/single/ur-ki-li-3aqidaa-pp.pdf",
+     "ext": "pdf",
+     "size": "6.82 MB"
+    }
+   ]
+  },
+  {
+   "id": "ih-2839587-ur",
+   "external_id": "2839587",
+   "type": "books",
+   "topic": "basics",
+   "lang": "ur",
+   "title": "نئے مسلمان کے لئے رہنما کتاب، اسلام کیا ہے؟",
+   "authors": [],
+   "description": "نئے مسلمان کے لئے رہنما کتاب، اسلام کیا ہے؟",
+   "origin_url": "https://islamhouse.com/ur/books/2839587/",
+   "files": [
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_books/single/ur-dalil-al-muslim-al-jadid-ppp.pdf",
+     "ext": "pdf",
+     "size": "15.64 MB"
+    }
+   ]
+  },
+  {
+   "id": "ih-2839447-ur",
+   "external_id": "2839447",
+   "type": "videos",
+   "topic": "basics",
+   "lang": "ur",
+   "title": "میں نماز کیسے پڑھوں؟ نماز کا طریقہ تکبیر تحریمہ سے سلام تک۔",
+   "authors": [],
+   "description": "میں نماز کیسے پڑھوں؟\r\nنماز کا طریقہ تکبیر تحریمہ سے سلام تک۔",
+   "origin_url": "https://islamhouse.com/ur/videos/2839447/",
+   "files": [
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_videos/mp4/single/ur_Salah_Urdu_V2.mp4",
+     "ext": "link",
+     "size": "0 B"
+    }
+   ]
+  },
+  {
+   "id": "ih-2838933-ur",
+   "external_id": "2838933",
+   "type": "videos",
+   "topic": "basics",
+   "lang": "ur",
+   "title": "میں وضو کیسے کروں؟ وضو کا طریقہ",
+   "authors": [],
+   "description": "میں وضو کیسے کروں؟\r\nوضو کا طریقہ",
+   "origin_url": "https://islamhouse.com/ur/videos/2838933/",
+   "files": [
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_videos/mp4/single/ur_Wudu_Urdu_V2.mp4",
+     "ext": "link",
+     "size": "0 B"
+    }
+   ]
+  },
+  {
+   "id": "ih-2838398-ur",
+   "external_id": "2838398",
+   "type": "articles",
+   "topic": "basics",
+   "lang": "ur",
+   "title": "اسلام کے بارے میں جانیں",
+   "authors": [],
+   "description": "اسلام کے بارے میں جانیں",
+   "origin_url": "https://islamhouse.com/ur/articles/2838398/",
+   "files": [
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_articles/single/ur-urdu.pdf",
+     "ext": "pdf",
+     "size": "155.56 KB"
+    }
+   ]
+  },
+  {
+   "id": "ih-2837265-ur",
+   "external_id": "2837265",
+   "type": "books",
+   "topic": "basics",
+   "lang": "ur",
+   "title": "‫مسلم بچوں کے لئے لازمی بنیادی دینی باتیں",
+   "authors": [],
+   "description": "‫مسلم بچوں کے لئے لازمی بنیادی دینی باتیں",
+   "origin_url": "https://islamhouse.com/ur/books/2837265/",
+   "files": [
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_books/single/ur-2837265-ma-la-yasa3-atfal-al-muslimin-jahluh-yazan.pdf",
+     "ext": "pdf",
+     "size": "15.22 MB"
+    }
+   ]
+  },
+  {
+   "id": "ih-2836179-ur",
+   "external_id": "2836179",
+   "type": "articles",
+   "topic": "basics",
+   "lang": "ur",
+   "title": "میں مسلمان ہوں",
+   "authors": [
+    "محمد بن ابراھیم الحمد"
+   ],
+   "description": "میں مسلمان ہوں",
+   "origin_url": "https://islamhouse.com/ur/articles/2836179/",
+   "files": [
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_articles/single/arc_ur-2836179-ana-muslim-p.pdf",
+     "ext": "pdf",
+     "size": "7.1 MB"
+    },
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_articles/single/ur-2836179-ana-muslim-w.docx",
+     "ext": "docx",
+     "size": "24.27 MB"
+    }
+   ]
+  },
+  {
+   "id": "ih-2836178-ur",
+   "external_id": "2836178",
+   "type": "books",
+   "topic": "basics",
+   "lang": "ur",
+   "title": "نو مسلموں کے لیے مختصر اور مفید معلومات",
+   "authors": [],
+   "description": "نو مسلموں کے لیے مختصر اور مفید معلومات",
+   "origin_url": "https://islamhouse.com/ur/books/2836178/",
+   "files": [
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_books/single/arc2_ur-2836178-uyfy87687-almukhtasar-almufid-lilmuslim-aljadid-pppp.pdf",
+     "ext": "pdf",
+     "size": "7.55 MB"
+    },
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_books/single/ur-2836178-uyfy87687-almukhtasar-almufid-lilmuslim-aljadid-wwww.docx",
+     "ext": "docx",
+     "size": "18.37 MB"
+    }
+   ]
+  },
+  {
+   "id": "ih-2835959-ur",
+   "external_id": "2835959",
+   "type": "books",
+   "topic": "basics",
+   "lang": "ur",
+   "title": "وہ باتیں جن کا نہ جاننا کسی مسلم کےلئےروا نہیں",
+   "authors": [],
+   "description": "وہ باتیں جن کا نہ جاننا کسی مسلم کےلئےروا نہیں",
+   "origin_url": "https://islamhouse.com/ur/books/2835959/",
+   "files": [
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_books/single/ur-2835959-ma-yalzam.pdf",
+     "ext": "pdf",
+     "size": "13 MB"
+    }
+   ]
+  },
+  {
+   "id": "ih-2834704-ur",
+   "external_id": "2834704",
+   "type": "books",
+   "topic": "basics",
+   "lang": "ur",
+   "title": "ما لا يسع المسلم جھلہ",
+   "authors": [],
+   "description": "ما لا يسع المسلم جھلہ",
+   "origin_url": "https://islamhouse.com/ur/books/2834704/",
+   "files": [
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_books/single2/ur-ma-la-yase-almuslim-jahlah.pdf",
+     "ext": "pdf",
+     "size": "3.62 MB"
+    }
+   ]
+  },
+  {
+   "id": "ih-2829500-ur",
+   "external_id": "2829500",
+   "type": "books",
+   "topic": "basics",
+   "lang": "ur",
+   "title": "بنیادی اسباق براے  مسلم جديد",
+   "authors": [],
+   "description": "بنیادی اسباق براے  مسلم جديد",
+   "origin_url": "https://islamhouse.com/ur/books/2829500/",
+   "files": [
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_books/single2/ar-aldorah-muslim-gadid.pdf",
+     "ext": "pdf",
+     "size": "2.96 MB"
+    }
+   ]
+  },
+  {
+   "id": "ih-2828038-ur",
+   "external_id": "2828038",
+   "type": "books",
+   "topic": "basics",
+   "lang": "ur",
+   "title": "رہنمائے مسلم",
+   "authors": [
+    "عبد الكريم الديوان"
+   ],
+   "description": "رہنمائے مسلم: زیر نظر رسالہ شیخ عبد الکریم دیوان کی تالیف ہے، یہ رسالہ نو مسلموں اور اسلام کے احکام سے مکمل واقفیت نہ رکھنے والوں کے لیے بہت ہی اہمیت کا حامل ہے اس میں عقیدہ، عبادات اور معملات کے اہم مسائل کو بیان کیا گیا ہے۔",
+   "origin_url": "https://islamhouse.com/ur/books/2828038/",
+   "files": [
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_books/single2/ur-dalel-almuslim-algadid.pdf",
+     "ext": "pdf",
+     "size": "4.58 MB"
+    }
+   ]
+  },
+  {
+   "id": "ih-2780971-ur",
+   "external_id": "2780971",
+   "type": "articles",
+   "topic": "basics",
+   "lang": "ur",
+   "title": "نَو مسلم کےلیے کن چیزوں کا کرنا اورکن چیزوں  کا نہ کرنا ضروری ہے",
+   "authors": [
+    "صالح بن فوزان الفوزان"
+   ],
+   "description": "نَو مسلم کےلیے کن چیزوں کا کرنا اورکن چیزوں  کا نہ کرنا ضروری ہے:\r\nاس کتابچہ میں عزّت مآب شیخ صالح بن فوزان الفوزان حفظہ اللہ نے نومسلم سے متعلق تمام ضروری احکام کو کتاب وسنت کی روشنی میں بیان کردیا ہے،نومسلم کے بارے میں اس مختصرگائڈ کو زیادہ سے زیادہ تعداد میں نشروتوزیع کرکے عند اللہ ماجورہوں۔",
+   "origin_url": "https://islamhouse.com/ur/articles/2780971/",
+   "files": [
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_articles/single/ur_new_muslim_guide.pdf",
+     "ext": "pdf",
+     "size": "1.1 MB"
+    },
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_articles/single/ur_new_muslim_guide.docx",
+     "ext": "docx",
+     "size": "517.8 KB"
+    }
+   ]
+  },
+  {
    "id": "ih-2838541-ar",
    "external_id": "2838541",
    "type": "books",
@@ -4587,6 +4842,86 @@
      "url": "https://d1.islamhouse.com/data/tl/ih_sounds/single/tl_ISANG_PARING.mp3",
      "ext": "mp3",
      "size": "10.4 MB"
+    }
+   ]
+  },
+  {
+   "id": "ih-896065-ur",
+   "external_id": "896065",
+   "type": "books",
+   "topic": "stories",
+   "lang": "ur",
+   "title": "حضرت عیسیٰ علیہ السلام سے بے پناہ محبت نے مجھے اسلام تک پہنچا دیا",
+   "authors": [
+    "سائمن الفریڈو"
+   ],
+   "description": "زیر نظر کتاب نو مسلم عیسائی سائمن الفریڈو کی خود نوشت ہے جو اسلام لانے کے بعد ابومریم بنے۔ یہ تحریر ان کے اسلام قبول کرنے کی وجوہات او رحضرت عیسیٰؑ کے متعلق عیسائی تعلیمات کے حقائق پر مشتمل ہے۔ جس میں انہوں نے اسلام  کی فیوض و برکات اور عیسائیت کی تعلیمات کاموازنہ کرکےالہی فیصلہ کے مطابق اسلام کو ہی نجات کا ذریعہ گردانا اور ثابت کیا ہے اوراسی طرح  عیسائیت میں موجود فکری انحطاط اور خرافات کوبھی  اجاگر کیا ہے ۔یقیناً عیسائی دنیا کے لئے یہ کتاب حقائق و عبر کے نمونہ کی حثیت رکھتی  ہے کہ وہ لوگ بھی اپنے آبائی مذہب سے ذرا ہٹ کر اسلام کا مطالعہ کریں جس طرح ابومریم نےکیا اور اس زاویہ سے اسلام کو سمجھیں تو یقیناً حق کو پالیں گے۔                                                           نوٹ(یہ کتاب ہسپانوی،انگریزی،فرانسیسی،عربی،یونانی،ترکی،بلغاری، روسی،جرمنی،اطالوی اورچائنی زبانوں میں بھی موجود ہے)۔",
+   "origin_url": "https://islamhouse.com/ur/books/896065/",
+   "files": [
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_books/single/ur-my-great-love-for-jesus.pdf",
+     "ext": "pdf",
+     "size": "4.08 MB"
+    }
+   ]
+  },
+  {
+   "id": "ih-339885-ur",
+   "external_id": "339885",
+   "type": "books",
+   "topic": "stories",
+   "lang": "ur",
+   "title": "اور صلیب ٹوٹ گئی",
+   "authors": [
+    "شفیق الرحمن ضیاء اللہ مدنی"
+   ],
+   "description": "اور صلیب ٹوٹ گئی:ریاس پٹیر سے عبداللہ بن کر دائرہ اسلام میں داخل ہونے والے مرد مجاہد کی داستان حیات ہے۔ جس میں انہوں نے بڑے خوبصورت انداز میں اپنے اسلام قبول کرنے کا پس منظر بیان کیا ہے اور اپنے تین سالہ تحقیقی دور کے حالات بھی بیان کیے ہیں۔ خاص طور پر اسلام کو  سمجھنے کے لیے انہوں نے مختلف اسکالرز سے ملاقاتوں اورمختلف اسلامی ریسرچ سینٹرز کے دوروں پر مبنی جو  رپورٹ تحریر کی ہے وہ بڑی سبق آموز بھی ہے اور دل آزار بھی جسے پڑھ کر ایک مسلمان کی گردن شرم سے جھک جاتی ہے کہ مسلمان کس طرح طرح مختلف گروہوں میں بٹ چکے ہیں ہر ایک کا اپنا اسلام ہے جو دوسرے کے اسلام سے برعکس ہے۔ انہوں نے اپنی اس کتاب میں بڑے اچھے اور مدلل انداز میں عیسائیت اور عیسائی مشنری کا پرد ہ بھی چاک کیا ہے کہ دنیا کو انسانیت کا درس دینے والے خود کس طرح مذہب کے نام پر عورت کا استحصال کر رہے ہیں۔ نہایت ہی مفید کتاب ہے ضرور مطالعہ کریں.",
+   "origin_url": "https://islamhouse.com/ur/books/339885/",
+   "files": [
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_books/single/ur_Aur_saleeb_toot_gaee.pdf",
+     "ext": "pdf",
+     "size": "1.8 MB"
+    }
+   ]
+  },
+  {
+   "id": "ih-276719-ur",
+   "external_id": "276719",
+   "type": "books",
+   "topic": "stories",
+   "lang": "ur",
+   "title": "اسلام ہی ہمارا انتخاب کیوں ؟",
+   "authors": [
+    "محمد حنیف شاہد"
+   ],
+   "description": "زیر مطالعہ کتاب در اصل محمد حنیف شاہد کی کتاب \" Why Islam is our choice \" کا اردو ترجمہ ہے-جس میں مصنف نے زندگی کے مختلف شعبوں سے تعلق رکھنے والے افراد کے قبول اسلام کے حوالہ سے واقعاتِ زندگی، تجربات، سابقہ عقائد، اسلام کے بارے میں تاثرات اور قبول اسلام کی وجوہات پر مبنی بیانات کو جمع کیا ہے- کتاب میں انتہائی عرق ریزی کے ساتھ کرہ ارض کے طول وعرض میں پھیلی ہوئی مختلف قومیتوں کے رؤساء، دانشور، معززین اور عام مرد و خواتین  کے اسلام اور قرآن کے بارے میں خیالات ومشاہدات پیش کیے گئے ہیں- ضرور مطالعہ کریں.",
+   "origin_url": "https://islamhouse.com/ur/books/276719/",
+   "files": [
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_books/chain/ur_Islam_Hi_Hamara_Intkhab_Kiun/ur_Islam_Hi_Hamara_Intkhab_Kiun_01.pdf",
+     "ext": "pdf",
+     "size": "2.5 MB"
+    },
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_books/chain/ur_Islam_Hi_Hamara_Intkhab_Kiun/ur_Islam_Hi_Hamara_Intkhab_Kiun_02.pdf",
+     "ext": "pdf",
+     "size": "2.5 MB"
+    },
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_books/chain/ur_Islam_Hi_Hamara_Intkhab_Kiun/ur_Islam_Hi_Hamara_Intkhab_Kiun_03.pdf",
+     "ext": "pdf",
+     "size": "2.6 MB"
+    },
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_books/chain/ur_Islam_Hi_Hamara_Intkhab_Kiun/ur_Islam_Hi_Hamara_Intkhab_Kiun_04.pdf",
+     "ext": "pdf",
+     "size": "2.6 MB"
+    },
+    {
+     "url": "https://d1.islamhouse.com/data/ur/ih_books/chain/ur_Islam_Hi_Hamara_Intkhab_Kiun/ur_Islam_Hi_Hamara_Intkhab_Kiun_05.pdf",
+     "ext": "pdf",
+     "size": "1 MB"
     }
    ]
   }
