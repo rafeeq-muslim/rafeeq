@@ -24,7 +24,7 @@ import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group"
 import { TopBar } from "@/components/rafeeq"
-import { useT, type Key } from "@/app/i18n"
+import { isRtl, useT, type Key } from "@/app/i18n"
 import { api, ApiError } from "@/app/lib/api"
 import { AdminOrgs } from "@/app/org/AdminOrgs" // ORG-01: organisations made by the team
 import { AdminLimits } from "./AdminLimits" // plt-admin-limits (owner 2026-10-10)
@@ -202,7 +202,7 @@ function UserRoles({ user }: { user: U }) {
     },
   })
   const diff = roleDiff(saved, roles)
-  const names = (rs: string[]) => rs.map((r) => t(roleKey(r))).join(locale === "ar" ? "، " : ", ")
+  const names = (rs: string[]) => rs.map((r) => t(roleKey(r))).join(isRtl(locale) ? "، " : ", ")
   return (
     <li className="flex flex-col gap-3 rounded-card border-2 bg-card p-4">
       <p>

@@ -29,7 +29,7 @@ import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { DirectionProvider } from "@/components/ui/direction"
 import { Halo, PetalPattern, RafeeqSymbol, YearFlower } from "@/components/rafeeq"
-import { LOCALES, dirOf, translate, useT, type Locale } from "@/app/i18n"
+import { LOCALES, dirOf, loadLocale, translate, useT, type Locale } from "@/app/i18n"
 import { guessLocale, useDevice } from "@/app/stores/device"
 import { useDocumentLocale } from "@/app/AppLayout"
 import { BAR_COLOR, setBarColor } from "@/app/lib/theme"
@@ -76,6 +76,8 @@ export default function Welcome() {
   const [org, setOrg] = React.useState<CodeInfo | null>(null)
   const [busy, setBusy] = React.useState(false)
   const suggested = React.useMemo(() => guessLocale(), [])
+  // PLT-01 R1: the suggested language labels itself in its own words («اردو» on an Urdu phone).
+  React.useEffect(() => void loadLocale(suggested), [suggested])
   const navigate = useNavigate()
   const me = useAuth((s) => s.me)
   const [langChosen, setLangChosen] = React.useState(!!fromLink)

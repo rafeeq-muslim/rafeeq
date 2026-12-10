@@ -57,12 +57,12 @@ export default defineConfig(({ mode }) => ({
       ? { outDir: "dist-review", emptyOutDir: true, copyPublicDir: false }
       : { chunkSizeWarningLimit: 900, rolldownOptions: { output: { chunkFileNames: chunkFileName } } }, // PLT-11 R2: predictable cities-data chunk
   server: { proxy: { "/api": "http://127.0.0.1:8000" } },
-  // The token contrast test (PLT-04) reads these two stylesheets as text.
+  // The token contrast test (PLT-04) reads these stylesheets as text; the Urdu test (PLT-03) reads urdu.css.
   test: {
     environment: "jsdom",
     include: ["src/**/*.test.ts", "src/**/*.test.tsx"],
     setupFiles: ["src/test-setup.ts"],
     testTimeout: 15000,
-    css: { include: [/src\/styles\/tokens\.css/, /src\/index\.css/] },
+    css: { include: [/src\/styles\/tokens\.css/, /src\/index\.css/, /src\/styles\/urdu\.css/] },
   },
 }))

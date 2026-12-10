@@ -22,7 +22,7 @@ import { usePractice } from "./store"
 import { currentPrayer, dayTimes, fastingTimes, formatTime, formatTimeFull, nextPrayer, qiblaBearing, splitDuration, TIME_KEYS, type DayTimes, type YMD } from "./times"
 import { durationLabel, NavRow, prayerName, SectionTitle } from "./ui"
 
-const DATE_TAG: Record<string, string> = { ar: "ar-u-nu-latn", en: "en-US", tl: "fil-PH" }
+const DATE_TAG: Record<string, string> = { ar: "ar-u-nu-latn", en: "en-US", tl: "fil-PH", ur: "ur-PK-u-nu-latn" }
 
 function TodayList({ times, now, tz }: { times: DayTimes; now: Date; tz: string }) {
   const { t } = useT()

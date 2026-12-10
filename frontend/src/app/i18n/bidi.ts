@@ -24,3 +24,27 @@ export function isolateDeep<T>(value: T): T {
   }
   return value
 }
+
+const LRI = "⁦"
+const HAS_AR = new RegExp(`[${AR}]`)
+
+/**
+ * PLT-03 R6 in Urdu: a sentence the server sends in English because the Urdu
+ * is missing keeps its left-to-right order inside the right-to-left page (no
+ * «.the Messenger of Allah)»). Only whole Latin sentences (a letter and a
+ * space, no Arabic script) are isolated, so ids and links are never touched.
+ */
+export function isolateLatin(text: string): string {
+  if (text.includes(LRI) || HAS_AR.test(text) || !/[A-Za-z]/.test(text) || !/\s/.test(text)) return text
+  return LRI + text + PDI
+}
+
+/** Every string in a value (the lesson content), for Urdu. */
+export function isolateLatinDeep<T>(value: T): T {
+  if (typeof value === "string") return isolateLatin(value) as T
+  if (Array.isArray(value)) return value.map(isolateLatinDeep) as T
+  if (value && typeof value === "object") {
+    return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, isolateLatinDeep(v)])) as T
+  }
+  return value
+}

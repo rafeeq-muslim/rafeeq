@@ -66,7 +66,7 @@ export function useDocumentLocale() {
   React.useEffect(() => {
     document.documentElement.lang = locale
     document.documentElement.dir = dir
-    document.title = discreet ? "Notes" : locale === "ar" ? "رفيق" : "Rafeeq"
+    document.title = discreet ? "Notes" : locale === "ar" ? "رفيق" : locale === "ur" ? "رفیق" : "Rafeeq"
   }, [locale, dir, discreet])
   // PLT-05 R3 / PLT-06 R6: the service worker picks a neutral notification icon.
   React.useEffect(() => void saveDiscreet(discreet), [discreet])

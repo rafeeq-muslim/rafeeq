@@ -226,7 +226,8 @@ function Identity() {
         )}
         {!me && (
           <div className="mt-3 flex flex-wrap gap-2">
-            <Button size="sm" variant="celebrate" onClick={() => navigate("/me/account")}>
+            {/* Long labels (Urdu) wrap instead of running out of the card at 320px. */}
+            <Button size="sm" variant="celebrate" className="h-auto min-h-8 max-w-full py-1 whitespace-normal" onClick={() => navigate("/me/account")}>
               {t("home.saveCta")}
             </Button>
           </div>

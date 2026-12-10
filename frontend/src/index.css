@@ -12,6 +12,7 @@
 
 /* Brand typeface (local files, not committed) */
 @import "./styles/fonts.css";
+@import "./styles/urdu.css"; /* PLT-03: Nastaliq for lang="ur" only */
 
 /* Layer 1: brand primitives */
 @import "./styles/tokens.css";

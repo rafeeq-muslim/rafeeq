@@ -36,7 +36,7 @@ import { pushSaved, savedAnswer, useSaved } from "./savedStore"
 import type { DailyCardData, LibraryItemData } from "./types"
 import { unreachable } from "@/app/offline/online"
 
-const DATE_TAG: Record<string, string> = { ar: "ar-u-nu-latn", en: "en-US", tl: "fil-PH" }
+const DATE_TAG: Record<string, string> = { ar: "ar-u-nu-latn", en: "en-US", tl: "fil-PH", ur: "ur-PK-u-nu-latn" }
 
 type AnswerView = SavedAnswerView<SourceCard>
 
@@ -55,6 +55,7 @@ export default function Saved() {
   const libAr = useLibrary("ar", libLangs.includes("ar"))
   const libEn = useLibrary("en", libLangs.includes("en"))
   const libTl = useLibrary("tl", libLangs.includes("tl"))
+  const libUr = useLibrary("ur", libLangs.includes("ur")) // PLT-03
   const answerTexts = new Map(items.filter((e) => e.kind === "answer").flatMap((e) => (savedAnswer(e.ref) ? [[e.ref, savedAnswer(e.ref)!]] : [])))
   // PRD live v3: live source ids are not stored records; they resolve from their saved link.
   const passages = usePassages([...answerTexts.values()].flatMap((a) => a.source_ids).filter((id) => !id.startsWith("live:")))
@@ -66,7 +67,7 @@ export default function Saved() {
   }, [signedIn])
 
   const loading =
-    cards.isLoading || passages.isLoading || [libAr, libEn, libTl].some((q) => q.isLoading && q.fetchStatus !== "idle")
+    cards.isLoading || passages.isLoading || [libAr, libEn, libTl, libUr].some((q) => q.isLoading && q.fetchStatus !== "idle")
   const records = passages.data ?? new Map<string, SourceCard>()
   const answers = new Map<string, AnswerView>()
   for (const [ref, text] of answerTexts) {
@@ -76,7 +77,7 @@ export default function Saved() {
   const approved = {
     cards: new Map<string, DailyCardData>((cards.data?.cards ?? []).map((c) => [c.id, c])),
     library: new Map<string, LibraryItemData>(
-      [libAr, libEn, libTl].flatMap((q) => q.data?.topics.flatMap((tp) => tp.items) ?? []).map((i) => [i.id, i]),
+      [libAr, libEn, libTl, libUr].flatMap((q) => q.data?.topics.flatMap((tp) => tp.items) ?? []).map((i) => [i.id, i]),
     ),
     answers,
   }
@@ -115,7 +116,7 @@ export default function Saved() {
                 // PLT-15 R4: nor is a card or library list that never reached this device.
                 const listOffline =
                   (row.entry.kind === "card" && unreachable(cards)) ||
-                  (row.entry.kind === "library" && [libAr, libEn, libTl].some((q) => unreachable(q)))
+                  (row.entry.kind === "library" && [libAr, libEn, libTl, libUr].some((q) => unreachable(q)))
                 const offline = answerOffline || listOffline
                 return (
                   <li key={key} className="flex items-center gap-3 rounded-card border border-dashed p-4">

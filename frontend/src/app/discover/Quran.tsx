@@ -25,7 +25,7 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { Skeleton } from "@/components/ui/skeleton"
-import { num, useT } from "@/app/i18n"
+import { isRtl, num, useT } from "@/app/i18n"
 import { SURA_AR, SURA_LATIN, suraName } from "@/app/lesson/suras"
 import { AYA_COUNT } from "./ayaCount"
 import { DiscoverBar, SourceLine } from "./parts"
@@ -67,7 +67,7 @@ export function SuraList() {
                   <span className="block text-body font-bold">{suraName(n, locale)}</span>
                   <span className="block text-label text-muted-foreground tabular-nums">{t("discover.quran.ayat", { n: num(AYA_COUNT[n - 1]) })}</span>
                 </span>
-                {locale !== "ar" && (
+                {!isRtl(locale) && (
                   <span lang="ar" dir="rtl" className="font-quran text-h3 text-primary">
                     {SURA_AR[n - 1]}
                   </span>

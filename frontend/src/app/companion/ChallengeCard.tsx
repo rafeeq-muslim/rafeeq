@@ -14,7 +14,7 @@ import { cn } from "@/lib/utils"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { PetalPattern, UnitBloom } from "@/components/rafeeq"
-import { num, useT } from "@/app/i18n"
+import { isRtl, num, useT } from "@/app/i18n"
 import { useContent } from "@/app/learning/useContent"
 import { type Challenge, type Member, challengeApi } from "./api"
 import { useSendError } from "./Chat"
@@ -142,7 +142,7 @@ export function ChallengeCard({ challenge, members = [], className }: { challeng
 
       {names.length > 0 && (
         <p className="mt-3 text-caption text-white/70">
-          {t("cmp.ch.sharedDone", { names: names.join(locale === "ar" ? "، " : ", ") })}
+          {t("cmp.ch.sharedDone", { names: names.join(isRtl(locale) ? "، " : ", ") })}
         </p>
       )}
     </section>

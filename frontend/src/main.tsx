@@ -13,6 +13,8 @@ import { RequireRole } from "@/app/RequireRole"
 import { lazy } from "@/app/offline/lazyRoute" // PLT-15 R1: a screen not yet on the device says it needs a connection
 import { APP_BASE } from "@/app/lib/base"
 import { startInstall } from "@/app/install/store" // PLT-16 R2
+import { loadLocale } from "@/app/i18n"
+import { useDevice } from "@/app/stores/device"
 
 const Welcome = lazy(() => import("@/app/pages/Welcome"))
 const Privacy = lazy(() => import("@/app/pages/Privacy"))
@@ -89,10 +91,14 @@ void refreshSession()
 registerServiceWorker()
 startInstall() // PLT-16 R2: keep the browser's install offer for a tap; nothing opens by itself
 
-createRoot(document.getElementById("root")!).render(
-  <StrictMode>
-    <QueryClientProvider client={queryClient}>
-      <RouterProvider router={router} />
-    </QueryClientProvider>
-  </StrictMode>,
-)
+const render = () =>
+  createRoot(document.getElementById("root")!).render(
+    <StrictMode>
+      <QueryClientProvider client={queryClient}>
+        <RouterProvider router={router} />
+      </QueryClientProvider>
+    </StrictMode>,
+  )
+// PLT-03: an Urdu learner's dictionary (its own chunk) first, so the first
+// screen is not English for a moment; never wait more than 1.5 s for it.
+void Promise.race([loadLocale(useDevice.getState().locale), new Promise((r) => setTimeout(r, 1500))]).finally(render)

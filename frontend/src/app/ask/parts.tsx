@@ -21,7 +21,7 @@ import { Message, MessageContent } from "@/components/ui/message"
 import { Spinner } from "@/components/ui/spinner"
 import { cn } from "@/lib/utils"
 import { AssistantMessage, DangerHelpPanel, HumanHelpButton, ReferralCard, UserMessage } from "@/components/rafeeq"
-import { num, useT } from "@/app/i18n"
+import { isRtl, num, useT } from "@/app/i18n"
 import { suraName } from "@/app/lesson/suras"
 import { groupSources, isHadith, isQuran, liveSummary, segments, sourceLabel } from "./answer"
 import { useSaveAnswer } from "./saved"
@@ -141,7 +141,7 @@ export function ScriptureQuote({ source }: { source: SourceCard }) {
   )
 }
 
-const DATE_TAG: Record<string, string> = { ar: "ar-u-nu-latn", en: "en-US", tl: "fil-PH" }
+const DATE_TAG: Record<string, string> = { ar: "ar-u-nu-latn", en: "en-US", tl: "fil-PH", ur: "ur-PK-u-nu-latn" }
 
 /** PRD live v3 §8: a live record says when it was read and links to its page; never "updated now". */
 function LiveSourceMeta({ source }: { source: SourceCard }) {
@@ -169,7 +169,7 @@ export function LiveSearchNote({ entries }: { entries: LiveSearchEntry[] | undef
   const { t, locale } = useT()
   const { searched, unreachable } = liveSummary(entries)
   if (!searched.length && !unreachable.length) return null
-  const names = (ids: string[]) => ids.map((id) => sourceLabel({ source_id: id, source_name: id }, locale)).join(locale === "ar" ? "، " : ", ")
+  const names = (ids: string[]) => ids.map((id) => sourceLabel({ source_id: id, source_name: id }, locale)).join(isRtl(locale) ? "، " : ", ")
   return (
     <div className="flex flex-col gap-0.5 ps-2 text-caption text-muted-foreground" data-testid="live-search-note">
       {searched.length > 0 && <p>{t("ask.live.searched", { names: names(searched) })}</p>}

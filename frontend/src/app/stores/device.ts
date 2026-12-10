@@ -48,6 +48,7 @@ export function guessLocale(language = typeof navigator !== "undefined" ? naviga
   const l = (language || "ar").toLowerCase()
   if (l.startsWith("ar")) return "ar"
   if (l.startsWith("tl") || l.startsWith("fil")) return "tl"
+  if (l.startsWith("ur")) return "ur" // PLT-01 R1: «اردو» suggested on an Urdu phone
   if (l.startsWith("en")) return "en"
   return "ar"
 }

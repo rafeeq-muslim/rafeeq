@@ -1,0 +1,64 @@
+/* PLT-03 R2 (Urdu, 2026-12-10): Urdu reads in Nastaliq, the script its readers
+   expect, with taller lines than Naskh needs. Noto Nastaliq Urdu (SIL OFL 1.1,
+   licence next to the file) is self-hosted under public/fonts/: outside the
+   precache (fonts/** is on demand, PLT-11 R2) and only ever named under
+   lang="ur", so the browser fetches it for Urdu readers alone; the worker then
+   keeps it for offline use (PLT-11 R1). Arabic subset only: Latin letters and
+   digits keep the app's sans (PLT-03 R4: Latin digits).
+   R3: Sharia text (lang="ar": ayah, hadith, dhikr) inside an Urdu page keeps
+   the Arabic fonts and line heights. Unlayered on purpose: it must win over the
+   inlined Tailwind type scale (@theme inline). */
+@font-face {
+  font-family: "Noto Nastaliq Urdu";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/noto-nastaliq-urdu/NotoNastaliqUrdu-v23-arabic-wght.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+
+:root:lang(ur) {
+  --rf-font-sans: "Noto Nastaliq Urdu", "thmanyah sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --rf-font-display: "Noto Nastaliq Urdu", "thmanyah serif display", "Noto Naskh Arabic Variable", serif;
+  --rf-font-text: "Noto Nastaliq Urdu", "thmanyah serif text", "Noto Naskh Arabic Variable", serif;
+  --text-sm--line-height: 2.2;
+  --text-xs--line-height: 2.2;
+  --leading-tight: 1.9;
+  --leading-snug: 2;
+  --leading-normal: 2.1;
+  --leading-relaxed: 2.3;
+}
+
+/* R3: Arabic inside Urdu (and any other marked language, e.g. an English badge)
+   keeps the brand stacks and leading (copied from tokens.css / Tailwind). */
+:root:lang(ur) :not(:lang(ur)) {
+  --rf-font-sans: "thmanyah sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --rf-font-display: "thmanyah serif display", "Noto Naskh Arabic Variable", "Noto Naskh Arabic", serif;
+  --rf-font-text: "thmanyah serif text", "Noto Naskh Arabic Variable", "Noto Naskh Arabic", serif;
+  --text-sm--line-height: calc(1.25 / 0.875);
+  --text-xs--line-height: calc(1 / 0.75);
+  --leading-tight: 1.25;
+  --leading-snug: 1.375;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+}
+/* In the base layer so a font-quran / font-reading class on the same element still wins. */
+@layer base {
+  :root:lang(ur) [lang]:not(:lang(ur)) {
+    font-family: var(--rf-font-sans);
+  }
+}
+
+/* Nastaliq line heights: about twice the font size (brand scale is ~1.6). An
+   explicit leading-* class still wins through --tw-leading. */
+:root:lang(ur) body {
+  line-height: var(--tw-leading, 40px);
+}
+:root:lang(ur) .text-display:lang(ur) { line-height: var(--tw-leading, 112px); }
+:root:lang(ur) .text-h1:lang(ur) { line-height: var(--tw-leading, 84px); }
+:root:lang(ur) .text-h2:lang(ur) { line-height: var(--tw-leading, 60px); }
+:root:lang(ur) .text-h3:lang(ur) { line-height: var(--tw-leading, 48px); }
+:root:lang(ur) .text-reading:lang(ur) { line-height: var(--tw-leading, 44px); }
+:root:lang(ur) .text-body:lang(ur) { line-height: var(--tw-leading, 40px); }
+:root:lang(ur) .text-label:lang(ur) { line-height: var(--tw-leading, 34px); }
+:root:lang(ur) .text-caption:lang(ur) { line-height: var(--tw-leading, 30px); }

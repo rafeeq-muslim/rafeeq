@@ -1696,4 +1696,7 @@ export const tl: Dict = {
   "ask.personalGeneral.title": "Maaaring iba ang iyong sitwasyon",
   "ask.personalGeneral.body": "Matutulungan ka rito nang pribado ng isang tao mula sa aming team, sa iyong wika.",
   "ask.personalGeneral.action": "Magtanong sa isang tao ngayon",
+  // --- PLT-03-URDU (plt-03-urdu-frontend): Urdu as the fourth language; Tagalog needs native review ---
+  "org.missing.f.ur": "isang sister na mentor sa Urdu",
+  "org.missing.m.ur": "isang brother na mentor sa Urdu",
 }

@@ -128,12 +128,13 @@ function AppHeader({
   )
 }
 
-type LocaleCode = "ar" | "en" | "tl"
+type LocaleCode = "ar" | "en" | "tl" | "ur"
 
 const LOCALES: { code: LocaleCode; label: string; dir: "rtl" | "ltr" }[] = [
   { code: "ar", label: "العربية", dir: "rtl" },
   { code: "en", label: "English", dir: "ltr" },
   { code: "tl", label: "Tagalog", dir: "ltr" },
+  { code: "ur", label: "اردو", dir: "rtl" },
 ]
 
 /**
@@ -160,7 +161,7 @@ function LanguageSwitcher({
         if (l) onValueChange?.(l.code, l.dir)
       }}
       aria-label="اللغة"
-      className={className}
+      className={cn("max-w-full flex-wrap", className)} // four languages wrap on a 320px phone (PLT-03)
     >
       {LOCALES.map((l) => (
         <ToggleGroupItem key={l.code} value={l.code} lang={l.code} dir={l.dir} className="px-4">
