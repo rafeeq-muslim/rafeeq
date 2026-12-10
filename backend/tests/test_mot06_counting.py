@@ -3,6 +3,8 @@ days keep their own date and the learner's local day (R2)."""
 
 from datetime import UTC, datetime, timedelta
 
+from app.core.langs import LANGS
+from app.learning import content
 from tests.cmp_helpers import person
 from tests.conftest import withdraw
 from tests.test_mot06_challenges import brothers, learn, lesson, set_challenge, view
@@ -20,7 +22,8 @@ async def test_mot06_r1_lesson_or_unit_target_must_be_approved(client):
 async def test_mot06_r1_a_lesson_withdrawn_by_the_reviewer_is_not_a_target(client):
     mentor, _, g = await brothers(client, 1)
     reviewer = await person(client, "muhannad-r", roles=("sharia_reviewer",))
-    for lang in ("ar", "en", "tl"):
+    title = content.store().lessons["u2-l1"]["title"]
+    for lang in (lg for lg in LANGS if title.get(lg)):  # every language it is written in (Urdu too, PLT-03)
         await withdraw(client, reviewer.token, "lesson", "u2-l1", lang)
     r = await client.post(f"/api/groups/{g['id']}/challenge", json={"type": "lesson", "target_id": "u2-l1"}, headers=mentor.h)
     assert r.status_code == 422
