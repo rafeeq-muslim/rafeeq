@@ -143,17 +143,20 @@
     "title": {
       "ar": "أخلاقي وسعادتي",
       "en": "My Character and My Happiness",
-      "tl": "Ang Aking Pag-uugali at Kaligayahan"
+      "tl": "Ang Aking Pag-uugali at Kaligayahan",
+      "ur": "میرے اخلاق اور میری سعادت"
     },
     "badge_name": {
       "ar": "أكملت وحدة أخلاقي وسعادتي",
       "en": "Completed My Character and My Happiness",
-      "tl": "Natapos ang Ang Aking Pag-uugali at Kaligayahan"
+      "tl": "Natapos ang Ang Aking Pag-uugali at Kaligayahan",
+      "ur": "میرے اخلاق اور میری سعادت مکمل کر لیا"
     },
     "source_credit": {
       "ar": "دروس هذه الوحدة من كتاب «المختصر المفيد للمسلم الجديد» لمحمد بن الشيبة الشهري، من الموقع الرسمي للكتاب newmuslimguideline.com.",
       "en": "The lessons in this unit are from the book New Muslim Guideline by Muhammad al-Shehri, from the book’s official site newmuslimguideline.com.",
-      "tl": "Ang mga aralin sa yunit na ito ay mula sa aklat na Patnubay Para Sa Bagong Muslim ni Muhammad Ash-Shahrīy, mula sa opisyal na website ng aklat, newmuslimguideline.com."
+      "tl": "Ang mga aralin sa yunit na ito ay mula sa aklat na Patnubay Para Sa Bagong Muslim ni Muhammad Ash-Shahrīy, mula sa opisyal na website ng aklat, newmuslimguideline.com.",
+      "ur": "اس یونٹ کے اسباق محمد بن الشیبہ الشہری کی کتاب «المختصر المفید للمسلم الجدید» کے اردو ایڈیشن سے ہیں، جو کتاب کی سرکاری ویب سائٹ newmuslimguideline.com پر ہے۔"
     },
     "lessons": [
       "u6-l1",

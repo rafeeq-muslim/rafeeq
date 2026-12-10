@@ -5,7 +5,8 @@
   "title": {
     "ar": "من صفات المؤمن",
     "en": "Some Traits of the Believer",
-    "tl": "Ilan sa mga Katangian ng Mananampalataya"
+    "tl": "Ilan sa mga Katangian ng Mananampalataya",
+    "ur": "مومن کے کچھ اوصاف"
   },
   "source": {
     "site_section": "من صفات المؤمن",
@@ -17,7 +18,8 @@
   "review_status": {
     "ar": "in_review",
     "en": "in_review",
-    "tl": "in_review"
+    "tl": "in_review",
+    "ur": "in_review"
   },
   "cards": [
     {
@@ -26,7 +28,8 @@
       "text": {
         "ar": "قال تعالى:",
         "en": "",
-        "tl": "Sinabi ng Allah:"
+        "tl": "Sinabi ng Allah:",
+        "ur": "اللہ تعالیٰ نے فرمایا:"
       },
       "image_url": null,
       "quran": {
@@ -44,7 +47,8 @@
       "text": {
         "ar": "صادقٌ في حديثه ولا يكذب.\nيفي بالعهد والوعد.\nلا يفجر في الخصومة.\nيؤدي الأمانة.\nيحب لأخيه المسلم ما يحب لنفسه.\nكريمٌ.\nيُحسن إلى الناس.\nيصل الرحم.",
         "en": "Honest in speech and does not lie.\nHonors his vows and promises.\nDoes not use foul language when quarrels.\nFulfills trusts to whom they are due.\nLoves for his fellow Muslim what he loves for himself.\nGenerous.\nTreats people kindly.\nUpholds kinship ties.",
-        "tl": "Matapat at hindi nagsisinungaling.\nTinutupad ang kanyang mga pangako.\nHindi lalampas sa mga limitasyon sa pag-aaway.\nPinapangalagaan at ibinabalik ang mga bagay na ipinagkatiwala sa kanya.\nMinamahal niya ang kanyang kapatid na Muslim kung anuman ang gusto niya para sa kanyang sarili.\nMapagbigay.\nMaganda ang pakikitungo sa mga tao.\nBumibisita sa kanyang mga kamag-anak."
+        "tl": "Matapat at hindi nagsisinungaling.\nTinutupad ang kanyang mga pangako.\nHindi lalampas sa mga limitasyon sa pag-aaway.\nPinapangalagaan at ibinabalik ang mga bagay na ipinagkatiwala sa kanya.\nMinamahal niya ang kanyang kapatid na Muslim kung anuman ang gusto niya para sa kanyang sarili.\nMapagbigay.\nMaganda ang pakikitungo sa mga tao.\nBumibisita sa kanyang mga kamag-anak.",
+        "ur": "وہ سچ بولتا ہے، جھوٹ نہیں بولتا۔\nوہ عہد اور وعدے کا پابند ہوتا ہے۔\nکسی سے جھگڑتے وقت بد زبانی نہیں کرتا۔\nامانت ادا کرتا ہے۔\nاپنے مسلمان بھائی کے لیے وہی پسند کرتا ہے جو اپنے لیے پسند کرتا ہے۔\nوہ سخی ہوتا ہے۔\nلوگوں کے ساتھ اچھا سلوک کرتا ہے۔\nصلہ رحمی کرتا ہے۔"
       },
       "image_url": null,
       "quran": null,
@@ -56,7 +60,8 @@
       "text": {
         "ar": "يرضى بقدر الله ويشكره في حال الرخاء ويصبر في حال الضراء.\nيتصف بالحياء.\nيرحم الخلق.\nقلبُه سليمٌ من الأحقاد وجوارحه سليمة من الاعتداء على الغير.\nيعفو عن الناس.\nلا يأكل الربا ولا يتعامل به.\nلا يزني.",
         "en": "Content with what Allah decrees for him, grateful to Allah in times of prosperity and is patient in times of adversity.\nModest.\nShows mercy to all creation.\nHis heart is free of grudges and he does not harm others in any way.\nForgives people.\nAvoids usury.\nDoes not commit adultery.",
-        "tl": "Siya ay nalulugod sa kapalaran at tadhan ng Allah at nagpapasalamat sa Kanya sa kaganapan ng kasaganaan at nagtitimpi sa kaganapan ng pagkabalisa o kagipitan.\nMayumi at mahiyain.\nMahabagin sa mga nilikha.\nAng kanyang puso ay malinis mula sa mga inngit at pagkamuhi, at ang kanyang katawan ay malinis mula sa panananakit sa kapwa.\nMapagpatawad sa mga tao.\nHindi kumakain mula sa Riba at hindi nakikipag-uganayan dito.\nHindi nanganaglunya."
+        "tl": "Siya ay nalulugod sa kapalaran at tadhan ng Allah at nagpapasalamat sa Kanya sa kaganapan ng kasaganaan at nagtitimpi sa kaganapan ng pagkabalisa o kagipitan.\nMayumi at mahiyain.\nMahabagin sa mga nilikha.\nAng kanyang puso ay malinis mula sa mga inngit at pagkamuhi, at ang kanyang katawan ay malinis mula sa panananakit sa kapwa.\nMapagpatawad sa mga tao.\nHindi kumakain mula sa Riba at hindi nakikipag-uganayan dito.\nHindi nanganaglunya.",
+        "ur": "اللہ کے ہر فیصلے سے مطمئن ہوتا ہے، خوش حالی کے وقت اس کا شکر ادا کرتا ہے اور پریشانی کے وقت صبر سے کام لیتا ہے۔\nحیا کے وصف سے متصف ہوتا ہے۔\nاللہ کی مخلوق پر رحم کرتا ہے۔\nاس کا دل کینہ کپٹ سے پاک اور اس کے اعضا کسی پر زیادتی کرنے سے محفوظ رہتے ہیں۔\nدرگزر سے کام لیتا ہے۔\nسود نہیں کھاتا اور سودی لین دین نہیں کرتا۔\nزنا نہیں کرتا۔"
       },
       "image_url": null,
       "quran": null,
@@ -68,7 +73,8 @@
       "text": {
         "ar": "لا يشرب الخمر.\nيحسن إلى جيرانه.\nلا يظلم ولا يغدر.\nلا يسرق ولا يحتال.\nبارٌّ بوالديه، وإن كانوا غير مسلمين، ويطيعهم في المعروف.\nيربي أولاده على الفضيلة، ويأمرهم بالواجبات الشرعية، وينهاهم عن الرذيلة والمحرمات.\nلا يتشبه بأفعال غير المسلمين في خصائصهم الدينية أو العادات التي أصبحت ميزةً وشعاراً لهم.",
         "en": "Does not drink alcohol.\nTreats his neighbors well.\nDoes not oppress or betray.\nDoes not steal or defraud.\nDutiful to his parents, even if they are not Muslims, and obeys in doing good.\nBrings up his children and teaches them virtues and good characters, and commands them to do their religious duties and forbids them from vice and all prohibitions.\nDoes not imitate non-Muslims in what is peculiar to their religions or the habits that have become distinctive signs of them.",
-        "tl": "Hindi umiinom ng alak.\nMabuti ang pakikitungo sa kanyang kapitbahay.\nHindi nanloloko at nang-aapi ng kapwa.\nIniiwasan ang mga pagnanakaw at pandaraya.\nMabuti ang pakikitungo sa kanyang mga magulang, kahit na hindi sila Muslim at sumusunod sa kanilang mabubuting utos.\nDinidisplina ang kanyang mga anak sa kabutihan at nag-uutos sa kanila sa paggawa ng mga pagsamba, at nagbabawal sa paggawa ng kasamaan at ipinagbabawal.\nHindi gumagaya sa mga gawaing hindi Muslim na mayroong marka at palatandaan ng kanilang relihiyon at tradisyonal na mga kilos."
+        "tl": "Hindi umiinom ng alak.\nMabuti ang pakikitungo sa kanyang kapitbahay.\nHindi nanloloko at nang-aapi ng kapwa.\nIniiwasan ang mga pagnanakaw at pandaraya.\nMabuti ang pakikitungo sa kanyang mga magulang, kahit na hindi sila Muslim at sumusunod sa kanilang mabubuting utos.\nDinidisplina ang kanyang mga anak sa kabutihan at nag-uutos sa kanila sa paggawa ng mga pagsamba, at nagbabawal sa paggawa ng kasamaan at ipinagbabawal.\nHindi gumagaya sa mga gawaing hindi Muslim na mayroong marka at palatandaan ng kanilang relihiyon at tradisyonal na mga kilos.",
+        "ur": "شراب نہیں پیتا۔\nپڑوسیوں کے ساتھ اچھا برتاؤ کرتا ہے۔\nظلم نہیں کرتا اور دھوکہ نہیں دیتا۔\nچوری نہیں کرتا اور مکاری نہیں کرتا۔\nوالدین کی فرماں برداری کرتا ہے، چاہے وہ غیر مسلم ہی کیوں نہ ہوں اور بھلے کاموں میں ان کی بات مانتا ہے۔\nوہ اپنی اولاد کی تربیت عمدہ طریقے سے کرتا ہے، انھیں شرعی واجبات کی ادائیگی کا حکم دیتا ہے اور گندی باتوں اور حرام چیزوں سے روکتا ہے۔\nوہ غیر مسلموں کے دینی خصائص اور ایسی عادات میں جو ان کے شعار اور خصوصی پہچان کی حیثیت رکھتے ہوں ان کی مشابہت اختیار نہیں کرتا۔"
       },
       "image_url": null,
       "quran": null,
@@ -81,12 +87,14 @@
       "text": {
         "ar": "يذكر من صفات المؤمن في معاملة الناس: الصدق والوفاء بالعهد وأداء الأمانة وصلة الرحم",
         "en": "Names traits of the believer in dealing with people: honesty, keeping promises, fulfilling trusts, kinship ties",
-        "tl": "Nasasabi ang mga katangian ng mananampalataya sa pakikitungo sa tao: katapatan, pagtupad sa pangako, pag-iingat ng ipinagkatiwala, pagbisita sa kamag-anak"
+        "tl": "Nasasabi ang mga katangian ng mananampalataya sa pakikitungo sa tao: katapatan, pagtupad sa pangako, pag-iingat ng ipinagkatiwala, pagbisita sa kamag-anak",
+        "ur": "لوگوں کے ساتھ معاملے میں مومن کے اوصاف بتاتا ہے: سچائی، عہد کی پابندی، امانت کی ادائیگی اور صلہ رحمی"
       },
       "label": {
         "ar": "صفات المؤمن مع الناس",
         "en": "The believer’s character with people",
-        "tl": "Ang ugali ng mananampalataya sa kapwa"
+        "tl": "Ang ugali ng mananampalataya sa kapwa",
+        "ur": "لوگوں کے ساتھ مومن کے اوصاف"
       },
       "cards": [
         "u6-l2-c2",
@@ -99,12 +107,14 @@
       "text": {
         "ar": "يعرف حال قلب المؤمن مع قدر الله ومع الناس",
         "en": "Knows the state of the believer’s heart toward Allah’s decree and toward people",
-        "tl": "Alam ang kalagayan ng puso ng mananampalataya sa tadhana ng Allah at sa kapwa"
+        "tl": "Alam ang kalagayan ng puso ng mananampalataya sa tadhana ng Allah at sa kapwa",
+        "ur": "جانتا ہے کہ اللہ کے فیصلے اور لوگوں کے ساتھ مومن کے دل کی کیا حالت ہوتی ہے"
       },
       "label": {
         "ar": "قلب المؤمن",
         "en": "The believer’s heart",
-        "tl": "Ang puso ng mananampalataya"
+        "tl": "Ang puso ng mananampalataya",
+        "ur": "مومن کا دل"
       },
       "cards": [
         "u6-l2-c3"
@@ -116,12 +126,14 @@
       "text": {
         "ar": "يعرف ما يجتنبه المؤمن: الربا والزنا والخمر والظلم والسرقة",
         "en": "Knows what the believer avoids: usury, adultery, alcohol, oppression and theft",
-        "tl": "Alam ang iniiwasan ng mananampalataya: Riba, pangangalunya, alak, pang-aapi at pagnanakaw"
+        "tl": "Alam ang iniiwasan ng mananampalataya: Riba, pangangalunya, alak, pang-aapi at pagnanakaw",
+        "ur": "جانتا ہے کہ مومن کن چیزوں سے بچتا ہے: سود، زنا، شراب، ظلم اور چوری"
       },
       "label": {
         "ar": "ما يجتنبه المؤمن",
         "en": "What the believer stays away from",
-        "tl": "Ang iniiwasan ng mananampalataya"
+        "tl": "Ang iniiwasan ng mananampalataya",
+        "ur": "مومن کن چیزوں سے بچتا ہے"
       },
       "cards": [
         "u6-l2-c3",
@@ -134,12 +146,14 @@
       "text": {
         "ar": "يعرف حق الوالدين والجيران في الدرس",
         "en": "Knows what the lesson says about parents and neighbours",
-        "tl": "Alam ang sinasabi ng aralin tungkol sa mga magulang at kapitbahay"
+        "tl": "Alam ang sinasabi ng aralin tungkol sa mga magulang at kapitbahay",
+        "ur": "سبق کے مطابق والدین اور پڑوسیوں کا حق جانتا ہے"
       },
       "label": {
         "ar": "حق الوالدين والجيران",
         "en": "The rights of parents and neighbours",
-        "tl": "Ang karapatan ng mga magulang at kapitbahay"
+        "tl": "Ang karapatan ng mga magulang at kapitbahay",
+        "ur": "والدین اور پڑوسیوں کا حق"
       },
       "cards": [
         "u6-l2-c4"
@@ -161,7 +175,8 @@
       "prompt": {
         "ar": "المؤمن في حديثه:",
         "en": "In his speech, the believer is:",
-        "tl": "Sa kanyang pananalita, ang mananampalataya ay:"
+        "tl": "Sa kanyang pananalita, ang mananampalataya ay:",
+        "ur": "مومن اپنی بات چیت میں:"
       },
       "options": [
         {
@@ -169,7 +184,8 @@
           "text": {
             "ar": "صادق لا يكذب",
             "en": "honest and does not lie",
-            "tl": "matapat at hindi nagsisinungaling"
+            "tl": "matapat at hindi nagsisinungaling",
+            "ur": "سچ بولتا ہے، جھوٹ نہیں بولتا"
           }
         },
         {
@@ -177,7 +193,8 @@
           "text": {
             "ar": "يكذب أحيانًا",
             "en": "sometimes lies",
-            "tl": "paminsan-minsang nagsisinungaling"
+            "tl": "paminsan-minsang nagsisinungaling",
+            "ur": "کبھی کبھی جھوٹ بولتا ہے"
           }
         },
         {
@@ -185,7 +202,8 @@
           "text": {
             "ar": "يكتم الحق",
             "en": "He hides the truth",
-            "tl": "Itinatago niya ang katotohanan"
+            "tl": "Itinatago niya ang katotohanan",
+            "ur": "حق کو چھپاتا ہے"
           }
         }
       ],
@@ -203,7 +221,8 @@
       "prompt": {
         "ar": "صِل كل أمر بما يفعله المؤمن تجاهه",
         "en": "Match each thing with what the believer does with it",
-        "tl": "Itugma ang bawat bagay sa ginagawa ng mananampalataya rito"
+        "tl": "Itugma ang bawat bagay sa ginagawa ng mananampalataya rito",
+        "ur": "ہر چیز کو اس سے ملائیں جو مومن اس کے ساتھ کرتا ہے"
       },
       "left": [
         {
@@ -211,7 +230,8 @@
           "text": {
             "ar": "العهد والوعد",
             "en": "Vows and promises",
-            "tl": "Mga pangako"
+            "tl": "Mga pangako",
+            "ur": "عہد اور وعدہ"
           }
         },
         {
@@ -219,7 +239,8 @@
           "text": {
             "ar": "الأمانة",
             "en": "Trusts",
-            "tl": "Ang ipinagkatiwala sa kanya"
+            "tl": "Ang ipinagkatiwala sa kanya",
+            "ur": "امانت"
           }
         },
         {
@@ -227,7 +248,8 @@
           "text": {
             "ar": "الرحم",
             "en": "Kinship ties",
-            "tl": "Mga kamag-anak"
+            "tl": "Mga kamag-anak",
+            "ur": "رشتہ داری"
           }
         }
       ],
@@ -237,7 +259,8 @@
           "text": {
             "ar": "يؤديها",
             "en": "he fulfills them",
-            "tl": "ibinabalik niya"
+            "tl": "ibinabalik niya",
+            "ur": "اسے ادا کرتا ہے"
           }
         },
         {
@@ -245,7 +268,8 @@
           "text": {
             "ar": "يصلها",
             "en": "he upholds them",
-            "tl": "binibisita niya"
+            "tl": "binibisita niya",
+            "ur": "اسے جوڑے رکھتا ہے"
           }
         },
         {
@@ -253,7 +277,8 @@
           "text": {
             "ar": "يفي بهما",
             "en": "he honors them",
-            "tl": "tinutupad niya"
+            "tl": "tinutupad niya",
+            "ur": "ان کا پابند رہتا ہے"
           }
         }
       ],
@@ -284,7 +309,8 @@
       "prompt": {
         "ar": "المؤمن في حال الرخاء وفي حال الضراء:",
         "en": "In times of prosperity and of adversity, the believer:",
-        "tl": "Sa panahon ng kasaganaan at ng kagipitan, ang mananampalataya ay:"
+        "tl": "Sa panahon ng kasaganaan at ng kagipitan, ang mananampalataya ay:",
+        "ur": "خوش حالی اور پریشانی کے وقت مومن:"
       },
       "options": [
         {
@@ -292,7 +318,8 @@
           "text": {
             "ar": "يسخط على قدر الله في الضراء",
             "en": "is angry at Allah’s decree in adversity",
-            "tl": "nagagalit sa tadhana ng Allah sa kagipitan"
+            "tl": "nagagalit sa tadhana ng Allah sa kagipitan",
+            "ur": "پریشانی میں اللہ کے فیصلے پر ناراض ہوتا ہے"
           }
         },
         {
@@ -300,7 +327,8 @@
           "text": {
             "ar": "يشكر في الرخاء ويسخط في الضراء",
             "en": "Grateful in ease, resentful in hardship",
-            "tl": "Nagpapasalamat sa ginhawa, nagagalit sa kahirapan"
+            "tl": "Nagpapasalamat sa ginhawa, nagagalit sa kahirapan",
+            "ur": "خوش حالی میں شکر کرتا ہے اور پریشانی میں ناراض ہوتا ہے"
           }
         },
         {
@@ -308,7 +336,8 @@
           "text": {
             "ar": "يشكر الله في الرخاء، ويصبر في الضراء",
             "en": "is grateful to Allah in prosperity and patient in adversity",
-            "tl": "nagpapasalamat sa Allah sa kasaganaan at nagtitimpi sa kagipitan"
+            "tl": "nagpapasalamat sa Allah sa kasaganaan at nagtitimpi sa kagipitan",
+            "ur": "خوش حالی میں اللہ کا شکر ادا کرتا ہے اور پریشانی میں صبر سے کام لیتا ہے"
           }
         }
       ],
@@ -327,7 +356,8 @@
       "prompt": {
         "ar": "صِل كلًّا بحال المؤمن معه",
         "en": "Match each with how the believer deals with it",
-        "tl": "Itugma ang bawat isa sa pakikitungo ng mananampalataya rito"
+        "tl": "Itugma ang bawat isa sa pakikitungo ng mananampalataya rito",
+        "ur": "ہر ایک کو اس سے ملائیں کہ مومن اس کے ساتھ کیسا ہوتا ہے"
       },
       "left": [
         {
@@ -335,7 +365,8 @@
           "text": {
             "ar": "قلب المؤمن",
             "en": "The believer’s heart",
-            "tl": "Ang puso ng mananampalataya"
+            "tl": "Ang puso ng mananampalataya",
+            "ur": "مومن کا دل"
           }
         },
         {
@@ -343,7 +374,8 @@
           "text": {
             "ar": "الربا",
             "en": "Usury",
-            "tl": "Ang Riba"
+            "tl": "Ang Riba",
+            "ur": "سود"
           }
         },
         {
@@ -351,7 +383,8 @@
           "text": {
             "ar": "الناس",
             "en": "People",
-            "tl": "Ang mga tao"
+            "tl": "Ang mga tao",
+            "ur": "لوگ"
           }
         }
       ],
@@ -361,7 +394,8 @@
           "text": {
             "ar": "لا يأكله ولا يتعامل به",
             "en": "he avoids it",
-            "tl": "hindi siya kumakain mula rito"
+            "tl": "hindi siya kumakain mula rito",
+            "ur": "نہ اسے کھاتا ہے نہ اس کا لین دین کرتا ہے"
           }
         },
         {
@@ -369,7 +403,8 @@
           "text": {
             "ar": "يعفو عنهم",
             "en": "he forgives them",
-            "tl": "pinapatawad niya sila"
+            "tl": "pinapatawad niya sila",
+            "ur": "ان سے درگزر کرتا ہے"
           }
         },
         {
@@ -377,7 +412,8 @@
           "text": {
             "ar": "سليم من الأحقاد",
             "en": "is free of grudges",
-            "tl": "ay malinis mula sa inggit at pagkamuhi"
+            "tl": "ay malinis mula sa inggit at pagkamuhi",
+            "ur": "کینہ کپٹ سے پاک ہوتا ہے"
           }
         }
       ],
@@ -409,7 +445,8 @@
       "prompt": {
         "ar": "مما يجتنبه المؤمن:",
         "en": "Among what the believer avoids:",
-        "tl": "Kabilang sa iniiwasan ng mananampalataya:"
+        "tl": "Kabilang sa iniiwasan ng mananampalataya:",
+        "ur": "مومن جن چیزوں سے بچتا ہے ان میں سے:"
       },
       "options": [
         {
@@ -417,7 +454,8 @@
           "text": {
             "ar": "صلة الرحم، والإحسان إلى الجيران",
             "en": "Upholding kinship ties and treating neighbours well",
-            "tl": "Pagbisita sa kamag-anak at mabuting pakikitungo sa kapitbahay"
+            "tl": "Pagbisita sa kamag-anak at mabuting pakikitungo sa kapitbahay",
+            "ur": "صلہ رحمی، اور پڑوسیوں کے ساتھ اچھا برتاؤ"
           }
         },
         {
@@ -425,7 +463,8 @@
           "text": {
             "ar": "الربا، والزنا، وشرب الخمر",
             "en": "Usury, adultery and drinking alcohol",
-            "tl": "Riba, pangangalunya at pag-inom ng alak"
+            "tl": "Riba, pangangalunya at pag-inom ng alak",
+            "ur": "سود، زنا اور شراب پینا"
           }
         },
         {
@@ -433,7 +472,8 @@
           "text": {
             "ar": "الصدق، والوفاء بالعهد",
             "en": "Truthfulness and keeping promises",
-            "tl": "Katapatan at pagtupad sa pangako"
+            "tl": "Katapatan at pagtupad sa pangako",
+            "ur": "سچائی، اور عہد کی پابندی"
           }
         }
       ],
@@ -451,7 +491,8 @@
       "prompt": {
         "ar": "المؤمن مع والديه وإن كانا غير مسلمَين:",
         "en": "With his parents, even if they are not Muslims, the believer:",
-        "tl": "Sa kanyang mga magulang, kahit hindi sila Muslim, ang mananampalataya ay:"
+        "tl": "Sa kanyang mga magulang, kahit hindi sila Muslim, ang mananampalataya ay:",
+        "ur": "اپنے والدین کے ساتھ، چاہے وہ غیر مسلم ہوں، مومن:"
       },
       "options": [
         {
@@ -459,7 +500,8 @@
           "text": {
             "ar": "لا يبرّهما لأنهما غير مسلمَين",
             "en": "is not dutiful to them because they are not Muslims",
-            "tl": "hindi mabuti ang pakikitungo sa kanila dahil hindi sila Muslim"
+            "tl": "hindi mabuti ang pakikitungo sa kanila dahil hindi sila Muslim",
+            "ur": "ان کے ساتھ اچھا سلوک نہیں کرتا کیوں کہ وہ غیر مسلم ہیں"
           }
         },
         {
@@ -467,7 +509,8 @@
           "text": {
             "ar": "يطيعهما في كل شيء ولو في معصية",
             "en": "He obeys them in everything, even in sin",
-            "tl": "Sinusunod niya sila sa lahat, kahit sa kasalanan"
+            "tl": "Sinusunod niya sila sa lahat, kahit sa kasalanan",
+            "ur": "ہر بات میں ان کی بات مانتا ہے، چاہے گناہ میں ہو"
           }
         },
         {
@@ -475,7 +518,8 @@
           "text": {
             "ar": "بارّ بهما، ويطيعهما في المعروف",
             "en": "is dutiful to them and obeys them in doing good",
-            "tl": "mabuti ang pakikitungo sa kanila at sumusunod sa kanilang mabubuting utos"
+            "tl": "mabuti ang pakikitungo sa kanila at sumusunod sa kanilang mabubuting utos",
+            "ur": "ان کی فرماں برداری کرتا ہے، اور بھلے کاموں میں ان کی بات مانتا ہے"
           }
         }
       ],
@@ -493,7 +537,8 @@
       "prompt": {
         "ar": "المؤمن مع جيرانه:",
         "en": "With his neighbours, the believer:",
-        "tl": "Sa kanyang mga kapitbahay, ang mananampalataya ay:"
+        "tl": "Sa kanyang mga kapitbahay, ang mananampalataya ay:",
+        "ur": "اپنے پڑوسیوں کے ساتھ مومن:"
       },
       "options": [
         {
@@ -501,7 +546,8 @@
           "text": {
             "ar": "يحسن إليهم",
             "en": "treats them well",
-            "tl": "mabuti ang pakikitungo sa kanila"
+            "tl": "mabuti ang pakikitungo sa kanila",
+            "ur": "ان کے ساتھ اچھا برتاؤ کرتا ہے"
           }
         },
         {
@@ -509,7 +555,8 @@
           "text": {
             "ar": "يعتدي عليهم",
             "en": "harms them",
-            "tl": "nananakit sa kanila"
+            "tl": "nananakit sa kanila",
+            "ur": "ان پر زیادتی کرتا ہے"
           }
         },
         {
@@ -517,7 +564,8 @@
           "text": {
             "ar": "يقاطعهم",
             "en": "He cuts them off",
-            "tl": "Pinuputol niya ang ugnayan sa kanila"
+            "tl": "Pinuputol niya ang ugnayan sa kanila",
+            "ur": "ان سے تعلق توڑ لیتا ہے"
           }
         }
       ],
@@ -535,7 +583,8 @@
       "prompt": {
         "ar": "هل يسرق المؤمن أو يحتال؟",
         "en": "Does the believer steal or defraud?",
-        "tl": "Nagnanakaw o nandaraya ba ang mananampalataya?"
+        "tl": "Nagnanakaw o nandaraya ba ang mananampalataya?",
+        "ur": "کیا مومن چوری یا مکاری کرتا ہے؟"
       },
       "options": [
         {
@@ -543,7 +592,8 @@
           "text": {
             "ar": "نعم، إذا احتاج",
             "en": "Yes, if he is in need",
-            "tl": "Oo, kapag nangangailangan"
+            "tl": "Oo, kapag nangangailangan",
+            "ur": "ہاں، اگر ضرورت ہو"
           }
         },
         {
@@ -551,7 +601,8 @@
           "text": {
             "ar": "لا يسرق ولا يحتال",
             "en": "He does not steal or defraud",
-            "tl": "Iniiwasan niya ang pagnanakaw at pandaraya"
+            "tl": "Iniiwasan niya ang pagnanakaw at pandaraya",
+            "ur": "نہ چوری کرتا ہے نہ مکاری"
           }
         },
         {
@@ -559,7 +610,8 @@
           "text": {
             "ar": "يسرق من غير المسلمين",
             "en": "He steals from non-Muslims",
-            "tl": "Nagnanakaw siya sa mga hindi Muslim"
+            "tl": "Nagnanakaw siya sa mga hindi Muslim",
+            "ur": "غیر مسلموں سے چوری کرتا ہے"
           }
         }
       ],
@@ -580,5 +632,14 @@
       "reason": "repeats the section title (shown as the lesson title)"
     }
   ],
-  "notes": "Section «من صفات المؤمن». In the spreadsheet the English row for the verse (8:2) has no \"Allah says:\" lead-in, so the English text of card 1 is empty and the card shows only the verse. The traits are split into three cards in the same order in all three languages (22 traits each)."
+  "notes": "Section «من صفات المؤمن». In the spreadsheet the English row for the verse (8:2) has no \"Allah says:\" lead-in, so the English text of card 1 is empty and the card shows only the verse. The traits are split into three cards in the same order in all three languages (22 traits each).",
+  "edited": [
+    {
+      "card": "u6-l2-c4",
+      "lang": "ur",
+      "from": "مکاری نہی",
+      "to": "مکاری نہیں کرتا۔",
+      "why": "a word the Urdu edition cuts off completed («نہي»)"
+    }
+  ]
 }
