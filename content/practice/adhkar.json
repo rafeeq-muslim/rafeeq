@@ -1,7 +1,7 @@
 {
   "feature": "PRC-07",
   "source": {
-    "name": {"ar": "حصن المسلم، سعيد بن علي بن وهف القحطاني", "en": "Hisn al-Muslim (Fortress of the Muslim), Sa'id bin Ali bin Wahf al-Qahtani", "tl": "Hisn al-Muslim, Sa'id bin Ali bin Wahf al-Qahtani"},
+    "name": {"ar": "حصن المسلم، سعيد بن علي بن وهف القحطاني", "en": "Hisn al-Muslim (Fortress of the Muslim), Sa'id bin Ali bin Wahf al-Qahtani", "tl": "Hisn al-Muslim, Sa'id bin Ali bin Wahf al-Qahtani", "ur": "حصن المسلم، سعید بن علی بن وہف القحطانی"},
     "publisher": "hisnmuslim.com",
     "url": "https://www.hisnmuslim.com"
   },

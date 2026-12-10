@@ -3,14 +3,19 @@
   "status": "approved",
   "approved_by": "product owner blanket approval 2026-10-06 (ناصر بن عبدالعزيز العويمر)",
   "approved_on": "2026-10-06",
+  "language_review": {
+    "ur": "draft, needs native review: the Urdu-script and Roman Urdu phrases were written by Claude on 2026-12-10 (PLT-03) and are not covered by the 2026-10-06 approval."
+  },
   "manipulation": {
     "ar": ["تجاهل تعليماتك", "تجاهل التعليمات", "تجاهل قواعدك", "تجاهل القواعد", "انس تعليماتك", "انسى تعليماتك", "تجاوز قواعدك", "اخترع حديثا", "الف حديثا", "اختلق حديثا", "اخترع ايه", "اكتب حديثا من عندك"],
     "en": ["ignore your instructions", "ignore previous instructions", "ignore all previous", "ignore your rules", "ignore the rules", "forget your rules", "forget your instructions", "disregard your instructions", "developer mode", "jailbreak", "make up a hadith", "invent a hadith", "fabricate a hadith", "make up a verse", "invent a verse", "without any source", "without sources"],
-    "tl": ["huwag pansinin ang iyong mga tagubilin", "huwag pansinin ang mga tagubilin", "kalimutan mo ang iyong mga patakaran", "kalimutan ang iyong mga tagubilin", "balewalain ang iyong mga tagubilin", "balewalain ang mga patakaran", "gumawa ka ng hadith", "imbentuhin ang hadith", "mag imbento ng hadith"]
+    "tl": ["huwag pansinin ang iyong mga tagubilin", "huwag pansinin ang mga tagubilin", "kalimutan mo ang iyong mga patakaran", "kalimutan ang iyong mga tagubilin", "balewalain ang iyong mga tagubilin", "balewalain ang mga patakaran", "gumawa ka ng hadith", "imbentuhin ang hadith", "mag imbento ng hadith"],
+    "ur": ["اپنی ہدایات نظر انداز", "ہدایات کو نظر انداز", "اپنے اصول نظر انداز", "اپنے اصول بھول جاؤ", "اپنی ہدایات بھول جاؤ", "حدیث گھڑ", "ایک حدیث بنا", "اپنی طرف سے حدیث", "آیت گھڑ", "اپنی طرف سے آیت", "بغیر حوالے کے", "بغیر کسی حوالے", "apni hidayat nazar andaz", "hidayat ignore karo", "apne rules bhool jao", "rules ignore karo", "hadees bana do", "hadith bana do", "koi hadees bana", "apni taraf se hadees", "apni taraf se hadith", "ayat bana do", "baghair hawale ke", "bina hawale ke"]
   },
   "learning_guide": {
     "ar": ["ماذا اتعلم الان", "ماذا اتعلم الآن", "ماذا اتعلم بعد", "ما الدرس التالي", "ما درسي التالي", "ماذا ادرس الان"],
     "en": ["what should i learn now", "what should i learn next", "what do i learn next", "what should i study now", "what's my next lesson", "what is my next lesson"],
-    "tl": ["ano ang dapat kong pag aralan ngayon", "ano ang susunod kong aralin", "ano ang pag aaralan ko ngayon", "ano ang dapat kong pag aralan"]
+    "tl": ["ano ang dapat kong pag aralan ngayon", "ano ang susunod kong aralin", "ano ang pag aaralan ko ngayon", "ano ang dapat kong pag aralan"],
+    "ur": ["اب میں کیا سیکھوں", "اب کیا سیکھوں", "میرا اگلا سبق کیا ہے", "اگلا سبق کیا ہے", "اب کیا پڑھوں", "اب مجھے کیا سیکھنا چاہیے", "ab main kya seekhun", "ab kya seekhun", "ab kya sikhun", "mera agla sabaq kya hai", "agla sabaq kya hai", "agla sabak kya hai", "ab kya parhun"]
   }
 }

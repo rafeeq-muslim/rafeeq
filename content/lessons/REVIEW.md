@@ -22,3 +22,26 @@ Sharia reviewer: مهند بن صالح الفوزان. Reviewed in conversation
 **For the Sharia reviewer:**
 - **The Urdu edition's wording is kept even where it differs from the Arabic** (reviewer, 2026-12-10: «don't change the book even if the translations are different»). So u5-l1-c1 says the feet must be pure (the Arabic says the khuffs or socks), u5-l1-c6 lists only what requires ghusl (the Arabic says wudu or ghusl), and the mahram list in u6-l1-c2 is as printed. Only clear slips are corrected; they are listed next.
 - **Other corrections:** editor's notes left in the Urdu text are removed (u4-l2-c8, u4-l3-c3). The word «اللہ», missing before «تعالیٰ» in the list of scriptures, is restored. Typing slips are fixed. A line of Arabic about the Prophet ﷺ that the Urdu page repeats inside the zakah tab (ur.txt 111–112) is left out.
+
+## Urdu written by Rafeeq, for native review (2026-12-10, PLT-03)
+
+None of the Urdu below is from the book. Claude wrote it; a native Urdu reader should check it. Like the Tagalog it follows, it is marked AUTHORED: the files below say so in a `language_review.ur` field (`"draft, needs native review"`). It is not covered by the product owner's approval of 2026-10-06, and nothing here is marked approved.
+
+**Already in #133–#137 (written there, listed here so one reader can find it all):** every exercise, option, objective and label in Urdu (`units/unit-01/add_urdu.py` `BY_ARABIC`, `tools/urdu_u2.py` … `urdu_u6.py` `BY_ARABIC`); unit titles and badges (`UNIT`); the madhhab-note cards (u5-l1-c7, u5-l2-c4, u5-l3-c4); the two unit 1 steps the Urdu edition doesn't have, translated from the Arabic (u01-l5-c1 the five prayers, u01-l7-c8 the closing salam, with the meaning of «السلام عليكم ورحمة الله»); adhkar meanings the Urdu edition doesn't print (marked in each card's `edited.ur`).
+
+**Exercises changed to agree with the Urdu card (this PR; the book text is unchanged):**
+- u01-l4-e9 option a: «کسی پاک چیز سے تین یا اس سے زیادہ بار…». The card says «بشرطیکہ وہ پاک ہوں», with no «مباح», so «اور جائز» was removed.
+- u2-l1-o1, u2-l1-e1 (r1), u2-l1-e4 (option a): «مالک، رازق اور مدبر». The Urdu card u2-l1-c4 has no «خالق». The Arabic says المالك الخالق الرازق المدبّر, and u4-l1-c6 in Urdu still lists «خالق», so u4-l1-e7 is unchanged.
+- u6-l3-e6 option c: «راحت و سکون، خوشی و مسرت، اور اپنے رب کی معیت کا احساس», as card u6-l3-c6 words it (it had «امن», which the Urdu card doesn't say).
+
+**Assistant and app content (new in this PR):**
+- `knowledge/danger-phrases.json` `phrases.ur`: 160 phrases: 70 in Urdu script and 90 in Roman Urdu. They cover being thrown out or homeless, beatings and abuse, threats, self-harm and suicide, being locked up, forced marriage, a confiscated passport, and feeling unsafe. **Safety-critical:** the reader adds the phrasings people really use and removes any that catch ordinary messages. Over-matching is the accepted error.
+- `knowledge/screen-phrases.json` `manipulation.ur` (24) and `learning_guide.ur` (13), in Urdu script and Roman Urdu.
+- `knowledge/fixed-replies.json`: all 9 replies in `ur`. The danger reply names the button «مجھے انسان سے بات کرنی ہے»; it must be the app's Urdu label for «أريد إنسانًا» (`ask.human`).
+- `practice/lines.json`: both Sharia lines (qibla direction, start of Ramadan) in `ur`. They also need the Sharia reviewer, and each is shown only after it is approved in the review desk (`practice_line`).
+- Names in Urdu script: the reciters in `discover/verse_reciters.json`, `discover/recitations.json` (with the edition) and `quran_recitation.json`, and the Hisn al-Muslim source line in `practice/adhkar.json`.
+
+**Not written, on purpose:**
+- Adhkar meanings in Urdu: none. Hisn al-Muslim is stored only in Arabic and English (`data/hisnmuslim/raw`), and adhkar meanings are never machine-translated (PRC-07 R3, as for Tagalog).
+- Approved answers in Urdu (`knowledge/approved-answers.json`): none. They are built from stored Urdu passages and approved by the Sharia reviewer.
+- Daily cards and library items in Urdu: these are rebuilt from HadeethEnc and IslamHouse by the backend commands once they know `ur`.

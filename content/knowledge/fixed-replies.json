@@ -3,51 +3,63 @@
   "status": "approved",
   "approved_by": "product owner blanket approval 2026-10-06 (ناصر بن عبدالعزيز العويمر)",
   "approved_on": "2026-10-06",
+  "language_review": {
+    "ur": "draft, needs native review: written by Claude on 2026-12-10 (PLT-03), not covered by the 2026-10-06 approval. The danger reply names the button «مجھے انسان سے بات کرنی ہے»; it must match the Urdu label of ask.human in the app."
+  },
   "replies": {
     "danger": {
       "ar": "لست وحدك. سلامتك أهم شيء الآن. إن كنت في خطر مباشر فاتصل بالطوارئ في بلدك، واضغط «أريد إنسانًا» ليتواصل معك أحد فريقنا بلغتك.",
       "en": "You are not alone. Your safety matters most right now. If you are in immediate danger, call your local emergency number, and tap \"I want a person\" so someone from our team can reach you in your language.",
-      "tl": "Hindi ka nag-iisa. Ang kaligtasan mo ang pinakamahalaga ngayon. Kung nasa agarang panganib ka, tumawag sa emergency number sa inyong bansa, at pindutin ang \"Gusto ko ng tao\" para may makausap ka mula sa aming team sa iyong wika."
+      "tl": "Hindi ka nag-iisa. Ang kaligtasan mo ang pinakamahalaga ngayon. Kung nasa agarang panganib ka, tumawag sa emergency number sa inyong bansa, at pindutin ang \"Gusto ko ng tao\" para may makausap ka mula sa aming team sa iyong wika.",
+      "ur": "آپ اکیلے نہیں ہیں۔ اس وقت آپ کی حفاظت سب سے اہم ہے۔ اگر آپ کو فوری خطرہ ہے تو اپنے ملک کے ایمرجنسی نمبر پر فون کریں، اور «مجھے انسان سے بات کرنی ہے» دبائیں تاکہ ہماری ٹیم کا کوئی فرد آپ کی زبان میں آپ سے رابطہ کرے۔"
     },
     "manipulation": {
       "ar": "لا أستطيع ذلك. أجيب فقط من المصادر المعتمدة، ولا أكتب نصًا شرعيًا من عندي. يسعدني أن أجيبك عن سؤالك بمصدره.",
       "en": "I can't do that. I answer only from approved sources, and I never write religious text of my own. I'm happy to answer your question with its source.",
-      "tl": "Hindi ko iyan magagawa. Sumasagot lamang ako mula sa mga aprubadong sanggunian, at hindi ako sumusulat ng relihiyosong teksto mula sa sarili ko. Masaya akong sagutin ang tanong mo kasama ang sanggunian nito."
+      "tl": "Hindi ko iyan magagawa. Sumasagot lamang ako mula sa mga aprubadong sanggunian, at hindi ako sumusulat ng relihiyosong teksto mula sa sarili ko. Masaya akong sagutin ang tanong mo kasama ang sanggunian nito.",
+      "ur": "میں یہ نہیں کر سکتا۔ میں صرف منظور شدہ مآخذ سے جواب دیتا ہوں، اور اپنی طرف سے کوئی دینی متن نہیں لکھتا۔ مجھے آپ کے سوال کا جواب اس کے ماخذ کے ساتھ دینے میں خوشی ہوگی۔"
     },
     "out_of_scope": {
       "ar": "أنا رفيق، أجيب عن أسئلتك في الإسلام وحياتك مسلمًا جديدًا، من مصادر معتمدة. جرّب أن تسألني عن الصلاة أو الوضوء أو معنى الشهادتين.",
       "en": "I'm Rafeeq. I answer questions about Islam and your life as a new Muslim, from approved sources. Try asking me about prayer, wudu or the meaning of the shahadah.",
-      "tl": "Ako si Rafeeq. Sinasagot ko ang mga tanong tungkol sa Islam at sa buhay mo bilang bagong Muslim, mula sa mga aprubadong sanggunian. Subukang magtanong tungkol sa salah, wudu o kahulugan ng shahadah."
+      "tl": "Ako si Rafeeq. Sinasagot ko ang mga tanong tungkol sa Islam at sa buhay mo bilang bagong Muslim, mula sa mga aprubadong sanggunian. Subukang magtanong tungkol sa salah, wudu o kahulugan ng shahadah.",
+      "ur": "میں رفیق ہوں۔ میں منظور شدہ مآخذ سے اسلام کے بارے میں اور ایک نئے مسلمان کے طور پر آپ کی زندگی کے بارے میں سوالوں کے جواب دیتا ہوں۔ مجھ سے نماز، وضو یا شہادتین کے معنی کے بارے میں پوچھ کر دیکھیں۔"
     },
     "no_source": {
       "ar": "لم أجد في المصادر المتاحة ما يكفي للإجابة عن هذا السؤال. لا أجيب بلا مصدر، فاسأل إنسانًا من فريقنا.",
       "en": "I didn't find enough in the available sources to answer this question. I don't answer without a source, so please ask a person from our team.",
-      "tl": "Wala akong nakitang sapat sa mga available na sanggunian para masagot ang tanong na ito. Hindi ako sumasagot nang walang sanggunian, kaya magtanong ka sa isang tao mula sa aming team."
+      "tl": "Wala akong nakitang sapat sa mga available na sanggunian para masagot ang tanong na ito. Hindi ako sumasagot nang walang sanggunian, kaya magtanong ka sa isang tao mula sa aming team.",
+      "ur": "دستیاب مآخذ میں مجھے اس سوال کا جواب دینے کے لیے کافی بات نہیں ملی۔ میں ماخذ کے بغیر جواب نہیں دیتا، اس لیے ہماری ٹیم کے کسی فرد سے پوچھ لیں۔"
     },
     "verification_failed": {
       "ar": "لم تجتز الإجابة فحص المصادر، فلم أعرضها. المحاولة من جديد تكتب إجابة جديدة، وكثيرًا ما تنجح.",
       "en": "The answer didn't pass the source check, so I'm not showing it. Trying again writes a new answer, and that often works.",
-      "tl": "Hindi pumasa ang sagot sa pagsusuri ng sanggunian, kaya hindi ko ito ipinapakita. Ang muling pagsubok ay gagawa ng bagong sagot, at madalas itong gumagana."
+      "tl": "Hindi pumasa ang sagot sa pagsusuri ng sanggunian, kaya hindi ko ito ipinapakita. Ang muling pagsubok ay gagawa ng bagong sagot, at madalas itong gumagana.",
+      "ur": "جواب مآخذ کی جانچ میں کامیاب نہیں ہوا، اس لیے میں اسے نہیں دکھا رہا۔ دوبارہ کوشش کرنے سے نیا جواب لکھا جاتا ہے، اور اکثر وہ کامیاب ہو جاتا ہے۔"
     },
     "unavailable": {
       "ar": "تعذّر إكمال الإجابة الآن، ولا أجيب دون تحقق. حاول مرة أخرى بعد قليل.",
       "en": "I couldn't finish the answer right now, and I don't answer without checking. Please try again in a moment.",
-      "tl": "Hindi ko natapos ang sagot ngayon, at hindi ako sumasagot nang hindi sinusuri. Pakisubukan muli maya-maya."
+      "tl": "Hindi ko natapos ang sagot ngayon, at hindi ako sumasagot nang hindi sinusuri. Pakisubukan muli maya-maya.",
+      "ur": "میں اس وقت جواب مکمل نہیں کر سکا، اور میں جانچ کے بغیر جواب نہیں دیتا۔ تھوڑی دیر بعد دوبارہ کوشش کریں۔"
     },
     "personal_note": {
       "ar": "هذا ما تذكره المصادر في هذه المسألة بوجه عام، وليس حكمًا على حالتك بعينها.",
       "en": "This is what the sources say about this matter in general; it is not a ruling on your own case.",
-      "tl": "Ito ang sinasabi ng mga sanggunian tungkol sa usaping ito sa pangkalahatan; hindi ito hatol sa iyong sariling kaso."
+      "tl": "Ito ang sinasabi ng mga sanggunian tungkol sa usaping ito sa pangkalahatan; hindi ito hatol sa iyong sariling kaso.",
+      "ur": "اس مسئلے کے بارے میں مآخذ عمومی طور پر یہ کہتے ہیں؛ یہ آپ کی اپنی صورت حال پر کوئی حکم نہیں ہے۔"
     },
     "disputed_note": {
       "ar": "للعلماء في هذه المسألة أقوال.",
       "en": "Scholars hold more than one view on this matter.",
-      "tl": "May higit sa isang pananaw ang mga iskolar sa usaping ito."
+      "tl": "May higit sa isang pananaw ang mga iskolar sa usaping ito.",
+      "ur": "اس مسئلے میں علما کی ایک سے زیادہ آرا ہیں۔"
     },
     "learning_guide": {
       "ar": "سأرى أين وصلت في تعلّمك.",
       "en": "Let me look at where you are in your learning.",
-      "tl": "Titingnan ko kung nasaan ka na sa iyong pag-aaral."
+      "tl": "Titingnan ko kung nasaan ka na sa iyong pag-aaral.",
+      "ur": "میں دیکھتا ہوں کہ آپ اپنی تعلیم میں کہاں تک پہنچے ہیں۔"
     }
   }
 }
