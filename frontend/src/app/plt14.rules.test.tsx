@@ -35,7 +35,7 @@ describe("PLT-14 R1: the hero button reads on to the next section", () => {
 
   it("test_plt14_r1_hero_button_label_in_every_language", () => {
     const js = landing("landing.js")
-    expect(js.match(/"hero\.more":/g)?.length).toBe(2) // en + tl; ar is in the HTML
+    expect(js.match(/"hero\.more":/g)?.length).toBe(3) // en, tl, ur; ar is in the HTML (all languages: plt03.landing.rules.test.ts)
     expect(doc().querySelector('[data-i18n="hero.more"]')?.textContent).toBe("تعرّف على رفيق")
   })
 })

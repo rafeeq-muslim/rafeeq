@@ -261,6 +261,7 @@ html:not(.js) [data-sc-cue], html:not(.js) [data-sc-in], html:not(.js) [data-sc-
 }
 .lang a[aria-current="true"] { background: rgb(255 255 255 / 0.14); font-weight: 700; }
 .bar.is-day .lang a[aria-current="true"] { background: var(--rf-violet-100); color: var(--rf-violet-700); }
+.lang:empty { display: none; } /* until landing.js writes the links from lang.js */
 .lang .long { display: none; }
 @media (min-width: 860px) { .lang .long { display: inline; } .lang .short { display: none; } }
 @media (hover: hover) and (pointer: fine) { .lang a:not([aria-current="true"]):hover { background: rgb(255 255 255 / 0.08); } .bar.is-day .lang a:not([aria-current="true"]):hover { background: var(--rf-violet-50); } }
@@ -523,4 +524,53 @@ html:not(.js) .static-flower, .rm .static-flower { display: block; }
 .rm .bloom .sky-only { display: none; }
 @media (prefers-reduced-motion: reduce) {
   .js .hero__copy > * { opacity: 1; translate: none; }
+}
+
+/* ============================================================== URDU
+   PLT-03 R2 (2026-12-10): Urdu reads right to left in Nastaliq, with taller
+   lines than Naskh. The face is the app's own self-hosted copy under /fonts/
+   (SIL OFL 1.1; never precached, PLT-11 R2) and is named only under
+   lang="ur", so only Urdu readers download it (lang.js also preloads it for
+   them alone). Arabic subset only: Latin text keeps the brand sans.
+   Anything marked with another language inside an Urdu page (the Arabic book
+   title, the language switcher) keeps the brand stacks. Static rules only:
+   nothing here is touched per scroll frame. */
+@font-face {
+  font-family: "Noto Nastaliq Urdu"; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url("/fonts/noto-nastaliq-urdu/NotoNastaliqUrdu-v23-arabic-wght.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+:root:lang(ur) {
+  --sc-font-display: "Noto Nastaliq Urdu", "thmanyah serif display", "Noto Naskh Arabic", serif;
+  --sc-font-text: "Noto Nastaliq Urdu", "thmanyah sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-reading: "Noto Nastaliq Urdu", "thmanyah serif text", "Noto Naskh Arabic", serif;
+  --lh-display: 2; --lh-h2: 2; --lh-body: 2.1;
+  /* Nastaliq is tall: the same lines at a slightly smaller display size */
+  --fs-display: clamp(2.125rem, 1.4rem + 2.6vw, 3.75rem);
+  --fs-h2: clamp(1.75rem, 1.3rem + 1.6vw, 2.75rem);
+}
+:root:lang(ur) [lang]:not(:lang(ur)) {
+  --sc-font-display: "thmanyah serif display", "Noto Naskh Arabic", serif;
+  --sc-font-text: "thmanyah sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-reading: "thmanyah serif text", "Noto Naskh Arabic", serif;
+  font-family: var(--font-reading);
+}
+:root:lang(ur) .lang a[lang] { font-family: var(--sc-font-text); }
+:root:lang(ur) .reading, :root:lang(ur) .ask__copy .reading { line-height: 2.25; }
+:root:lang(ur) .h3 { line-height: 2; }
+:root:lang(ur) .caption { line-height: 2; }
+:root:lang(ur) .hero__sub { line-height: 2.1; }
+:root:lang(ur) .btn, :root:lang(ur) .lang a, :root:lang(ur) .bloom__cta .btn { line-height: 1.9; }
+:root:lang(ur) .rail a, :root:lang(ur) .cases button, :root:lang(ur) .route__q, :root:lang(ur) .route__end { line-height: 1.9; }
+/* the kinetic line masks (scrollcraft .sc-split--line) must not clip the tall strokes */
+:root:lang(ur) .sc-split--line { padding-block: 0.3em; margin-block: -0.3em; }
+/* phones: the hero button stays above the fold, as in Arabic */
+@media (max-width: 479px) {
+  :root:lang(ur) .hero .display { line-height: 1.8; }
+  :root:lang(ur) .hero__sub { font-size: 0.9375rem; line-height: 1.95; margin-top: 6px; }
+  :root:lang(ur) .hero__actions { margin-top: 18px; }
+}
+@media (max-height: 500px) {
+  :root:lang(ur) .hero__copy .display { font-size: 1.5rem; }
+  :root:lang(ur) .hero__sub { line-height: 1.9; }
 }

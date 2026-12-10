@@ -5,20 +5,22 @@
   one mist sheet lifted over it, one companion flower that travels the page.
   Brief and evidence: rafeeq/landing/builds/zahra/ (BRIEF.md, lab/).
   Engine: scrollcraft.js / scrollcraft.css, copied unmodified.
-  Copy: Arabic below; English and Tagalog in landing.js (Tagalog needs native review).
+  Copy: Arabic below; English, Tagalog and Urdu in landing.js (Tagalog and Urdu need
+  native review). Languages: the one list in lang.js.
 -->
 <html lang="ar" dir="rtl" class="i18n-pending">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>رفيق · لست وحدك في رحلتك</title>
-<meta name="description" content="رفيق يرافقك في سنتك الأولى مسلمًا، بلغتك: دروس قصيرة، وأجوبة من مصادر معتمدة، وإنسان حين تحتاجه. Rafeeq walks with you through your first year as a Muslim, in Arabic, English and Tagalog.">
+<meta name="description" content="رفيق يرافقك في سنتك الأولى مسلمًا، بلغتك: دروس قصيرة، وأجوبة من مصادر معتمدة، وإنسان حين تحتاجه. Rafeeq walks with you through your first year as a Muslim, in Arabic, English, Tagalog and Urdu.">
 <meta name="theme-color" content="#1d1645">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://rafeeq.nan.sa/">
 <link rel="alternate" hreflang="ar" href="https://rafeeq.nan.sa/?lang=ar">
 <link rel="alternate" hreflang="en" href="https://rafeeq.nan.sa/?lang=en">
 <link rel="alternate" hreflang="tl" href="https://rafeeq.nan.sa/?lang=tl">
+<link rel="alternate" hreflang="ur" href="https://rafeeq.nan.sa/?lang=ur">
 <link rel="alternate" hreflang="x-default" href="https://rafeeq.nan.sa/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="رفيق Rafeeq">
@@ -28,6 +30,7 @@
 <meta property="og:locale" content="ar_SA">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="tl_PH">
+<meta property="og:locale:alternate" content="ur_PK">
 <meta property="og:image" content="https://rafeeq.nan.sa/landing/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -70,11 +73,8 @@
   </a>
   <div class="bar__dock" id="dockBar" aria-hidden="true"></div>
   <div class="bar__end">
-    <nav class="lang" data-i18n-attr="aria-label:langNav">
-      <a href="?lang=ar" lang="ar" hreflang="ar" data-lang="ar" aria-label="العربية"><span class="short">ع</span><span class="long">العربية</span></a>
-      <a href="?lang=en" lang="en" hreflang="en" data-lang="en" aria-label="English"><span class="short">EN</span><span class="long">English</span></a>
-      <a href="?lang=tl" lang="tl" hreflang="tl" data-lang="tl" aria-label="Tagalog"><span class="short">TL</span><span class="long">Tagalog</span></a>
-    </nav>
+    <!-- one link per language in lang.js, written by landing.js -->
+    <nav class="lang" id="langNav" data-i18n-attr="aria-label:langNav"></nav>
     <a class="btn btn--night btn--sm" href="/app/" data-start data-i18n="cta">ابدأ رحلتك</a>
   </div>
 </header>
@@ -117,7 +117,7 @@
       <div class="wrap learn__grid">
         <div class="learn__copy" data-sc-in data-sc-stagger="70">
           <h2 id="learn-title" class="h2" data-i18n="learn.title">تتعلّم دينك من أوله، درسًا بعد درس</h2>
-          <p class="reading soft" data-i18n-html="learn.lead">الدروس من كتاب <span class="book">«المختصر المفيد للمسلم الجديد»</span>، بالعربية والإنجليزية والتاغالوغية، وكل درس دقائق معدودة. أولها ما تحتاجه في يومك الأول: معنى الشهادتين، ثم الوضوء، ثم الصلاة الأولى.</p>
+          <p class="reading soft" data-i18n-html="learn.lead">الدروس من كتاب <span class="book">«المختصر المفيد للمسلم الجديد»</span>، بالعربية والإنجليزية والتاغالوغية والأردية، وكل درس دقائق معدودة. أولها ما تحتاجه في يومك الأول: معنى الشهادتين، ثم الوضوء، ثم الصلاة الأولى.</p>
           <ul class="petals">
             <li data-i18n="learn.p1">كل درس يراجعه مراجع شرعي قبل أن يُنشر.</li>
             <li data-i18n="learn.p2">إن أخطأت رأيت الصواب بكلمات الدرس نفسه، وأعدت المحاولة كما تشاء، فلا عدد محدودًا للمحاولات.</li>
@@ -244,9 +244,9 @@
           <p class="bloom__p" data-sc-cue="0.48" data-i18n="bloom.lead">كل وحدة تُتمّها تضيف إلى زهرتك بتلة، وأولاها تبدأ اليوم.</p>
           <div class="bloom__cta" data-sc-cue="0.54" data-sc-rise="0">
             <a class="btn btn--celebrate" href="/app/" data-start><span data-i18n="cta">ابدأ رحلتك</span><svg class="icon i-fwd" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l14 0"/><path d="M5 12l6 6"/><path d="M5 12l6 -6"/></svg></a>
-            <p class="hero__note" data-i18n="bloom.note">مجاني، بالعربية والإنجليزية والتاغالوغية.</p>
+            <p class="hero__note" data-i18n="bloom.note">مجاني، بالعربية والإنجليزية والتاغالوغية والأردية.</p>
           </div>
-          <p class="bloom__mentor" data-sc-cue="0.58"><span data-i18n="bloom.mentor">للمرشدين والجهات الدعوية: قدّم طلبك ويراجعه فريق رفيق، ومن لديه رمز دعوة ينشئ حسابه به.</span> <a href="/app/mentor-apply" data-i18n="bloom.mentorLink">التقديم كمرشد</a></p>
+          <p class="bloom__mentor" data-sc-cue="0.58"><span data-i18n="bloom.mentor">للمرشدين والجهات الدعوية: قدّم طلبك ويراجعه فريق رفيق، ومن لديه رمز دعوة ينشئ حسابه به.</span> <a href="/app/mentor-apply" data-app data-i18n="bloom.mentorLink">التقديم كمرشد</a></p>
         </div>
         <footer class="foot" data-sc-cue="0.58">
           <p data-i18n="foot.privacy">بلا إعلانات ولا متتبّعات.</p>
