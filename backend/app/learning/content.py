@@ -12,11 +12,10 @@ from functools import lru_cache
 from typing import Any
 
 from app.core.config import get_settings
+from app.core.langs import LANGS, chain, pick
 from app.knowledge import review
 from app.knowledge.review import ReviewItem
 from app.learning import recitation, team_units
-
-LANGS = ("ar", "en", "tl")
 
 
 @dataclass
@@ -62,14 +61,15 @@ def store() -> ContentStore:
 
 
 # Content may also carry Urdu (PLT-03 R1); a text object is still a text object then.
-TEXT_KEYS = frozenset((*LANGS, "ur"))
+TEXT_KEYS = frozenset(LANGS)
 
 
 def lang_view(node: Any, lang: str) -> Any:
-    """Keep only `lang` in every {ar,en,tl} object (with or without `ur`): what a learner reads."""
+    """Keep only `lang` in every {ar,en,tl[,ur]} object: what a learner reads.
+    Missing or empty Urdu shows the English (PLT-03 R6)."""
     if isinstance(node, dict):
         if node and set(node) <= TEXT_KEYS:
-            return node.get(lang, "")
+            return pick(node, lang)
         return {k: lang_view(v, lang) for k, v in node.items() if k not in _PRIVATE}
     if isinstance(node, list):
         return [lang_view(v, lang) for v in node]
@@ -120,7 +120,9 @@ def build_content(lang: str, units_live: dict[str, Any], lessons_live: dict[str,
     s = store()
     lessons: dict[str, dict] = {}
     for lid, lesson in s.lessons.items():
-        current = lang_view({k: lesson.get(k) for k in LESSON_TEXT}, lang) if _has(lesson.get("title"), lang) else None
+        # PLT-03 R6: a lesson with no Urdu yet is shown in English (the router passes the English live views).
+        shown = next((lg for lg in chain(lang) if _has(lesson.get("title"), lg)), None)
+        current = lang_view({k: lesson.get(k) for k in LESSON_TEXT}, shown) if shown else None
         live = lessons_live.get(lid)
         view = current if preview else live
         if view is None:
@@ -135,7 +137,8 @@ def build_content(lang: str, units_live: dict[str, Any], lessons_live: dict[str,
         }
     units = []
     for i, u in enumerate(s.units):
-        current = lang_view({k: u.get(k) for k in UNIT_TEXT}, lang) if _has(u.get("title"), lang) else None
+        shown = next((lg for lg in chain(lang) if _has(u.get("title"), lg)), None)
+        current = lang_view({k: u.get(k) for k in UNIT_TEXT}, shown) if shown else None
         live = units_live.get(u["id"])
         view = current if preview else live
         ids = [lid for lid in u.get("lessons", []) if lid in lessons]

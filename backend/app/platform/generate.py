@@ -11,6 +11,9 @@ _EN = ["River", "Cedar", "Willow", "Harbor", "Meadow", "Falcon", "Breeze", "Summ
 _EN_ADJ = ["Calm", "Bright", "Quiet", "Gentle", "Steady", "Kind", "Clear", "Warm"]
 _TL = ["Ilog", "Ulap", "Bituin", "Buwan", "Hangin", "Bundok", "Dagat", "Bulaklak", "Liwanag", "Sapa"]
 _TL_ADJ = ["Tahimik", "Maliwanag", "Mabait", "Payapa", "Masaya", "Matatag"]
+# Urdu (PLT-03, 2026-12-10): written by Claude, flagged for native review.
+_UR = ["دریا", "بادل", "ستارہ", "چاند", "نخلستان", "ہوا", "پھول", "سویرا", "شبنم", "پہاڑ", "روشنی", "بہار"]
+_UR_ADJ = ["پرسکون", "روشن", "خاموش", "نرم", "صاف", "مہربان", "گرم", "کشادہ"]
 
 _USER_WORDS = [
     "river",
@@ -40,6 +43,8 @@ def display_name(locale: str) -> str:
         return f"{secrets.choice(_AR)} {secrets.choice(_AR_ADJ)}"
     if locale == "tl":
         return f"{secrets.choice(_TL_ADJ)} na {secrets.choice(_TL)}"
+    if locale == "ur":
+        return f"{secrets.choice(_UR_ADJ)} {secrets.choice(_UR)}"
     return f"{secrets.choice(_EN_ADJ)} {secrets.choice(_EN)}"
 
 

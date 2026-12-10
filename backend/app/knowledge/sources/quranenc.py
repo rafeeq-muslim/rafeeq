@@ -7,14 +7,16 @@ Verified 2026-10-05:
   SQLite: https://quranenc.com/downloads/sqlite/{key}.sqlite   table translations(id, sura, aya, translation, footnotes)
           (no Arabic text inside; the Arabic comes from the API's arabic_text field)
 Keys used:
-  tagalog_rwwad (tl), english_saheeh + english_rwwad (en)      -> quran_translation
+  tagalog_rwwad (tl), english_saheeh + english_rwwad (en),
+  urdu_junagarhi (ur, Muhammad Junagarhi; PLT-03 2026-12-10)  -> quran_translation
   arabic_moyassar (التفسير الميسر), arabic_mokhtasar (المختصر في التفسير) -> quran_tafsir (ar)
       both work in the API and as SQLite but are NOT in /translations/list, so they carry no version number.
   arabic_text from the API                                     -> quran_arabic (ar)
 Terms: no modification; cite QuranEnc.com; show the version; keep updated (docs/agents/sources.md, mode Index).
 
 Raw:  <raw_dir>/translations_list.json, <raw_dir>/{key}.sqlite, <raw_dir>/arabic/{sura}.json
-Run:  cd backend && uv run python -m app.knowledge.sources.quranenc [--fetch]
+Run:  cd backend && uv run python -m app.knowledge.sources.quranenc [--fetch [--keys k1,k2]]
+      (--keys: download only these keys' files; the deploy fetches keys it is missing, sources/sync.py)
 """
 
 from __future__ import annotations
@@ -35,19 +37,27 @@ KEYS = {
     "tagalog_rwwad": ("tl", "quran_translation"),
     "english_saheeh": ("en", "quran_translation"),
     "english_rwwad": ("en", "quran_translation"),
+    "urdu_junagarhi": ("ur", "quran_translation"),
     "arabic_moyassar": ("ar", "quran_tafsir"),
     "arabic_mokhtasar": ("ar", "quran_tafsir"),
 }
 ARABIC_VIA = "arabic_moyassar"  # any key returns the same arabic_text; this one browses in Arabic
 
 
-def fetch(raw_dir: Path) -> None:
+def missing_keys(raw_dir: Path) -> list[str]:
+    """Keys whose file has never been downloaded (e.g. a language added in code)."""
+    return [k for k in KEYS if not (raw_dir / f"{k}.sqlite").exists()]
+
+
+def fetch(raw_dir: Path, keys: list[str] | None = None) -> None:
     import httpx
 
     raw_dir.mkdir(parents=True, exist_ok=True)
     with httpx.Client(timeout=300, follow_redirects=True) as c:
-        (raw_dir / "translations_list.json").write_text(c.get(f"{SITE}/api/v1/translations/list").text)
-        for key in KEYS:
+        lst = c.get(f"{SITE}/api/v1/translations/list")
+        lst.raise_for_status()
+        (raw_dir / "translations_list.json").write_text(lst.text)
+        for key in KEYS if keys is None else keys:
             r = c.get(f"{SITE}/downloads/sqlite/{key}.sqlite")
             r.raise_for_status()
             (raw_dir / f"{key}.sqlite").write_bytes(r.content)
@@ -122,10 +132,11 @@ def iter_passages(raw_dir: Path) -> Iterator[dict]:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--fetch", action="store_true")
+    ap.add_argument("--keys", default="", help="comma-separated keys to download (default: all)")
     a = ap.parse_args()
     raw = SOURCES_DIR / SOURCE_ID
     if a.fetch:
-        fetch(raw)
+        fetch(raw, [k for k in a.keys.split(",") if k] or None)
     write_jsonl(SOURCE_ID, iter_passages(raw))
 
 

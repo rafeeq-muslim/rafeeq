@@ -34,11 +34,11 @@ import httpx
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.config import get_settings
+from app.core.langs import LANGS, pick
 from app.knowledge import review
 from app.knowledge.review import ReviewItem
 
 ITEM_TYPE = "recitation"
-LANGS = ("ar", "en", "tl")
 API = "https://api3.islamhouse.com/v3/paV29H2gm56kvLPy"
 RECITATION_ID = 728787
 RECITER = {"ar": "ماهر بن حمد المعيقلي", "en": "Maher Al-Muaiqly", "tl": "Maher Al-Muaiqly"}
@@ -114,7 +114,7 @@ def reciter_view(r: dict, lang: str) -> dict:
     return {
         "id": reciter_id(r),
         "quranpedia_id": r["quranpedia_id"],
-        "reciter": r["reciter"][lang],
+        "reciter": pick(r["reciter"], lang) or r["reciter"]["ar"],
         "source": data["source"],
         "origin_url": data["origin_url"],
     }
@@ -128,8 +128,8 @@ async def approved_reciters(session: AsyncSession, lang: str) -> list[dict]:
 def view(rec: dict, lang: str) -> dict:
     return {
         "id": rec["id"],
-        "title": rec["edition"][lang],
-        "reciter": rec["reciter"][lang],
+        "title": pick(rec["edition"], lang) or rec["edition"]["ar"],
+        "reciter": pick(rec["reciter"], lang) or rec["reciter"]["ar"],
         "source": "IslamHouse.com",
         "origin_url": rec["origin_url"],
         "suras": rec["suras"],
@@ -138,7 +138,7 @@ def view(rec: dict, lang: str) -> dict:
 
 def _review_items() -> Iterable[ReviewItem]:
     for i, rec in enumerate(load()):
-        yield ReviewItem(ITEM_TYPE, rec["id"], order=(i,), group="quran", views={lg: view(rec, lg) for lg in LANGS})
+        yield ReviewItem(ITEM_TYPE, rec["id"], order=(i,), group="quran", views={lg: view(rec, lg) for lg in LANGS if lg in rec["edition"]})
     for i, r in enumerate(verse_reciters()):
         yield ReviewItem(ITEM_TYPE, reciter_id(r), order=(1, i), group="quran", views={"ar": reciter_review_view(r)}, gated=True)
 

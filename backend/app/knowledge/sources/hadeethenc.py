@@ -1,4 +1,4 @@
-"""HadeethEnc.com (ICSA) — explained hadith with grade, in ar / en / tl.
+"""HadeethEnc.com (ICSA) — explained hadith with grade, in ar / en / tl / ur (Urdu: PLT-03, 2026-12-10).
 
 API (verified 2026-10-05, no key):
   GET https://hadeethenc.com/api/v1/languages
@@ -12,7 +12,8 @@ API (verified 2026-10-05, no key):
 Terms: same as QuranEnc (no modification, cite, keep updated) — mode Index in docs/agents/sources.md.
 
 Raw:  <raw_dir>/<lang>/<id>.json  (one API response per hadith)
-Run:  cd backend && uv run python -m app.knowledge.sources.hadeethenc [--fetch] [--langs ar,en,tl]
+Run:  cd backend && uv run python -m app.knowledge.sources.hadeethenc [--fetch] [--langs ar,en,tl,ur]
+      (the deploy fetches a language it has never fetched, sources/sync.py)
 """
 
 from __future__ import annotations
@@ -27,9 +28,25 @@ from app.knowledge.sources._common import SOURCES_DIR, iso_from_mtime, make_pass
 
 SOURCE_ID = "hadeethenc"
 API = "https://hadeethenc.com/api/v1"
-LANGS = ("ar", "en", "tl")
+LANGS = ("ar", "en", "tl", "ur")
 RATE = 4.0  # requests per second, kept under the 5 req/s ceiling
 BATCH = 50  # ids per /hadeeths/multiple/ call (50 verified 2026-10-05)
+
+
+def missing_langs(raw_dir: Path) -> list[str]:
+    """Languages never fetched (no id list written yet, e.g. one added in code)
+    or whose fetch stopped before every listed hadith was saved."""
+    out = []
+    for lg in LANGS:
+        ids = raw_dir / lg / "_ids.json"
+        try:
+            listed = json.loads(ids.read_text())
+        except (OSError, ValueError):
+            out.append(lg)
+            continue
+        if any(not (raw_dir / lg / f"{h}.json").exists() for h in listed):
+            out.append(lg)
+    return out
 
 
 def fetch(raw_dir: Path, langs: tuple[str, ...] = LANGS) -> None:

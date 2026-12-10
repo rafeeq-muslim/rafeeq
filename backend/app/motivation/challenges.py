@@ -28,6 +28,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.core import ratelimit
 from app.core.deps import CurrentUser, Session
 from app.core.events import subscribe
+from app.core.langs import Lang, chain
 from app.learning.public import is_live, known_ids
 from app.motivation.models import Challenge, ChallengeCheck, ChallengeTemplate, GroupMembership, LearningLog
 from app.motivation.router import _when
@@ -45,9 +46,15 @@ PUSH = {  # neutral: no religious word, no names, no blame
         "ar": "لمجموعتك هدف جديد هذا الأسبوع",
         "en": "Your group has a new goal this week",
         "tl": "May bagong layunin ang grupo mo ngayong linggo",
+        "ur": "اس ہفتے آپ کے گروپ کا ایک نیا ہدف ہے",
     },
-    "update": {"ar": "لديك تحديث في مجموعتك", "en": "There's an update in your group", "tl": "May update sa grupo mo"},
-}
+    "update": {
+        "ar": "لديك تحديث في مجموعتك",
+        "en": "There's an update in your group",
+        "tl": "May update sa grupo mo",
+        "ur": "آپ کے گروپ میں ایک نئی بات ہے",
+    },
+}  # Urdu: written by Claude, flagged for native review (PLT-03, 2026-12-10)
 
 
 # --- membership from Companion events ------------------------------------
@@ -178,7 +185,7 @@ class ChallengeIn(BaseModel):
     target_id: str | None = Field(default=None, max_length=16, pattern=r"^[A-Za-z0-9_.:-]+$")
     target_count: int | None = Field(default=None, ge=1, le=1000)
     text: str | None = Field(default=None, min_length=3, max_length=200)
-    text_lang: Literal["ar", "en", "tl"] | None = None
+    text_lang: Lang | None = None
     template_id: uuid.UUID | None = None
 
     @model_validator(mode="after")
@@ -400,9 +407,14 @@ class TemplateOut(BaseModel):
 @router.get("/challenges/templates", response_model=list[TemplateOut])
 async def templates(session: Session, user: CurrentUser, lang: str | None = None) -> list[TemplateOut]:
     q = select(ChallengeTemplate).order_by(ChallengeTemplate.created_at.desc()).limit(100)
-    if lang:
-        q = q.where(ChallengeTemplate.lang == lang)
-    return [TemplateOut(id=t.id, text=t.text, lang=t.lang) for t in await session.scalars(q)]
+    if not lang:
+        return [TemplateOut(id=t.id, text=t.text, lang=t.lang) for t in await session.scalars(q)]
+    rows = []
+    for lg in chain(lang):  # PLT-03 R6: no Urdu templates yet -> the English ones
+        rows = list(await session.scalars(q.where(ChallengeTemplate.lang == lg)))
+        if rows:
+            break
+    return [TemplateOut(id=t.id, text=t.text, lang=t.lang) for t in rows]
 
 
 # --- Sharia review of free texts (R3) ---------------------------------------

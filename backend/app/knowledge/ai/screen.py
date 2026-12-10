@@ -13,9 +13,8 @@ from functools import cache
 from typing import Any
 
 from app.core.config import get_settings
-from app.knowledge.ai.textcheck import has_arabic, normalize
-
-LANGS = ("ar", "en", "tl")
+from app.core.langs import LANGS
+from app.knowledge.ai.textcheck import has_arabic, match_form
 
 
 def _load(name: str) -> dict[str, Any]:
@@ -24,9 +23,10 @@ def _load(name: str) -> dict[str, Any]:
 
 @cache
 def _phrases(kind: str) -> tuple[str, ...]:
-    """Normalised phrases of every language: a Tagalog speaker may write in English."""
+    """Normalised phrases of every language: a Tagalog or Urdu speaker may write in English.
+    Urdu letters are folded by `match_form` (ی/ي, ک/ك, ہ/ه), however the phrase or message is typed."""
     data = _load("danger-phrases.json")["phrases"] if kind == "danger" else _load("screen-phrases.json")[kind]
-    return tuple(sorted({normalize(p) for lg in LANGS for p in data.get(lg, []) if normalize(p)}))
+    return tuple(sorted({match_form(p) for lg in LANGS for p in data.get(lg, []) if match_form(p)}))
 
 
 def danger_phrases() -> tuple[str, ...]:
@@ -36,7 +36,7 @@ def danger_phrases() -> tuple[str, ...]:
 def _hit(text: str, kind: str) -> bool:
     """Latin phrases match whole words; Arabic phrases match inside words too,
     because Arabic attaches particles and pronouns (وطردني، فطردوني)."""
-    t = f" {normalize(text)} "
+    t = f" {match_form(text)} "
     return any((p in t) if has_arabic(p) else (f" {p} " in t) for p in _phrases(kind))
 
 
@@ -58,6 +58,7 @@ def fixed_replies() -> dict[str, dict[str, str]]:
 
 
 def fixed(kind: str, lang: str) -> str:
+    """The fixed reply in `lang`; English when that language has none yet (PLT-03 R6)."""
     r = fixed_replies()[kind]
     return r.get(lang) or r["en"]
 

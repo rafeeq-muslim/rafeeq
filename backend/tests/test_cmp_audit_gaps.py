@@ -125,8 +125,10 @@ async def test_cmp01_open_question_team_sees_uncovered_gender_language_pairs(cli
         ("en", "f"): (1, 1, True),
         ("tl", "m"): (0, 0, False),
         ("tl", "f"): (1, 0, False),  # a paused mentor does not cover it
+        ("ur", "m"): (0, 0, False),  # Urdu (PLT-03, 2026-12-10): a language the team covers too
+        ("ur", "f"): (0, 0, False),
     }
-    assert out["uncovered"] == 3
+    assert out["uncovered"] == 5
     assert out["without_gender"] == 1
     assert "umm" not in str(out)  # counts only
 

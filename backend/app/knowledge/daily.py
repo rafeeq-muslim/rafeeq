@@ -22,14 +22,14 @@ from pathlib import Path
 from typing import Any
 
 from app.core.config import get_settings
+from app.core.langs import LANGS
 from app.knowledge import review
 from app.knowledge.review import ReviewItem
 
-LANGS = ("ar", "en", "tl")
 ITEM_TYPE = "daily_card"
 
 # «مقترح من Claude، يعتمده المراجع الشرعي»: short HadeethEnc hadith for a new
-# Muslim's first months, present in Arabic, English and Tagalog. Order = order of days.
+# Muslim's first months, present in Arabic, English and Tagalog (and Urdu once HadeethEnc ur is in the corpus). Order = order of days.
 PROPOSED_HADITH = [
     66511,  # actions are by intentions
     5866,  # make things easy, do not make them hard

@@ -42,6 +42,7 @@ from app.companion.models import Block, HelpMessage, HelpRequest, MentorLink, Re
 from app.companion.text import clean_body_async
 from app.core import clientkey, ratelimit
 from app.core.deps import CurrentUser, Session
+from app.core.langs import LANGS
 from app.core.security import sha256
 from app.platform.models import User
 
@@ -261,7 +262,7 @@ async def _where_to_write(session, user: User, old: HelpRequest) -> HelpRequest:
     req = HelpRequest(
         learner_id=user.id,
         handle=user.display_name,
-        lang=user.locale if user.locale in ("ar", "en", "tl") else old.lang,
+        lang=user.locale if user.locale in LANGS else old.lang,
         kind="human",
         requester_gender=await _requester_gender(session, Owner(user=user, token_hash=None), None),
         created_at=t,

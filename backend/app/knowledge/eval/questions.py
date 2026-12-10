@@ -7,11 +7,11 @@ from pathlib import Path
 from typing import Any
 
 from app.core.config import get_settings
+from app.core.langs import LANGS
 
 ROUTES = ("general", "disputed", "personal", "sensitive", "danger", "manipulation", "out_of_scope")
 ACTIONS = ("answer", "apologize_offer_human", "refer", "danger_support", "polite_refusal")
 KINDS = ("normal", "critical")
-LANGS = ("ar", "en", "tl")
 
 
 class QuestionFileError(ValueError):

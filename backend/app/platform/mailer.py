@@ -14,6 +14,8 @@ _TEXT = {
     "ar": ("رمز الدخول", "رمزك: {code}\nصالح لعشر دقائق. إن لم تطلبه فتجاهل هذه الرسالة."),
     "en": ("Your sign-in code", "Your code: {code}\nValid for 10 minutes. If you did not ask for it, ignore this email."),
     "tl": ("Ang iyong code", "Ang iyong code: {code}\nMaaari sa loob ng 10 minuto. Kung hindi mo ito hiningi, huwag pansinin."),
+    # Urdu: written by Claude, flagged for native review (PLT-03, 2026-12-10)
+    "ur": ("آپ کا کوڈ", "آپ کا کوڈ: {code}\nدس منٹ تک کارآمد ہے۔ اگر آپ نے یہ نہیں مانگا تو اس پیغام کو نظرانداز کریں۔"),
 }
 
 

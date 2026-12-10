@@ -16,24 +16,45 @@ from app.platform.models import PushSubscription, User
 
 log = logging.getLogger(__name__)
 
+# Urdu (PLT-03, 2026-12-10) written by Claude: flagged for native review like the Tagalog.
 TEXTS: dict[str, dict[str, str]] = {
     # to a learner
-    "reply": {"ar": "لديك رد جديد", "en": "You have a new reply", "tl": "May bago kang sagot"},
+    "reply": {"ar": "لديك رد جديد", "en": "You have a new reply", "tl": "May bago kang sagot", "ur": "آپ کے لیے نیا جواب ہے"},
     # ORG-02 R5: the learner's mentor is no longer available. Neutral: no
     # reason, no organisation, no mentor name; the app says the rest.
-    "mentor_change": {"ar": "لديك تنبيه جديد", "en": "You have a new notice", "tl": "May bago kang abiso"},
+    "mentor_change": {"ar": "لديك تنبيه جديد", "en": "You have a new notice", "tl": "May bago kang abiso", "ur": "آپ کے لیے نئی اطلاع ہے"},
     # CMP-08: to the team (a new mentor application) and to a signed-in
     # applicant (a decision). Says nothing about what it is.
-    "notice": {"ar": "لديك تنبيه جديد", "en": "You have a new notice", "tl": "May bago kang abiso"},
+    "notice": {"ar": "لديك تنبيه جديد", "en": "You have a new notice", "tl": "May bago kang abiso", "ur": "آپ کے لیے نئی اطلاع ہے"},
     # to a mentor
-    "message": {"ar": "لديك رسالة جديدة", "en": "You have a new message", "tl": "May bago kang mensahe"},
-    "urgent": {"ar": "طلب عاجل ينتظر ردًا", "en": "An urgent request is waiting", "tl": "May agarang kahilingang naghihintay"},
-    "new_mentee": {"ar": "اختارك مستفيد جديد", "en": "A new learner chose you", "tl": "May bagong learner na pumili sa iyo"},
+    "message": {"ar": "لديك رسالة جديدة", "en": "You have a new message", "tl": "May bago kang mensahe", "ur": "آپ کے لیے نیا پیغام ہے"},
+    "urgent": {
+        "ar": "طلب عاجل ينتظر ردًا",
+        "en": "An urgent request is waiting",
+        "tl": "May agarang kahilingang naghihintay",
+        "ur": "ایک فوری درخواست جواب کی منتظر ہے",
+    },
+    "new_mentee": {
+        "ar": "اختارك مستفيد جديد",
+        "en": "A new learner chose you",
+        "tl": "May bagong learner na pumili sa iyo",
+        "ur": "ایک نئے سیکھنے والے نے آپ کو چنا ہے",
+    },
     # to the Sharia reviewer (CMP-02 R5)
-    "referral": {"ar": "لديك سؤال جديد", "en": "You have a new question", "tl": "May bago kang tanong"},
+    "referral": {"ar": "لديك سؤال جديد", "en": "You have a new question", "tl": "May bago kang tanong", "ur": "آپ کے لیے نیا سوال ہے"},
     # to the team (CMP-04 R3 and its open question: dangerous reports and «خطر على أحد» alert at once)
-    "report": {"ar": "بلاغ ينتظر المراجعة", "en": "A report is waiting for review", "tl": "May ulat na naghihintay ng pagsusuri"},
-    "report_danger": {"ar": "بلاغ عاجل ينتظر المراجعة", "en": "An urgent report is waiting", "tl": "May agarang ulat na naghihintay"},
+    "report": {
+        "ar": "بلاغ ينتظر المراجعة",
+        "en": "A report is waiting for review",
+        "tl": "May ulat na naghihintay ng pagsusuri",
+        "ur": "ایک رپورٹ جائزے کی منتظر ہے",
+    },
+    "report_danger": {
+        "ar": "بلاغ عاجل ينتظر المراجعة",
+        "en": "An urgent report is waiting",
+        "tl": "May agarang ulat na naghihintay",
+        "ur": "ایک فوری رپورٹ جائزے کی منتظر ہے",
+    },
 }
 
 _pending: set[asyncio.Task] = set()
@@ -47,8 +68,9 @@ _sending: dict[int, asyncio.Semaphore] = {}  # one per event loop
 
 
 def text(kind: str, locale: str | None) -> str:
+    """In the person's language; English for a language with no text (PLT-03 R6)."""
     t = TEXTS[kind]
-    return t.get(locale or "ar", t["en"])
+    return t.get(locale or "ar") or t["en"]
 
 
 def payload(kind: str, locale: str | None, url: str) -> dict:

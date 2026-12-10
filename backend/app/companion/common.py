@@ -14,10 +14,10 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.companion.models import Block, HelpMessage, HelpRequest, MentorProfile
 from app.core.deps import OptionalUser
+from app.core.langs import Lang as Lang  # re-exported for the companion modules
 from app.core.security import sha256
 from app.platform.models import User
 
-Lang = Literal["ar", "en", "tl"]
 Gender = Literal["m", "f"]
 TOKEN_RE = re.compile(r"^[A-Za-z0-9_-]{32,128}$")
 

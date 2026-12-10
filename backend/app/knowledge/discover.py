@@ -14,12 +14,12 @@ from sqlalchemy import delete, select
 
 from app.core import ratelimit
 from app.core.deps import CurrentUser, Session
+from app.core.langs import LANG_PATTERN, Lang
 from app.knowledge import daily, glossary, library, recitation
 from app.knowledge.models import SavedItem
 from app.knowledge.review import published
 
 router = APIRouter(prefix="/api", tags=["discover"])
-Lang = Literal["ar", "en", "tl"]
 PUBLIC = "public, max-age=300"
 
 
@@ -35,7 +35,7 @@ async def cards(session: Session, response: Response, lang: Lang = "ar") -> dict
 @router.get("/discover/library")
 async def library_list(session: Session, response: Response, lang: Lang = "ar") -> dict:
     """KNW-06 R1/R2: approved items of one language by path unit, then «عام», dead links hidden."""
-    live = await published(session, library.ITEM_TYPE, lang)
+    live = await library.live_items(session, lang)
     hidden = await library.hidden_ids(session)
     response.headers["Cache-Control"] = PUBLIC
     return {"lang": lang, "topics": library.learner_topics(live, hidden, lang)}
@@ -75,7 +75,7 @@ class SavedLiveSource(BaseModel):
     was read, never its text. The link must be a live connector's own page."""
 
     model_config = ConfigDict(extra="forbid")
-    id: Annotated[str, Field(pattern=r"^live:[a-z_]{2,32}:(ar|en|tl):\d{1,9}:c\d{1,3}$")]
+    id: Annotated[str, Field(pattern=rf"^live:[a-z_]{{2,32}}:({LANG_PATTERN}):\d{{1,9}}:c\d{{1,3}}$")]
     source_id: Annotated[str, Field(pattern=r"^[a-z_]{2,32}$")]
     title: Annotated[str, Field(max_length=300)] = ""
     origin_url: Annotated[str, Field(min_length=10, max_length=600)]

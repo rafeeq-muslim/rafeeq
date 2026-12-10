@@ -19,10 +19,11 @@ from pydantic import BaseModel, Field
 from sqlalchemy import ARRAY, String, and_, cast, delete, func, select, update
 
 from app.companion import notify
-from app.companion.common import Gender, Lang, is_blocked, langs_of, not_found, now
+from app.companion.common import Gender, is_blocked, langs_of, not_found, now
 from app.companion.inbox import MENTEE_CAP_DEFAULT, profile_of
 from app.companion.models import Block, HelpRequest, MentorEnded, MentorLink, MentorProfile
 from app.core.deps import CurrentUser, Session
+from app.core.langs import Lang
 from app.platform.auth import set_own_gender
 from app.platform.models import User
 

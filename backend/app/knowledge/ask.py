@@ -61,6 +61,7 @@ from app.core.config import get_settings
 from app.core.db import SessionLocal, release
 from app.core.deps import OptionalUser, Session
 from app.core.events import publish
+from app.core.langs import Lang
 from app.knowledge import approved, cards, glossary, lesson_context, query_normalization, source_policy, tasks
 from app.knowledge.ai import agents, gate, screen
 from app.knowledge.ai.errors import AiUnavailable, BudgetExceeded, CallBudgetExhausted, DeadlineExceeded
@@ -74,7 +75,6 @@ from app.knowledge.verify import VerificationResult, cited_ids, verify
 
 log = logging.getLogger("rafeeq.ask")
 router = APIRouter(prefix="/api", tags=["ask"])
-Lang = Literal["ar", "en", "tl"]
 ESCALATE_ROUTES = ("personal", "sensitive")
 VERIFY_RESERVE_S = 8.0  # kept free for the support check while composing
 MIN_COMPOSE_S = 6.0  # a composition needs at least this much time to be worth starting

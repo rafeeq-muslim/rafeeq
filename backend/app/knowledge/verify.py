@@ -33,7 +33,7 @@ from app.knowledge.ai import agents
 from app.knowledge.ai.client import AiUnavailable
 from app.knowledge.ai.textcheck import (
     MARKER,
-    has_arabic,
+    arabic_in,
     has_raw_id,
     language_matches,
     link_or_markup,
@@ -88,7 +88,7 @@ def code_checks(out: dict[str, Any], lang: str, retrieved: dict[str, dict[str, A
         fails.append("malformed_marker")
     if any(i not in retrieved for i in ids):
         fails.append("unretrieved_reference")  # 2
-    if lang != "ar" and has_arabic(body):
+    if arabic_in(body, lang):
         fails.append("arabic_in_non_arabic_answer")  # 4
     if longest_quote_words(body) > st.knw_quote_max_words:
         fails.append("long_quote_outside_marker")  # 5

@@ -12,7 +12,7 @@ from app.knowledge.ai.textcheck import fix_marker_id, fix_markers
 
 ROUTES = ("general", "disputed", "personal", "sensitive", "danger", "manipulation", "out_of_scope")
 LEVELS = ("A", "B", "C", "D")
-LANG_NAME = {"ar": "Arabic (ar)", "en": "English (en)", "tl": "Tagalog/Filipino (tl)"}
+LANG_NAME = {"ar": "Arabic (ar)", "en": "English (en)", "tl": "Tagalog/Filipino (tl)", "ur": "Urdu (ur)"}
 PASSAGE_CHARS = 1400
 CONTEXT_CHARS = 1400
 

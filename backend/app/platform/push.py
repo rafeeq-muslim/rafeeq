@@ -37,6 +37,7 @@ from app.core import ratelimit
 from app.core.config import get_settings
 from app.core.db import SessionLocal
 from app.core.deps import OptionalUser, Session
+from app.core.langs import LANG_PATTERN
 from app.platform.models import PushSubscription
 
 log = logging.getLogger(__name__)
@@ -46,6 +47,9 @@ REMINDER_TEXT = {  # MOT-05 R3 (Layla's lock screen example)
     "ar": ("لحظة لك", "لديك درس قصير جاهز متى شئت"),
     "en": ("A moment for you", "A short lesson is ready whenever you are"),
     "tl": ("Sandali para sa iyo", "May maikling aralin na handa kapag gusto mo"),
+    # Urdu: written by Claude, flagged for native review (PLT-03, 2026-12-10); the same
+    # words as the service worker's Urdu fallback (frontend sw/plt13-push.ts).
+    "ur": ("آپ کے لیے ایک لمحہ", "جب آپ چاہیں، ایک مختصر سبق تیار ہے"),
 }
 
 # --- PLT-13 notifications on iPhone ------------------------------------------
@@ -55,6 +59,7 @@ TEST_TEXT = {
     "ar": ("تجربة", "وصل هذا الإشعار إلى جهازك"),
     "en": ("Test", "This notification reached your device"),
     "tl": ("Pagsubok", "Nakarating ang abisong ito sa iyong device"),
+    "ur": ("آزمائش", "یہ اطلاع آپ کے آلے تک پہنچ گئی"),  # Urdu: by Claude, for native review (PLT-03)
 }
 TEST_PER_DAY = 3  # R5: at most three a day per device
 
@@ -126,7 +131,7 @@ class SubscriptionIn(BaseModel):
 class SubscribeIn(BaseModel):
     install_id: str = Field(min_length=8, max_length=64, pattern=r"^[A-Za-z0-9_-]+$")
     subscription: SubscriptionIn
-    locale: str = Field(default="ar", pattern=r"^(ar|en|tl)$")
+    locale: str = Field(default="ar", pattern=rf"^({LANG_PATTERN})$")
     timezone: str = Field(default="Asia/Riyadh", max_length=64)
 
     @field_validator("timezone")
@@ -143,7 +148,7 @@ class ReminderIn(BaseModel):
     endpoint: str = Field(max_length=1024)
     enabled: bool
     time: str | None = Field(default=None, pattern=r"^([01]\d|2[0-3]):[0-5]\d$")
-    locale: str | None = Field(default=None, pattern=r"^(ar|en|tl)$")
+    locale: str | None = Field(default=None, pattern=rf"^({LANG_PATTERN})$")
     timezone: str | None = Field(default=None, max_length=64)
 
 

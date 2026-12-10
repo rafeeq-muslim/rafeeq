@@ -29,6 +29,25 @@ load_corpus() {
     && echo "$sum" > "$STAMP" || echo "corpus load failed (app keeps the previous corpus)" >&2
 }
 
+# KNW-02 / PLT-03: a QuranEnc key or HadeethEnc language added in code (Urdu:
+# urdu_junagarhi, ur) is fetched once and normalized into the corpus files,
+# which load_corpus then loads like every other change. Only what was never
+# downloaded is fetched; a failure leaves the corpus files as they were.
+# Its output names server paths, so it goes to a file only this account can
+# read (the Actions log of a public repo is public).
+sync_sources() {
+  [ -d "$(dirname "$CORPUS")/sources" ] || return 0
+  command -v uv >/dev/null 2>&1 || { echo "uv not found: source sync skipped" >&2; return 0; }
+  local dir="${RAFEEQ_STATE_DIR:-$HOME/.local/state/rafeeq}"
+  (umask 077 && mkdir -p "$dir") || return 0
+  if (cd backend && RAFEEQ_DATA_DIR="$(dirname "$CORPUS")" timeout 1800 uv run --frozen python -m app.knowledge.sources.sync) \
+    > "$dir/source-sync.log" 2>&1; then
+    echo "source sync done"
+  else
+    echo "source sync failed (corpus files unchanged; log saved on the server)" >&2
+  fi
+}
+
 for img in rafeeq-backend rafeeq-web; do
   docker image inspect "$img:latest" >/dev/null 2>&1 && docker tag "$img:latest" "$img:previous" || true
 done
@@ -48,6 +67,7 @@ for i in $(seq 1 60); do
   if curl -fsS -m 4 http://127.0.0.1:5380/api/health >/dev/null; then
     echo "healthy after ${i} checks ($(git rev-parse --short HEAD))"
     docker image prune -f >/dev/null
+    sync_sources
     load_corpus
     exit 0
   fi

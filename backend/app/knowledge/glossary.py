@@ -29,13 +29,13 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.config import get_settings
 from app.core.db import SessionLocal
+from app.core.langs import LANGS
 from app.knowledge import review
 from app.knowledge.ai.textcheck import has_arabic, normalize
 from app.knowledge.models import GlossaryTerm
 from app.knowledge.review import ReviewItem
 
 ITEM_TYPE = "glossary_term"
-LANGS = ("ar", "en", "tl")
 MISSING = "missing"  # knw_glossary.status of a concept with no approved term in a language (R5)
 
 
@@ -94,9 +94,12 @@ def _review_items() -> Iterable[ReviewItem]:
 review.register(ITEM_TYPE, _review_items)
 
 
-async def approved_terms(session: AsyncSession, lang: str) -> list[dict]:
-    """Approved terms in one language; nothing for a language without approval (R5)."""
-    live = await review.published(session, ITEM_TYPE, lang)
+async def approved_terms(session: AsyncSession, lang: str, fallback: bool = True) -> list[dict]:
+    """Approved terms in one language; nothing for a language without approval (R5).
+    A concept with no Urdu term shows the English one (PLT-03 R6), except where
+    `fallback` is False: model prompts and the R5 gap record, which need the
+    language's own terms."""
+    live = await review.published(session, ITEM_TYPE, lang, fallback=fallback)
     return [live[t["concept"]] for t in load() if t["concept"] in live]
 
 
@@ -105,7 +108,7 @@ async def approved_terms(session: AsyncSession, lang: str) -> list[dict]:
 
 async def prompt_terms(session: AsyncSession, lang: str) -> list[dict]:
     """Approved terms for a model prompt; no query while the file is empty."""
-    return await approved_terms(session, lang) if load() else []
+    return await approved_terms(session, lang, fallback=False) if load() else []
 
 
 def prompt_block(terms: list[dict]) -> str:
@@ -162,7 +165,7 @@ async def record_gaps(session: AsyncSession, lang: str, texts: list[str]) -> lis
     terms = load()
     if not terms:
         return []
-    have = {t["concept"] for t in await approved_terms(session, lang)}
+    have = {t["concept"] for t in await approved_terms(session, lang, fallback=False)}
     norm = normalize(" ".join(texts))
     missing = [t["concept"] for t in terms if t["concept"] not in have and any(_found(norm, s) for s in _spellings(t))]
     if missing:
@@ -186,6 +189,6 @@ async def missing_terms(session: AsyncSession) -> list[dict]:
     rows = list(await session.scalars(select(GlossaryTerm).where(GlossaryTerm.status == MISSING).order_by(GlossaryTerm.concept)))
     out = []
     for r in rows:
-        if r.concept not in {t["concept"] for t in await approved_terms(session, r.lang)}:
+        if r.concept not in {t["concept"] for t in await approved_terms(session, r.lang, fallback=False)}:
             out.append({"concept": r.concept, "lang": r.lang})
     return out
