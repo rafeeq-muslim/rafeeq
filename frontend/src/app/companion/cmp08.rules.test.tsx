@@ -300,6 +300,7 @@ describe("cmp-08 «التقديم كمرشد» replaces «انضم مرشدًا�
     expect(a.textContent).toBe(ar_("cmp.apply.entry"))
     expect(landingJs).toContain('"bloom.mentorLink": "Apply to be a mentor"')
     expect(landingJs).toContain('"bloom.mentorLink": "Mag-apply bilang mentor"')
+    expect(landingJs).toContain('"bloom.mentorLink": "مرشد بننے کے لیے درخواست دیں"') // ur.ts cmp.apply.entry
     expect(landingHtml + landingJs).not.toMatch(/انضم مرشدًا|Join as a mentor|Sumali bilang mentor/)
     expect(doc.querySelector('[data-i18n="bloom.mentor"]')!.textContent).toContain("رمز دعوة") // a held code still works
   })

@@ -1,6 +1,6 @@
 /* =====================================================================
    Rafeeq landing: page-local behaviour. FINAL SOURCE.
-   1. i18n (ar in the HTML; en and tl here)
+   1. i18n (ar in the HTML; en, tl and ur here; the language list is lang.js)
    2. graphics generated from the logo petal (brand.tsx PETAL)
    3. the companion flower (signature move) and the sky planes
    The scrollcraft engine stays untouched; this only reads scroll.
@@ -9,22 +9,29 @@
   "use strict";
 
   var doc = document.documentElement;
-  var LANG = doc.lang || "ar";
-  var RTL = LANG === "ar";
+  var LANGS = window.RafeeqLandingLangs; // lang.js: the one language list
+  var LANG = doc.lang || LANGS[0].code;
+  var CUR = LANGS.filter(function (l) { return l.code === LANG; })[0] || LANGS[0];
+  var RTL = CUR.dir === "rtl";
   var RM = doc.classList.contains("rm");
 
   /* ------------------------------------------------------------ copy --
      ⚠️ Tagalog: drafted from the app's own tl.ts vocabulary; needs review
-     by a fluent Tagalog speaker before public launch (same flag as tl.ts). */
+     by a fluent Tagalog speaker before public launch (same flag as tl.ts).
+     ⚠️ Urdu (PLT-03, 2026-12-10): written by Claude from the Arabic and English,
+     with the app's own ur.ts vocabulary; needs review by a fluent Urdu speaker
+     before public launch (same native-review flag as ur.ts). */
   var T = {
     ar: {
       title: "رفيق · لست وحدك في رحلتك",
+      description: "رفيق يرافقك في سنتك الأولى مسلمًا، بلغتك: دروس قصيرة، وأجوبة من مصادر معتمدة، وإنسان حين تحتاجه.",
       brand: "رفيق، أعلى الصفحة", langNav: "اللغة", chaptersNav: "فصول الصفحة",
       "path.n1": "الشهادتان", "path.n2": "الوضوء", "path.n3": "الصلاة الأولى", "path.start": "ابدأ",
       "mercy.paused": "متوقفة مؤقتًا"
     },
     en: {
       title: "Rafeeq · You are not alone on your journey",
+      description: "Rafeeq walks with you through your first year as a Muslim, in your language: short lessons, sourced answers, and a person when you need one.",
       skip: "Skip to content", brand: "Rafeeq, back to top", langNav: "Language", chaptersNav: "On this page",
       "nav.learn": "Lessons", "nav.ask": "Questions", "nav.people": "People", "nav.daily": "Your day", "nav.mercy": "Keeping on",
       cta: "Start your journey",
@@ -33,7 +40,7 @@
       "hero.note": "Free. No account needed to start.",
       "hero.more": "See what Rafeeq does",
       "learn.title": "Learn your faith from the beginning, one lesson at a time",
-      "learn.lead": 'The lessons come from the book <span class="book">New Muslim Guideline</span> (<span lang="ar" dir="rtl">المختصر المفيد للمسلم الجديد</span>), in Arabic, English and Tagalog, and each takes a few minutes. The first ones cover what you need on your first day: the meaning of the shahada, then wudu, then your first prayer.',
+      "learn.lead": 'The lessons come from the book <span class="book">New Muslim Guideline</span> (<span lang="ar" dir="rtl">المختصر المفيد للمسلم الجديد</span>), in Arabic, English, Tagalog and Urdu, and each takes a few minutes. The first ones cover what you need on your first day: the meaning of the shahada, then wudu, then your first prayer.',
       "learn.p1": "Every lesson is checked by a Sharia reviewer before it is published.",
       "learn.p2": "If you get something wrong, you see the right answer in the lesson's own words and try again as often as you like.",
       "learn.p3": "Stop whenever you like and pick up where you left off.",
@@ -66,13 +73,14 @@
       "mercy.paused": "Paused",
       "bloom.title": "Unit by unit, your flower grows complete",
       "bloom.lead": "Every unit you finish adds a petal to your flower, and the first one starts today.",
-      "bloom.note": "Free, in Arabic, English and Tagalog.",
+      "bloom.note": "Free, in Arabic, English, Tagalog and Urdu.",
       "bloom.mentor": "For mentors and da'wa organisations: apply and the Rafeeq team reviews your application. If you already hold an invite code, create your account with it.",
       "bloom.mentorLink": "Apply to be a mentor",
       "foot.privacy": "No ads, no trackers."
     },
     tl: {
       title: "Rafeeq · Hindi ka nag-iisa sa iyong paglalakbay",
+      description: "Kasama mo ang Rafeeq sa iyong unang taon bilang Muslim, sa iyong wika: maiikling aralin, mga sagot na may sanggunian, at isang tao kapag kailangan mo.",
       skip: "Lumaktaw sa nilalaman", brand: "Rafeeq, bumalik sa itaas", langNav: "Wika", chaptersNav: "Sa pahinang ito",
       "nav.learn": "Mga aralin", "nav.ask": "Mga tanong", "nav.people": "Mga kasama", "nav.daily": "Iyong araw", "nav.mercy": "Pagpapatuloy",
       cta: "Simulan ang iyong paglalakbay",
@@ -81,7 +89,7 @@
       "hero.note": "Libre. Hindi kailangan ng account para magsimula.",
       "hero.more": "Alamin ang Rafeeq",
       "learn.title": "Magsimula sa mga batayan, isang hakbang sa bawat pagkakataon",
-      "learn.lead": 'Maiikling aralin mula sa aklat na <span class="book">Patnubay Para Sa Bagong Muslim</span>, sa Arabic, English at Tagalog. Magsisimula ka sa kailangan mo sa unang araw: ang kahulugan ng shahada, ang wudu, at ang iyong unang pagdarasal.',
+      "learn.lead": 'Maiikling aralin mula sa aklat na <span class="book">Patnubay Para Sa Bagong Muslim</span>, sa Arabic, English, Tagalog at Urdu. Magsisimula ka sa kailangan mo sa unang araw: ang kahulugan ng shahada, ang wudu, at ang iyong unang pagdarasal.',
       "learn.p1": "Sinusuri ng isang Sharia reviewer ang bawat aralin bago ito ilathala.",
       "learn.p2": "Ligtas magkamali: makikita mo ang tamang sagot sa mismong salita ng aralin, saka subukang muli. Walang puso, walang subok na nauubos.",
       "learn.p3": "Huminto kahit kailan, at ituloy kung saan ka huminto.",
@@ -114,17 +122,81 @@
       "mercy.paused": "Nakahinto muna",
       "bloom.title": "Yunit kada yunit, nabubuo ang iyong bulaklak",
       "bloom.lead": "Bawat yunit na matatapos mo ay nagdaragdag ng talulot sa iyong bulaklak, at ngayon nagsisimula ang una.",
-      "bloom.note": "Libre, sa Arabic, English at Tagalog.",
+      "bloom.note": "Libre, sa Arabic, English, Tagalog at Urdu.",
       "bloom.mentor": "Para sa mga mentor at organisasyong pang-da'wa: mag-apply at susuriin ng team ng Rafeeq ang iyong aplikasyon. Kung may invite code ka na, gumawa ng account gamit ito.",
       "bloom.mentorLink": "Mag-apply bilang mentor",
       "foot.privacy": "Walang ads, walang tracker."
+    },
+    ur: {
+      title: "رفیق · اپنے سفر میں آپ اکیلے نہیں ہیں",
+      description: "مسلمان کے طور پر آپ کے پہلے سال میں رفیق آپ کی زبان میں آپ کے ساتھ ہے: مختصر اسباق، مستند ذرائع سے جواب، اور ضرورت کے وقت ایک انسان۔",
+      skip: "مواد پر جائیں", brand: "رفیق، صفحے کے اوپر", langNav: "زبان", chaptersNav: "اس صفحے پر",
+      "nav.learn": "اسباق", "nav.ask": "سوالات", "nav.people": "ساتھ", "nav.daily": "آپ کا دن", "nav.mercy": "جاری رکھنا",
+      cta: "اپنا سفر شروع کریں",
+      "hero.title": "اپنے سفر میں آپ اکیلے نہیں ہیں",
+      "hero.sub": "مسلمان کے طور پر آپ کے پہلے سال میں، آپ کی زبان میں ایک رفیق: مختصر اسباق، مستند ذرائع سے جواب، اور ضرورت ہو تو بات کرنے کو ایک انسان۔",
+      "hero.note": "مفت، اور شروع کرنے کے لیے اکاؤنٹ کی ضرورت نہیں۔",
+      "hero.more": "رفیق کو جانیے",
+      "learn.title": "اپنا دین شروع سے سیکھیں، ایک کے بعد ایک سبق",
+      "learn.lead": 'اسباق کتاب <span class="book">«نئے مسلمان کے لیے مختصر رہنما»</span> (<span lang="ar" dir="rtl">المختصر المفيد للمسلم الجديد</span>) سے ہیں، عربی، انگریزی، ٹیگالوگ اور اردو میں، اور ہر سبق بس چند منٹ کا ہے۔ پہلے اسباق میں وہی ہے جو آپ کو پہلے دن چاہیے: شہادتین کا مطلب، پھر وضو، پھر پہلی نماز۔',
+      "learn.p1": "ہر سبق شائع ہونے سے پہلے ایک شرعی نظرثانی کار اسے جانچتا ہے۔",
+      "learn.p2": "غلطی ہو جائے تو آپ درست جواب سبق ہی کے الفاظ میں دیکھتے ہیں، اور جتنی بار چاہیں دوبارہ کوشش کرتے ہیں؛ کوششوں کی کوئی حد نہیں۔",
+      "learn.p3": "جب چاہیں رک جائیں، اور وہیں سے پھر شروع کریں جہاں چھوڑا تھا۔",
+      "path.n1": "شہادتین", "path.n2": "وضو", "path.n3": "پہلی نماز", "path.start": "شروع",
+      "ask.title": "ہر جواب کے ساتھ اس کا ماخذ",
+      "ask.lead": "رفیق کا اسسٹنٹ آپ کی زبان میں صرف مستند ذرائع سے جواب دیتا ہے، اور دکھاتا ہے کہ ہر جواب کہاں سے آیا۔ اگر اسے کوئی ماخذ نہ ملے تو وہ صاف بتا دیتا ہے، اور کسی انسان سے پوچھنے کی پیشکش کرتا ہے۔",
+      "ask.ai": "اسسٹنٹ مصنوعی ذہانت کا ایک آلہ ہے، یہ بات ہمیشہ بتاتا ہے، اور اس سے غلطی ہو سکتی ہے۔",
+      "ask.which": "اسسٹنٹ آپ کے سوال کے ساتھ کیا کرتا ہے:",
+      "ask.q": "آپ کا سوال",
+      "ask.k0": "عام سوال", "ask.k1": "اختلافی مسئلہ", "ask.k2": "آپ کی اپنی صورتِ حال", "ask.k3": "اگر آپ خطرے میں ہوں",
+      "ask.o0": "مستند ذرائع سے جواب، اور اس کے نیچے ماخذ کا نام۔",
+      "ask.o1": "وہ بتاتا ہے کہ اس مسئلے میں علما کا اختلاف ہے، کسی ایک رائے کو حتمی حکم بنا کر پیش نہیں کرتا، یا آپ کو کسی ماہر کے پاس بھیج دیتا ہے۔",
+      "ask.o2": "اسسٹنٹ آپ کی صورتِ حال پر فتویٰ نہیں دیتا۔ وہ عمومی طور پر بتاتا ہے کہ ذرائع میں کیا آیا ہے، اور ایسے انسان سے پوچھنے کی پیشکش کرتا ہے جو تفصیل جان سکے۔",
+      "ask.o3": "مصنوعی ذہانت کوئی جواب نہیں دیتی۔ آپ کو فوراً ہماری ٹیم کے کسی انسان سے رابطے کی پیشکش ہوتی ہے، اور آپ کے ملک کے ہنگامی نمبر دکھائے جاتے ہیں۔",
+      "ask.e0": "ہر جواب کے نیچے ماخذ", "ask.e1": "آرا جیسی ہیں، بغیر فیصلے کے", "ask.e2": "ایک اہل انسان", "ask.e3": "ایک انسان، اور ہنگامی نمبر",
+      "people.title": "«مجھے انسان چاہیے»",
+      "people.caption": "اسباق، دہرائی اور سوالات میں ایک بٹن۔",
+      "people.lead": "اسے دبائیں تو رفیق کی ٹیم کا ایک انسان آپ کی زبان میں جواب دیتا ہے: آپ مرد ہیں تو مرد، اور خاتون ہیں تو خاتون۔ اس کے لیے اکاؤنٹ کی ضرورت نہیں۔",
+      "people.mentorT": "ایک رہنما جو آپ کی خبر رکھے",
+      "people.mentor": "اکاؤنٹ بنا کر آپ اپنی ہی جنس کا ایسا رہنما چنتے ہیں جو آپ کی زبان بولتا ہو۔ وہ آپ کی پیش رفت میں سے صرف وہی دیکھتا ہے جس کی آپ اجازت دیں۔",
+      "people.groupT": "ایک چھوٹا گروپ",
+      "people.group": "آپ ایک کوڈ سے اس میں شامل ہوتے ہیں، اور اس میں صرف وہ نام نظر آتا ہے جو آپ چنیں۔ پیش رفت سب کی مل کر گنی جاتی ہے، اور کبھی نہیں بتایا جاتا کہ کس نے مکمل نہیں کیا۔",
+      "daily.title": "نماز کے اوقات آپ کے فون ہی پر نکالے جاتے ہیں",
+      "daily.lead": "رفیق نماز کے اوقات اور قبلے کی سمت آپ کے اپنے فون پر نکالتا ہے، اس لیے آپ کا مقام فون سے باہر نہیں جاتا۔ اس میں صبح و شام کے اور نماز کے بعد کے اذکار بھی ہیں۔",
+      "daily.private": "عبادت آپ اور اللہ کے درمیان ہے: اس میں سے جو کچھ آپ درج کریں وہ صرف آپ کا ہے، اسے کوئی نہیں دیکھتا، اور اس پر نہ کوئی بیج ملتا ہے نہ پیش رفت۔",
+      "mercy.title": "کسی دن نہ آ سکیں؟ ہم آپ کا انتظار کریں گے",
+      "mercy.lead": "آپ غیر حاضر ہوں تو سیکھنے کا سلسلہ عارضی طور پر رک جاتا ہے، صفر پر واپس نہیں جاتا۔ اور جب آپ لوٹیں تو ایک مختصر سبق آپ کا منتظر ہوتا ہے، چھوٹی ہوئی چیزوں کی فہرست نہیں۔",
+      "mercy.remind": "یاد دہانی صرف تب آتی ہے جب آپ خود چاہیں: دن میں زیادہ سے زیادہ ایک بار، آپ کے چنے ہوئے وقت پر، ایسے سادہ الفاظ میں جن سے کچھ ظاہر نہیں ہوتا۔",
+      "mercy.account": "شروع کرنے کے لیے اکاؤنٹ ضروری نہیں: آپ کی پیش رفت آپ کے آلے پر محفوظ رہتی ہے۔ اگر اسے اکاؤنٹ میں محفوظ کرنا چاہیں تو آپ کا چنا ہوا ایک نام اور پاس ورڈ کافی ہے، نہ ای میل نہ فون نمبر۔",
+      "mercy.paused": "عارضی طور پر رکا ہوا",
+      "bloom.title": "یونٹ در یونٹ، آپ کا پھول مکمل ہوتا ہے",
+      "bloom.lead": "ہر یونٹ جو آپ مکمل کریں، آپ کے پھول میں ایک پنکھڑی بڑھا دیتا ہے، اور پہلی پنکھڑی آج سے شروع ہوتی ہے۔",
+      "bloom.note": "مفت، عربی، انگریزی، ٹیگالوگ اور اردو میں۔",
+      "bloom.mentor": "مرشدوں اور دعوت کے اداروں کے لیے: درخواست دیں، رفیق کی ٹیم اس کا جائزہ لے گی۔ جس کے پاس دعوتی کوڈ ہو وہ اسی سے اپنا اکاؤنٹ بنائے۔",
+      "bloom.mentorLink": "مرشد بننے کے لیے درخواست دیں",
+      "foot.privacy": "نہ اشتہارات، نہ ٹریکرز۔"
     }
   };
   var dict = T[LANG] || T.ar;
   var t = function (k) { return dict[k] != null ? dict[k] : T.ar[k]; };
 
+  function setMeta(sel, v) { var m = document.querySelector(sel); if (m && v) m.setAttribute("content", v); }
+
+  /* the switcher: one link per language in lang.js, each named in itself */
+  function buildLangNav() {
+    var nav = document.getElementById("langNav");
+    LANGS.forEach(function (l) {
+      var a = document.createElement("a");
+      a.href = "?lang=" + l.code; a.lang = l.code; a.hreflang = l.code; a.dir = l.dir;
+      a.setAttribute("data-lang", l.code); a.setAttribute("aria-label", l.name);
+      a.innerHTML = '<span class="short">' + esc(l.short) + '</span><span class="long">' + esc(l.name) + "</span>";
+      nav.appendChild(a);
+    });
+  }
+
   function applyLanguage() {
-    if (LANG !== "ar") {
+    buildLangNav();
+    if (LANG !== LANGS[0].code) { // the first language is the one written in the HTML
       document.querySelectorAll("[data-i18n]").forEach(function (el) {
         var v = dict[el.getAttribute("data-i18n")];
         if (v != null) el.textContent = v;
@@ -134,9 +206,15 @@
         if (v != null) el.innerHTML = v;
       });
       document.title = t("title");
-      var wm = LANG === "ar" ? "ar" : "en";
+      // per-language description and share text, for crawlers that run scripts
+      setMeta('meta[name="description"]', t("description"));
+      setMeta('meta[property="og:title"]', t("title"));
+      setMeta('meta[property="og:description"]', t("description"));
+      setMeta('meta[property="og:locale"]', CUR.og);
+      setMeta('meta[name="twitter:title"]', t("title"));
+      setMeta('meta[name="twitter:description"]', t("hero.title"));
       document.querySelectorAll("[data-wordmark]").forEach(function (img) {
-        img.src = "/landing/brand/rafeeq-wordmark-" + wm + "-" + img.getAttribute("data-wordmark") + ".svg";
+        img.src = "/landing/brand/rafeeq-wordmark-" + CUR.wordmark + "-" + img.getAttribute("data-wordmark") + ".svg";
       });
     }
     document.querySelectorAll("[data-i18n-attr]").forEach(function (el) {
@@ -158,15 +236,16 @@
         location.href = u.toString();
       });
     });
-    // "Start your journey": hand the chosen language to the app, but only for
-    // a device that has not been through onboarding (frontend/src/app/stores/device.ts).
+    // "Start your journey" (data-start) and the other links into the app
+    // (data-app): hand the chosen language to the app, but only for a device
+    // that has not been through onboarding (frontend/src/app/stores/device.ts).
     // PLT-01 R2: a language the visitor chose here travels in the link
-    // (/app/?lang=tl; the app sends a new device on to /app/welcome?lang=tl), so
+    // (/app/?lang=ur; the app sends a new device on to /app/welcome?lang=ur), so
     // the app starts in it; the link carries nothing else (PLT-10 R2).
     var chosen = null;
     try { chosen = new URL(location.href).searchParams.get("lang") || localStorage.getItem("rafeeq.landing.lang"); } catch (err) {}
-    document.querySelectorAll("[data-start]").forEach(function (a) {
-      if (chosen) a.setAttribute("href", "/app/?lang=" + encodeURIComponent(LANG));
+    document.querySelectorAll("[data-start], [data-app]").forEach(function (a) {
+      if (chosen) a.setAttribute("href", a.hasAttribute("data-start") ? "/app/?lang=" + encodeURIComponent(LANG) : a.pathname + "?lang=" + encodeURIComponent(LANG));
       a.addEventListener("click", function () {
         try {
           var raw = localStorage.getItem("rafeeq.device"), cur = raw ? JSON.parse(raw) : null;
