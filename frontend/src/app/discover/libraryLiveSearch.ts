@@ -8,6 +8,7 @@
  */
 import * as React from "react"
 import { api, ApiError } from "@/app/lib/api"
+import { intlLang } from "@/app/i18n/langs"
 import type { LibrarySearchItem, LibrarySearchResponse, LibrarySearchType, LibrarySourceId, LibrarySourceStatus } from "./types"
 
 export const MIN_CHARS = 2
@@ -27,10 +28,10 @@ export function safeExternalUrl(url: string, sourceId: string): string | null {
   }
 }
 
-/** "A and B" in the screen's language (Tagalog uses the Filipino list rules). */
+/** "A and B" in the screen's language (Tagalog uses the Filipino list rules, LANG_INFO.intl). */
 export function listOf(locale: string, names: string[]): string {
   try {
-    return new Intl.ListFormat(locale === "tl" ? "fil" : locale, { type: "conjunction" }).format(names)
+    return new Intl.ListFormat(intlLang(locale), { type: "conjunction" }).format(names)
   } catch {
     return names.join(", ")
   }

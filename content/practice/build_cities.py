@@ -2,7 +2,8 @@
 """Build the offline city list for PRC-01 (frontend/src/app/practice/cities.json).
 
 Source: GeoNames (CC BY 4.0, https://www.geonames.org), `cities15000.txt` and
-the per-country `alternatenames/<CC>.zip` files for Arabic and Tagalog names.
+the per-country `alternatenames/<CC>.zip` files for the names in every app language
+(LANGS in frontend/src/app/i18n/langs.ts, PLT-03; English is the main name).
 Downloaded team-side only; the app never calls GeoNames.
 
 Kept:
@@ -13,10 +14,13 @@ Kept:
 - never a city above 48° N or S (PRC-01 «خارج النطاق», owner decision 2026-10-05).
 
 Usage: python3 content/practice/build_cities.py <dir with cities15000.txt and alternatenames/*.zip>
+       python3 content/practice/build_cities.py --add-lang ur <dir with alternatenames/*.zip>
+         (adds one language's names to the cities already listed, changing nothing else)
 """
 
 import io
 import json
+import re
 import sys
 import zipfile
 from pathlib import Path
@@ -27,9 +31,16 @@ OTHERS = set(
 )
 MAX_LAT = 48.0
 OUT = Path(__file__).resolve().parents[2] / "frontend/src/app/practice/cities.json"
+LANGS_TS = Path(__file__).resolve().parents[2] / "frontend/src/app/i18n/langs.ts"
 
 
-def alt_names(src: Path, cc: str) -> dict[int, dict[str, str]]:
+def app_langs() -> tuple[str, ...]:
+    """The app's languages but English (the GeoNames main name), from the one list."""
+    m = re.search(r"export const LANGS = \[([^\]]*)\]", LANGS_TS.read_text(encoding="utf-8"))
+    return tuple(c for c in re.findall(r'"([a-z]{2})"', m.group(1)) if c != "en")
+
+
+def alt_names(src: Path, cc: str, langs: tuple[str, ...]) -> dict[int, dict[str, str]]:
     """geonameid -> {lang: name}, preferring preferred/short, never historic or colloquial."""
     z = src / "alternatenames" / f"{cc}.zip"
     if not z.exists():
@@ -40,7 +51,7 @@ def alt_names(src: Path, cc: str) -> dict[int, dict[str, str]]:
     with zipfile.ZipFile(z) as zf, zf.open(f"{cc}.txt") as f:
         for line in io.TextIOWrapper(f, encoding="utf-8"):
             p = line.rstrip("\n").split("\t")
-            if len(p) < 8 or p[2] not in ("ar", "tl"):
+            if len(p) < 8 or p[2] not in langs:
                 continue
             if (len(p) > 7 and p[7] == "1") or (len(p) > 6 and p[6] == "1"):  # historic / colloquial
                 continue
@@ -77,7 +88,7 @@ def main(src: Path) -> None:
         rows.append({"id": gid, "en": name, "ascii": ascii_name, "c": cc, "lat": round(lat, 5), "lng": round(lng, 5), "tz": tz, "p": pop, "cap": fcode == "PPLC"})
     names: dict[int, dict[str, str]] = {}
     for cc in sorted({r["c"] for r in rows}):
-        names.update(alt_names(src, cc))
+        names.update(alt_names(src, cc, app_langs()))
     cities = []
     for r in sorted(rows, key=lambda r: -r["p"]):
         n = {"en": r["en"]}
@@ -92,5 +103,23 @@ def main(src: Path) -> None:
     print(f"{len(cities)} cities → {OUT} ({OUT.stat().st_size // 1024} KB)")
 
 
+def add_lang(lang: str, src: Path) -> None:
+    """Add `lang` names to the listed cities only (no re-selection, no other field touched)."""
+    cities = json.loads(OUT.read_text(encoding="utf-8"))
+    added = 0
+    for cc in sorted({c["c"] for c in cities}):
+        names = alt_names(src, cc, (lang,))
+        for c in cities:
+            v = names.get(int(c["id"]), {}).get(lang) if c["c"] == cc else None
+            if v:
+                c["n"][lang] = v
+                added += 1
+    OUT.write_text(json.dumps(cities, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    print(f"{added} {lang} names added → {OUT}")
+
+
 if __name__ == "__main__":
-    main(Path(sys.argv[1]))
+    if sys.argv[1] == "--add-lang":
+        add_lang(sys.argv[2], Path(sys.argv[3]))
+    else:
+        main(Path(sys.argv[1]))

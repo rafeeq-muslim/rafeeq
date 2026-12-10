@@ -21,6 +21,7 @@ router = APIRouter(prefix="/api/scripture", tags=["scripture"])
 
 # Translation shown with the Arabic for each learner language (QuranEnc keys).
 # Urdu (PLT-03 R3, 2026-12-10): Muhammad Junagarhi; until it is loaded, the English meaning (R6).
+# langs-subset: Arabic is the Quran itself, it needs no translation.
 TRANSLATION = {"en": "english_saheeh", "tl": "tagalog_rwwad", "ur": "urdu_junagarhi"}
 TRANSLATION_NAME = {
     "english_saheeh": "Saheeh International (QuranEnc)",

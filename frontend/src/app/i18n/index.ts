@@ -14,10 +14,14 @@ import { en } from "./en"
 import { tl } from "./tl"
 import { pluralForm } from "./plurals"
 
-export type Locale = "ar" | "en" | "tl" | "ur"
+import { LANGS, LANG_INFO, dirOf, type Locale } from "./langs"
+
+export type { Locale } from "./langs"
+export { LANGS, isRtl, dirOf, isLocale, FALLBACK } from "./langs"
 export type Dict = Record<keyof typeof ar, string>
 export type Key = keyof Dict
 
+// langs-subset: the dictionaries bundled with the shell; every other language loads lazily (lazyDicts).
 const dicts: Partial<Record<Locale, Dict>> = { ar, en, tl }
 
 /** Dictionaries loaded on demand (one chunk each, not precached for everyone). */
@@ -25,16 +29,12 @@ const lazyDicts: Partial<Record<Locale, () => Promise<Dict>>> = {
   ur: () => import("./ur").then((m) => m.ur),
 }
 
-export const LOCALES: { code: Locale; label: string; dir: "rtl" | "ltr" }[] = [
-  { code: "ar", label: "العربية", dir: "rtl" },
-  { code: "en", label: "English", dir: "ltr" },
-  { code: "tl", label: "Tagalog", dir: "ltr" },
-  { code: "ur", label: "اردو", dir: "rtl" },
-]
-
-/** PLT-03 R2: Arabic and Urdu read right to left. */
-export const isRtl = (l: string) => l === "ar" || l === "ur"
-export const dirOf = (l: Locale): "rtl" | "ltr" => (isRtl(l) ? "rtl" : "ltr")
+/** Every app language for pickers, from the one list (langs.ts). */
+export const LOCALES: { code: Locale; label: string; dir: "rtl" | "ltr" }[] = LANGS.map((code) => ({
+  code,
+  label: LANG_INFO[code].label,
+  dir: LANG_INFO[code].dir,
+}))
 
 /** Bumped when a lazy dictionary arrives, so screens re-render in it. */
 const useLoaded = create<{ loaded: Locale[] }>()(() => ({ loaded: [] }))

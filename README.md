@@ -2,7 +2,7 @@
 
 **يرافق المسلم الجديد في سنته الأولى بلغته: يتعلّم أساسيات دينه في مسار ممتع، ويجد جوابًا موثّقًا لسؤاله، ويصل إلى إنسان حين يحتاج.**
 
-رفيق تطبيق ويب يُثبَّت على الجوال (PWA)، بالعربية والإنجليزية والتاغالوغية. فيه دروس قصيرة من كتاب «المختصر المفيد للمسلم الجديد» يراجعها مراجع شرعي قبل نشرها، ومساعد بالذكاء الاصطناعي لا يجيب إلا من مصادر معتمدة ويذكر مصدر كل إجابة، وزر «أريد إنسانًا» يصل بفريق بشري، ومواقيت صلاة وقبلة تُحسب على الجهاز دون أن يغادره الموقع. لا إعلانات ولا متتبّعات، ولا نقاط ولا ترتيب على العبادة.
+رفيق تطبيق ويب يُثبَّت على الجوال (PWA)، بالعربية والإنجليزية والتاغالوغية والأردية (إضافة لغة: `docs/engineering/adding-a-language.md`). فيه دروس قصيرة من كتاب «المختصر المفيد للمسلم الجديد» يراجعها مراجع شرعي قبل نشرها، ومساعد بالذكاء الاصطناعي لا يجيب إلا من مصادر معتمدة ويذكر مصدر كل إجابة، وزر «أريد إنسانًا» يصل بفريق بشري، ومواقيت صلاة وقبلة تُحسب على الجهاز دون أن يغادره الموقع. لا إعلانات ولا متتبّعات، ولا نقاط ولا ترتيب على العبادة.
 
 مشروع فريق رفيق في تحدي الذكاء الاصطناعي في خدمة المحتوى الإسلامي (مؤسسة باذل)، المسار الثالث: التجارب التفاعلية والرحلة المعرفية للتعريف بالإسلام وتعلمه.
 
@@ -156,12 +156,12 @@ There is no separate command. At startup, if no admin exists yet, the backend cr
 
 **5. Load the Quran text (recommended, no key needed)**
 
-Lessons show Quran verses only from the database, never from generated text. Fetch and load QuranEnc (about 90 seconds and 27 MB; Arabic text, English and Tagalog translations, Arabic tafsir):
+Lessons show Quran verses only from the database, never from generated text. Fetch and load QuranEnc (about 90 seconds and 27 MB; Arabic text, English, Tagalog and Urdu translations, Arabic tafsir):
 
 ```bash
 # still in backend/
 uv run python -m app.knowledge.sources.quranenc --fetch   # downloads to ~/.local/share/rafeeq/
-uv run python -m app.knowledge.load quranenc              # 37,416 passages into the database
+uv run python -m app.knowledge.load quranenc              # 37,416 passages into the database (the Urdu Junagarhi meaning adds 6,236)
 ```
 
 Lesson content, the library catalogue, the adhkar text and the approved FAQ answers are already in the repo (`content/`, `data/hisnmuslim/`), so they need no loading.

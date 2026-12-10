@@ -1702,4 +1702,6 @@ export const ur: Dict = {
   // --- PLT-03-URDU (plt-03-urdu-frontend): Urdu as the fourth language ---
   "org.missing.f.ur": "اردو بولنے والی ایک رہنما بہن",
   "org.missing.m.ur": "اردو بولنے والا ایک رہنما بھائی",
+  // --- PLT-03-UNIVERSAL (plt-03-urdu-universal): a language whose text falls back (R6); needs native review ---
+  "practice.adhkar.meaningFallback": "اذکار کا مطلب اردو میں ابھی دستیاب نہیں، اس لیے انگریزی میں دکھایا گیا ہے۔ عربی متن سنیں اور دہرائیں۔",
 }

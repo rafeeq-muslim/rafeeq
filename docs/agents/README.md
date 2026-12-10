@@ -11,6 +11,7 @@ The human docs in `docs/` are short on purpose: the team already knows the backg
 | Writing code | + the feature document, `glossary.md` (code terms), `sources.md` (licenses), `context.md` (stack) |
 | Building or reviewing UI | + `../../frontend/DESIGN.md`, `../design-system.md`, `../design-system/copy.md`, and the skill `../../skills/rafeeq-design-system/SKILL.md` |
 | Writing the deck, video script or claims | + `evidence.md` (only cite numbers listed there, with their caveats), `context.md` (judging criteria) |
+| Adding an app language, or any list or text per language | + `../engineering/adding-a-language.md` (one list: `backend/app/core/langs.py`, `frontend/src/app/i18n/langs.ts`) |
 | Unsure why something is the way it is | `decisions.md` |
 
 ## Files

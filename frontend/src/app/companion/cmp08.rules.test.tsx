@@ -154,6 +154,20 @@ describe("cmp-08-r1 the form needs no account and asks for the least", () => {
     })
   })
 
+  it("cmp08_r1_plt03_a_landing_link_with_lang_opens_the_form_in_that_language", async () => {
+    useDevice.setState({ onboarded: false })
+    wrap(<MentorApply />, "/screen?lang=ur")
+    await waitFor(() => expect(useDevice.getState().locale).toBe("ur"))
+    expect(await screen.findByRole("button", { name: translate("ur", "cmp.apply.submit") })).toBeTruthy()
+    // The language the link named is the first one offered.
+    expect(screen.getByRole("button", { name: "اردو" }).getAttribute("aria-pressed") ?? screen.getByRole("button", { name: "اردو" }).getAttribute("data-state")).toMatch(/true|on/)
+  })
+
+  it("cmp08_r1_plt03_an_unknown_lang_in_the_link_changes_nothing", () => {
+    wrap(<MentorApply />, "/screen?lang=xx")
+    expect(useDevice.getState().locale).toBe("ar")
+  })
+
   it("cmp08_r1_the_privacy_policy_link_comes_before_every_field", () => {
     wrap(<MentorApply />)
     const link = screen.getByRole("link", { name: ar_("privacy.beforeYouWrite") })

@@ -11,6 +11,7 @@ import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { JourneySheet } from "@/components/rafeeq"
 import { useT, type Key } from "@/app/i18n"
+import { dateTag } from "@/app/i18n/langs"
 import { useDevice } from "@/app/stores/device"
 import { useLines, useNow, useRamadan } from "./api"
 import { orderedGroups, suggestGroup } from "./adhkar"
@@ -22,7 +23,6 @@ import { usePractice } from "./store"
 import { currentPrayer, dayTimes, fastingTimes, formatTime, formatTimeFull, nextPrayer, qiblaBearing, splitDuration, TIME_KEYS, type DayTimes, type YMD } from "./times"
 import { durationLabel, NavRow, prayerName, SectionTitle } from "./ui"
 
-const DATE_TAG: Record<string, string> = { ar: "ar-u-nu-latn", en: "en-US", tl: "fil-PH", ur: "ur-PK-u-nu-latn" }
 
 function TodayList({ times, now, tz }: { times: DayTimes; now: Date; tz: string }) {
   const { t } = useT()
@@ -70,7 +70,7 @@ export function RamadanCard({
   line?: string
 }) {
   const { t, locale } = useT()
-  const dateFmt = new Intl.DateTimeFormat(DATE_TAG[locale] ?? "en-US", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
+  const dateFmt = new Intl.DateTimeFormat(dateTag(locale), { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
   if (state.kind === "upcoming") {
     if (state.daysLeft > 30) return null
     const start = dateFmt.format(new Date(Date.UTC(state.start.y, state.start.m - 1, state.start.d)))

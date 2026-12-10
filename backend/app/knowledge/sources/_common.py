@@ -17,6 +17,8 @@ from collections.abc import Iterable, Iterator
 from datetime import UTC, datetime
 from pathlib import Path
 
+from app.core.langs import LANGS as APP_LANGS
+
 KINDS = {
     "quran_arabic",
     "quran_translation",
@@ -30,7 +32,7 @@ KINDS = {
     "glossary",
     "approved_card",  # KNW-02 R6: the team's approved lesson cards (app.knowledge.cards)
 }
-LANGS = {"ar", "en", "tl", "ur"}  # Urdu: PLT-03 (QuranEnc urdu_junagarhi, HadeethEnc ur)
+LANGS = set(APP_LANGS)  # a passage is in one of the app's languages (core/langs.py)
 KEYS = (
     "id",
     "source_id",

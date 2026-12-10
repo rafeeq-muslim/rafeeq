@@ -12,7 +12,7 @@
  * honeypot: people never see it, scripts fill it.
  */
 import * as React from "react"
-import { useNavigate } from "react-router"
+import { useNavigate, useSearchParams } from "react-router"
 import { useQuery, useQueryClient } from "@tanstack/react-query"
 import { IconArrowRight, IconHeartHandshake } from "@tabler/icons-react"
 
@@ -30,6 +30,7 @@ import { api, ApiError } from "@/app/lib/api"
 import { useAuth } from "@/app/stores/auth"
 import { useDevice } from "@/app/stores/device"
 import { useDocumentLocale } from "@/app/AppLayout"
+import { linkLocale } from "@/app/i18n/langs"
 import { PrivacyLink } from "@/app/pages/Privacy"
 
 export const ABOUT_MAX = 600
@@ -48,6 +49,13 @@ export default function MentorApply() {
   useDocumentLocale()
   const { t, dir, locale } = useT()
   const navigate = useNavigate()
+  // PLT-01 R2 / PLT-03: the landing's link carries ?lang=<code>; a known code becomes the screen's language.
+  const [search] = useSearchParams()
+  const fromLink = React.useMemo(() => linkLocale(search), [search])
+  const setDevice = useDevice((s) => s.set)
+  React.useEffect(() => {
+    if (fromLink) setDevice({ locale: fromLink })
+  }, [fromLink, setDevice])
   const qc = useQueryClient()
   const onboarded = useDevice((s) => s.onboarded)
   const me = useAuth((s) => s.me)
@@ -56,7 +64,7 @@ export default function MentorApply() {
 
   const [name, setName] = React.useState(me?.display_name ?? "")
   const [gender, setGender] = React.useState(me?.gender ?? "")
-  const [languages, setLanguages] = React.useState<string[]>([locale])
+  const [languages, setLanguages] = React.useState<string[]>([fromLink ?? locale])
   const [place, setPlace] = React.useState("")
   const [about, setAbout] = React.useState("")
   const [contact, setContact] = React.useState("")

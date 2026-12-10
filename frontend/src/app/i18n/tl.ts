@@ -1699,4 +1699,6 @@ export const tl: Dict = {
   // --- PLT-03-URDU (plt-03-urdu-frontend): Urdu as the fourth language; Tagalog needs native review ---
   "org.missing.f.ur": "isang sister na mentor sa Urdu",
   "org.missing.m.ur": "isang brother na mentor sa Urdu",
+  // --- PLT-03-UNIVERSAL (plt-03-urdu-universal): a language whose text falls back (R6); Tagalog needs native review ---
+  "practice.adhkar.meaningFallback": "Wala pa ang kahulugan sa iyong wika, kaya nasa Ingles ito. Pakinggan ang Arabe at ulitin ito.",
 }

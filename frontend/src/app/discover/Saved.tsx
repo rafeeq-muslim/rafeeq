@@ -24,6 +24,7 @@ import {
 } from "@/components/ui/alert-dialog"
 import { SpotIllustration } from "@/components/rafeeq"
 import { useT, type Key } from "@/app/i18n"
+import { dateTag } from "@/app/i18n/langs"
 import { useAuth } from "@/app/stores/auth"
 import { segments } from "@/app/ask/answer"
 import { AnswerMessage } from "@/app/ask/parts"
@@ -36,7 +37,6 @@ import { pushSaved, savedAnswer, useSaved } from "./savedStore"
 import type { DailyCardData, LibraryItemData } from "./types"
 import { unreachable } from "@/app/offline/online"
 
-const DATE_TAG: Record<string, string> = { ar: "ar-u-nu-latn", en: "en-US", tl: "fil-PH", ur: "ur-PK-u-nu-latn" }
 
 type AnswerView = SavedAnswerView<SourceCard>
 
@@ -82,7 +82,7 @@ export default function Saved() {
     answers,
   }
   const rows = resolveSaved(items, approved)
-  const dateFmt = new Intl.DateTimeFormat(DATE_TAG[locale] ?? "en-US", { day: "numeric", month: "long", year: "numeric" })
+  const dateFmt = new Intl.DateTimeFormat(dateTag(locale), { day: "numeric", month: "long", year: "numeric" })
 
   return (
     <>

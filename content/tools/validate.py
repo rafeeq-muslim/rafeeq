@@ -23,6 +23,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import edits  # noqa: E402
 ROOT = os.path.dirname(HERE)
+# The book's languages, each checked against its own source snapshot (STREAM); a new
+# language joins here with its snapshot (docs/engineering/adding-a-language.md).
+# langs-subset: the book pipeline (Urdu is UR below, optional per lesson)
 LANGS = ('ar', 'en', 'tl')
 # Urdu (PLT-03 R1): in every text of a lesson or unit that has it, in none of the others.
 UR = 'ur'
@@ -368,7 +371,7 @@ def main():
         excerpts = json.load(f)['cards']
     cards_by_id = {c['id']: c for d in lessons.values() for c in d['cards']}
     def check_excerpt(cid, ex, verse_words):
-        for lg in ("ar", "en", "tl") + ((UR,) if UR in ex else ()):
+        for lg in LANGS + ((UR,) if UR in ex else ()):
             w = (ex.get(lg) or {}).get("words")
             if not (isinstance(w, list) and len(w) == 2 and 1 <= w[0] <= w[1] <= verse_words):
                 err(f"{cid}: excerpt words {w} for {lg} outside the verse (1..{verse_words})")

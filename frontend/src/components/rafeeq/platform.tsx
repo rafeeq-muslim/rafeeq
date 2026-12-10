@@ -14,6 +14,7 @@ import {
 } from "@tabler/icons-react"
 
 import { cn } from "@/lib/utils"
+import { LANGS, LANG_INFO, type Locale } from "@/app/i18n/langs"
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert"
 import { Avatar, AvatarFallback } from "@/components/ui/avatar"
 import { Button } from "@/components/ui/button"
@@ -128,14 +129,9 @@ function AppHeader({
   )
 }
 
-type LocaleCode = "ar" | "en" | "tl" | "ur"
+type LocaleCode = Locale
 
-const LOCALES: { code: LocaleCode; label: string; dir: "rtl" | "ltr" }[] = [
-  { code: "ar", label: "العربية", dir: "rtl" },
-  { code: "en", label: "English", dir: "ltr" },
-  { code: "tl", label: "Tagalog", dir: "ltr" },
-  { code: "ur", label: "اردو", dir: "rtl" },
-]
+const LOCALES = LANGS.map((code) => ({ code, label: LANG_INFO[code].label, dir: LANG_INFO[code].dir }))
 
 /**
  * Language choice (PLT-01, PLT-03). Each option is written in its own

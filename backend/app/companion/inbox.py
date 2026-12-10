@@ -463,7 +463,7 @@ class RulesOut(BaseModel):
 @router.get("/rules", response_model=RulesOut)
 async def get_rules(session: Session, user: CurrentUser) -> RulesOut:
     """Whether the inbox waits for the mentor rules. The rules' text lives in
-    the app (ar/en/tl); the server keeps only when they were accepted."""
+    the app (every app language); the server keeps only when they were accepted."""
     if not user.has("mentor"):
         raise HTTPException(status.HTTP_403_FORBIDDEN, "mentors_only")
     prof = await session.get(MentorProfile, user.id)

@@ -3,7 +3,7 @@ version: alpha
 name: Rafeeq
 description: >-
   Design system for Rafeeq (رفيق), a companion for new Muslims in their first
-  year. Arabic-first, right-to-left, also English and Tagalog. Built on
+  year. Arabic-first, right-to-left, also English, Tagalog and Urdu. Built on
   shadcn/ui (radix-nova) and Tailwind CSS v4. Source of truth for values:
   src/styles/tokens.css (brand primitives) and src/index.css (semantic tokens).
 colors:
@@ -174,7 +174,7 @@ components:
 
 Rafeeq (رفيق, "companion") walks with a new Muslim through their first year, in their own language. The interface should feel **warm, patient, trustworthy and celebratory**: a friend who teaches, never a preacher who lectures, a mufti who rules, or a monitor who counts shortcomings.
 
-- Arabic first and right-to-left; every screen also works in English and Tagalog (left-to-right).
+- Arabic first and right-to-left; every screen also works in English and Tagalog (left-to-right) and in Urdu (right-to-left, Nastaliq). The language list lives in one place, `src/app/i18n/langs.ts` (`LANGS`, `LANG_INFO`: label, direction, script, Intl and date tags); never copy it (a test fails on a copy). Adding a language: `docs/engineering/adding-a-language.md`.
 - Mobile first: 375–390px is the design width, 44px is the minimum touch target.
 - Calm surfaces (mist background carrying the brand's spirit, white cards) with one strong action colour (violet). Amber is rare, so it means "you did it".
 - **Follows the device by default.** With no choice made, the app follows `prefers-color-scheme` («حسب الجهاز», owner 2026-10-06; store v2 migrates the old v1 default "light" to "system"). In «حسابي» the learner can pin light, dark (the ink world) or go back to «حسب الجهاز». The choice stays on the device.
@@ -200,7 +200,8 @@ Rafeeq (رفيق, "companion") walks with a new Muslim through their first year,
 
 - **Thmanyah** is the brand typeface: Sans for UI and text, Serif Display for headings and the wordmark, Serif Text for long reading. Its licence (font.thmanyah.com/licenses) allows bundling it inside our web and mobile apps, and forbids redistributing, hosting it as downloadable files, or modifying it. The files therefore live in the git-ignored `public/fonts/thmanyah/` (see `src/styles/fonts.css`), never in the public repo. Fallbacks: self-hosted **IBM Plex Sans Arabic** (UI) and **Noto Naskh Arabic** (headings and reading). No font CDN at runtime.
 - Scale: display 56/72, h1 40/52, h2 28/40, h3 22/34, reading 19/34, body 17/30, label 15/20, caption 13/20. Arabic needs the taller line heights; do not tighten them.
-- **No letter-spacing on Arabic** (it breaks cursive joins). No italics in Arabic.
+- **Urdu** reads in self-hosted **Noto Nastaliq Urdu** with taller lines (`src/styles/urdu.css`, only under `lang="ur"`); Quran, hadith and adhkar inside an Urdu page keep the Arabic fonts.
+- **No letter-spacing on Arabic or Urdu** (it breaks cursive joins). No italics in Arabic or Urdu.
 - **Latin digits everywhere** (1, 2, 3), with `tabular-nums` where numbers line up.
 - Mixed-direction content (an English name inside Arabic UI, a Tagalog question in the mentor inbox) is isolated with `<bdi>` or `dir="auto"`.
 

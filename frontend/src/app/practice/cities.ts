@@ -5,10 +5,12 @@
  * 48° N/S are not in the list (owner decision 2026-10-05).
  */
 import type { City } from "@/app/stores/device"
+import { LANGS, intlLang, type Locale } from "@/app/i18n/langs"
 
 export type CityRow = {
   id: string
-  n: { en: string; ar?: string; tl?: string; ascii?: string }
+  /** The name in each app language GeoNames has (build_cities.py), plus the plain ASCII spelling. */
+  n: { en: string; ascii?: string } & Partial<Record<Locale, string>>
   c: string
   lat: number
   lng: number
@@ -48,7 +50,7 @@ export function searchCities(rows: CityRow[], query: string, limit = 40): CityRo
   if (!q) return []
   const scored: [number, CityRow][] = []
   for (const r of rows) {
-    const names = [r.n.ar, r.n.en, r.n.tl, r.n.ascii].filter(Boolean).map((x) => fold(x as string))
+    const names = [...LANGS.map((l) => r.n[l]), r.n.ascii].filter(Boolean).map((x) => fold(x as string))
     const best = Math.min(...names.map((n) => (n === q ? 0 : n.startsWith(q) ? 1 : n.includes(q) ? 2 : 9)))
     if (best < 9) scored.push([best, r])
   }
@@ -130,8 +132,10 @@ export function locateCity(rows: CityRow[], lat: number, lng: number): Located {
 
 export function toCity(r: CityRow): City {
   const name: Record<string, string> = { en: r.n.en }
-  if (r.n.ar) name.ar = r.n.ar
-  if (r.n.tl) name.tl = r.n.tl
+  for (const l of LANGS) {
+    const v = r.n[l]
+    if (v) name[l] = v
+  }
   return { id: r.id, name, country: r.c, lat: r.lat, lng: r.lng, tz: r.tz }
 }
 
@@ -143,7 +147,7 @@ export function cityName(city: { name: Record<string, string> } | { n: CityRow["
 /** Country names from the platform, in the learner's language. */
 export function countryName(code: string, locale: string): string {
   try {
-    return new Intl.DisplayNames([locale === "tl" ? "fil" : locale], { type: "region" }).of(code) ?? code
+    return new Intl.DisplayNames([intlLang(locale)], { type: "region" }).of(code) ?? code
   } catch {
     return code
   }

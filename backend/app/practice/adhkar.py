@@ -28,7 +28,7 @@ from app.knowledge.review import ReviewItem
 
 # Hisn al-Muslim's own languages here; Urdu learners see the English view, its
 # title and meaning (PLT-03 R6, review.published).
-LANGS = ("ar", "en", "tl")
+LANGS = ("ar", "en", "tl")  # langs-subset: Hisn al-Muslim data has no Urdu (no machine translation, PRC-07 R3)
 ITEM_TYPE = "dhikr"
 _SPAN = re.compile(r"﴿(.*?)﴾", re.S)
 _PUNCT_ONLY = re.compile(r"^[\s.,،؛:*]*$")  # the full stop left after a verse span is not a text of its own

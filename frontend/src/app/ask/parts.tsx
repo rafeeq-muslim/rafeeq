@@ -22,6 +22,7 @@ import { Spinner } from "@/components/ui/spinner"
 import { cn } from "@/lib/utils"
 import { AssistantMessage, DangerHelpPanel, HumanHelpButton, ReferralCard, UserMessage } from "@/components/rafeeq"
 import { isRtl, num, useT } from "@/app/i18n"
+import { dateTag } from "@/app/i18n/langs"
 import { suraName } from "@/app/lesson/suras"
 import { groupSources, isHadith, isQuran, liveSummary, segments, sourceLabel } from "./answer"
 import { useSaveAnswer } from "./saved"
@@ -141,7 +142,6 @@ export function ScriptureQuote({ source }: { source: SourceCard }) {
   )
 }
 
-const DATE_TAG: Record<string, string> = { ar: "ar-u-nu-latn", en: "en-US", tl: "fil-PH", ur: "ur-PK-u-nu-latn" }
 
 /** PRD live v3 §8: a live record says when it was read and links to its page; never "updated now". */
 function LiveSourceMeta({ source }: { source: SourceCard }) {
@@ -149,7 +149,7 @@ function LiveSourceMeta({ source }: { source: SourceCard }) {
   const at = source.retrieved_at ? new Date(source.retrieved_at) : null
   const when =
     at && !Number.isNaN(at.getTime())
-      ? new Intl.DateTimeFormat(DATE_TAG[locale] ?? "en-US", { dateStyle: "medium", timeStyle: "short" }).format(at)
+      ? new Intl.DateTimeFormat(dateTag(locale), { dateStyle: "medium", timeStyle: "short" }).format(at)
       : null
   return (
     <div className="mt-2 flex flex-col items-start gap-1">

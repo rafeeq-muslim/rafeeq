@@ -41,11 +41,12 @@ from app.knowledge.review import ReviewItem
 ITEM_TYPE = "recitation"
 API = "https://api3.islamhouse.com/v3/paV29H2gm56kvLPy"
 RECITATION_ID = 728787
-RECITER = {"ar": "ماهر بن حمد المعيقلي", "en": "Maher Al-Muaiqly", "tl": "Maher Al-Muaiqly"}
+RECITER = {"ar": "ماهر بن حمد المعيقلي", "en": "Maher Al-Muaiqly", "tl": "Maher Al-Muaiqly", "ur": "ماہر بن حمد المعیقلی"}
 EDITION = {
     "ar": "المصحف المرتل، نسخة مجمع الملك فهد لطباعة المصحف الشريف",
     "en": "Recited mushaf, King Fahd Complex edition",
     "tl": "Recited mushaf, King Fahd Complex edition",
+    "ur": "مصحف مرتل، شاہ فہد قرآن کریم پرنٹنگ کمپلیکس کا نسخہ",  # PLT-03: Urdu for native review
 }
 
 
