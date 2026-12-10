@@ -16,7 +16,7 @@ and the app falls back to English (PLT-03 R6).
 import copy
 import importlib
 
-URDU_UNITS = ('u2',)
+URDU_UNITS = ('u2', 'u3')
 
 # Arabic-script letters the Urdu edition mixes in (it writes ي and ك for ی and ک).
 URDU_LETTERS = str.maketrans({'ي': 'ی', 'ك': 'ک'})
@@ -48,8 +48,12 @@ def _texts(node, skip=('cards', 'review_status', 'dropped', 'edited', 'notes', '
 def apply(docs, units):
     """Add `ur` to the lessons and units of URDU_UNITS (in place)."""
     missing = []
+    shared = {}   # a text another Urdu unit already translated gets the same Urdu
+    for uid in URDU_UNITS:
+        shared.update(importlib.import_module(f'urdu_{uid}').BY_ARABIC)
     for uid in URDU_UNITS:
         data = importlib.import_module(f'urdu_{uid}')
+        by_arabic = {**shared, **data.BY_ARABIC}
         for doc in (d for d in docs if d['unit'] == uid):
             lid = doc['id']
             # objective labels are shared dicts (objective_labels.json): copy before adding ur
@@ -57,7 +61,7 @@ def apply(docs, units):
                 if 'label' in o:
                     o['label'] = dict(o['label'])
             for t in _texts(doc):
-                ur = data.BY_ARABIC.get(t['ar'])
+                ur = by_arabic.get(t['ar'])
                 if ur is None:
                     missing.append(f'{lid}: {t["ar"]}')
                 else:

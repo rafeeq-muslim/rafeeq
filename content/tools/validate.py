@@ -96,7 +96,7 @@ def pieces_of_source(line, stream):
     a list bullet, or a line break). Greedy longest-prefix matching."""
     p, rest, n = 0, line, 0
     while rest:
-        rest = rest.lstrip().lstrip('،؛').lstrip()   # an Urdu/Arabic list comma is a separator, like a space
+        rest = rest.lstrip().lstrip('،؛:۔').lstrip()   # Urdu/Arabic separators (comma, colon, full stop) count as spaces
         if not rest:
             break
         lo, hi, best = 1, len(rest), 0
