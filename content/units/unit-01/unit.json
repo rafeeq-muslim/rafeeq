@@ -31,13 +31,13 @@
         "ar": "https://d1.islamhouse.com/data/ar/ih_videos/mp4/single/ar-sifat-alwoduo.mp4",
         "en": "https://d1.islamhouse.com/data/en/ih_videos/mp4/single/en-how-to-perform-wudu.mp4",
         "tl": null,
-        "ur": null
+        "ur": "https://d1.islamhouse.com/data/ur/ih_books/single/risala_ur_Ablution_new.mp4"
       },
       "salah": {
         "ar": "https://d1.islamhouse.com/data/ar/ih_videos/mp4/single/ar-how-to-pray.mp4",
         "en": null,
         "tl": null,
-        "ur": null
+        "ur": "https://d1.islamhouse.com/data/ur/ih_videos/mp4/single/ur_Description_of_prayer.mp4"
       }
     },
     "audio": {
@@ -63,7 +63,9 @@
           "https://d1.islamhouse.com/data/tl/ih_sounds/group/pagsasalin-ng-mga-kahulugan-ng-banal-na-quran/001-alfatihah/tl-06-alfatihah.mp3",
           "https://d1.islamhouse.com/data/tl/ih_sounds/group/pagsasalin-ng-mga-kahulugan-ng-banal-na-quran/001-alfatihah/tl-07-alfatihah.mp3"
         ],
-        "ur": null
+        "ur": [
+          "https://d1.islamhouse.com/data/ur/ih_sounds/chain/Translation_of_alFatihahs_and_Ammah_Part_meanings/ur_001_AlFatiha.mp3"
+        ]
       }
     },
     "media_note": "Serve these files from Rafeeq's own storage, never embedded from a video platform (LRN-01 rule 5). The English prayer video did not play in a test browser: test it, convert its format if needed, otherwise leave English prayer lessons without a video."
