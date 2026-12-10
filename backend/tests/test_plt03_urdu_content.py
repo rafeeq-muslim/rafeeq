@@ -14,4 +14,3 @@ def test_a_text_object_with_urdu_is_still_a_text_object():
     assert view["cards"][0]["text"] == "b"
     assert view["media"]["video"] is None
     assert content.lang_view(lesson, "ur")["media"]["video"] == "https://x/ur.mp4"
-
