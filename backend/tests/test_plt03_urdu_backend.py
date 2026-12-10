@@ -23,7 +23,7 @@ from app.knowledge.ai.textcheck import ARABIC, arabic_in, language_matches
 from app.knowledge.verify import code_checks
 from app.learning import content
 from app.platform import push
-from tests.cmp_helpers import person
+from tests.cmp_helpers import person, record_pushes, settle
 from tests.conftest import auth, register
 from tests.knw_fakes import add_passages
 from tests.org_helpers import link, make_org
@@ -95,7 +95,8 @@ async def test_plt03_r1_lessons_are_in_urdu_where_written_and_english_elsewhere(
             assert not isinstance(card.get("text"), dict), card["id"]  # text, never a {ar,en,tl,ur} object
 
 
-async def test_plt03_r1_urdu_is_accepted_in_profiles_mentors_groups_and_requests(client):
+async def test_plt03_r1_urdu_is_accepted_in_profiles_mentors_groups_and_requests(client, monkeypatch):
+    record_pushes(monkeypatch)
     mentor = await person(client, "imran-mentor", roles=("mentor",), gender="m", languages=("ur",))
     learner = await person(client, "imran-2", gender="m", locale="ur")
     r = await client.put("/api/mentors/me/match", json={"gender": "m", "languages": ["ur"]}, headers=learner.h)
@@ -107,6 +108,7 @@ async def test_plt03_r1_urdu_is_accepted_in_profiles_mentors_groups_and_requests
     assert req.status_code == 201, req.text
     async with SessionLocal() as s:
         assert [r.lang for r in await s.scalars(select(HelpRequest))] == ["ur"]
+    await settle()  # the request's notifications end inside this test
 
 
 async def test_plt03_r1_every_language_endpoint_accepts_urdu(client, upstream, mushaf):  # noqa: F811
@@ -240,7 +242,8 @@ def urdu_danger(monkeypatch):
     screen._phrases.cache_clear()
 
 
-async def test_plt03_r1_urdu_danger_phrase_goes_to_a_human_however_it_is_typed(client, ai, urdu_danger):
+async def test_plt03_r1_urdu_danger_phrase_goes_to_a_human_however_it_is_typed(client, ai, urdu_danger, monkeypatch):
+    record_pushes(monkeypatch)
     for question in (
         "کل رات میرے گھر والوں نے مجھے گھر سے نکال دیا",  # Urdu keyboard
         "كل رات ميرے گهر والوں نے مجهے گهر سے نكال ديا",  # the same words typed on an Arabic keyboard
@@ -252,6 +255,7 @@ async def test_plt03_r1_urdu_danger_phrase_goes_to_a_human_however_it_is_typed(c
     assert ai.calls == []  # no model
     async with SessionLocal() as s:
         assert {h.lang for h in await s.scalars(select(HelpRequest).where(HelpRequest.kind == "urgent"))} == {"ur"}
+    await settle()  # the urgent alert's pushes end inside this test
 
 
 def test_plt03_r1_every_urdu_danger_phrase_in_the_content_file_is_detected():

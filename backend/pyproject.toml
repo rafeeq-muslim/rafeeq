@@ -35,6 +35,9 @@ asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "session"
 asyncio_default_test_loop_scope = "session"
 pythonpath = ["."]
+# A test stuck for 2 minutes prints every thread's stack (it does not fail it), so a
+# hang in CI shows where it waits instead of only reaching the job timeout.
+faulthandler_timeout = 120
 
 [tool.ruff]
 line-length = 140
