@@ -16,7 +16,7 @@ and the app falls back to English (PLT-03 R6).
 import copy
 import importlib
 
-URDU_UNITS = ('u2', 'u3')
+URDU_UNITS = ('u2', 'u3', 'u4')
 
 # Arabic-script letters the Urdu edition mixes in (it writes ي and ك for ی and ک).
 URDU_LETTERS = str.maketrans({'ي': 'ی', 'ك': 'ک'})

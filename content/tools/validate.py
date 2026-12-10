@@ -91,12 +91,27 @@ STREAM = {'ar': load_stream('ar_sheet.txt'), 'en': load_stream('en_sheet.txt'), 
           UR: load_stream('ur.txt').translate(UR_LETTERS)}
 
 
+SEPARATORS = ' \t\n،؛:۔«»'
+
+
 def pieces_of_source(line, stream):
     """True if `line` = source pieces in source order (pieces may be separated by dropped text,
-    a list bullet, or a line break). Greedy longest-prefix matching."""
-    p, rest, n = 0, line, 0
+    a list bullet, or a line break). Greedy longest-prefix matching, tried from each place the
+    line's first piece occurs (a heading like «پہلا رکن» occurs in more than one section)."""
+    start, bad = 0, ''
+    for _ in range(50):
+        ok, bad, first = _pieces_from(line, stream, start)
+        if ok or first is None:
+            break
+        start = first + 1
+    return ok, bad
+
+
+def _pieces_from(line, stream, p):
+    """(ok, where it failed, stream index of the first piece)."""
+    first, rest, n = None, line, 0
     while rest:
-        rest = rest.lstrip().lstrip('،؛:۔').lstrip()   # Urdu/Arabic separators (comma, colon, full stop) count as spaces
+        rest = rest.lstrip(SEPARATORS)   # spaces, and Urdu/Arabic comma, colon, full stop and quote marks
         if not rest:
             break
         lo, hi, best = 1, len(rest), 0
@@ -107,20 +122,22 @@ def pieces_of_source(line, stream):
             else:
                 hi = mid - 1
         if best == 0:
-            return False, rest[:40]
+            return False, rest[:40], first
         chunk = rest[:best]
         if not any(ch.isalpha() for ch in chunk):   # list numbers / punctuation: no anchor
             rest = rest[best:]
             continue
         if n and len(chunk.strip()) < 3:
-            return False, chunk                 # refuse tiny letter fragments stitched together
+            return False, chunk, first          # refuse tiny letter fragments stitched together
         idx = stream.find(chunk, p)
         if n and idx - p > 4000:
-            return False, chunk                 # pieces must come from nearby source text
+            return False, chunk, first          # pieces must come from nearby source text
+        if first is None:
+            first = idx
         p = idx + len(chunk)
         rest = rest[best:]
         n += 1
-    return True, ''
+    return True, '', first
 
 
 # ------------------------------------------------------------------ main checks
