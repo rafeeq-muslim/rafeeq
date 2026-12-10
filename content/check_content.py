@@ -7,7 +7,8 @@ Usage: python content/check_content.py content/units/unit-01/unit.json
           quran_excerpts.json, quran_recitation.json and discover/daily-cards.json)
 
 Checks structure and the content rules that can be checked mechanically:
-every text in Arabic, English and Filipino; unique IDs; every objective
+every text in Arabic, English and Filipino (and Urdu in every text once a
+unit has any); unique IDs; every objective
 covered by at least two exercises (LRN-10); every card linked to an
 objective; answers that exist; images that exist; and no transliterated
 adhkar or Quran in the English and Filipino text (rules.md §1.4).
@@ -26,6 +27,8 @@ import unicodedata
 from pathlib import Path
 
 LANGS = ("ar", "en", "tl")
+# Added later (PLT-03 R1): a unit either has Urdu in every text or in none (PLT-03 R6 falls back to English).
+OPTIONAL_LANGS = ("ur",)
 # Latin spellings of adhkar and Quran that must never be shown.
 TRANSLITERATION = re.compile(
     r"allahu\s*-?\s*a?kbar|allahukbar|subh[aā]n|sami[‘'`ʿ]?\s*-?\s*allah|rabban[aā]|rabbi\s*-?\s*ighfir|"
@@ -263,7 +266,7 @@ def check_glossary(unit, warnings, terms):
     """Flag, for the Sharia reviewer, a glossary concept written with a spelling
     the glossary lists as not approved (`alternates`) in that language."""
     for where, text in walk(unit):
-        for lang in LANGS:
+        for lang in (lg for lg in LANGS + OPTIONAL_LANGS if lg in text):
             for t in terms:
                 v = (t.get("langs") or {}).get(lang) or {}
                 if not v.get("term"):
@@ -276,7 +279,7 @@ def check_glossary(unit, warnings, terms):
 
 def walk(node, path=""):
     if isinstance(node, dict):
-        if set(node) == set(LANGS) and all(isinstance(v, str) for v in node.values()):
+        if set(LANGS) <= set(node) <= set(LANGS + OPTIONAL_LANGS) and all(isinstance(v, str) for v in node.values()):
             yield path, node
             return
         for k, v in node.items():
@@ -294,9 +297,11 @@ def main(path, corpus=None, glossary=None):
     check_citations(unit, errors, warnings, corpus)  # KNW-05 R2
     check_glossary(unit, warnings, load_glossary(glossary))  # KNW-03 R3
 
-    for where, text in walk(unit):
-        for lang in LANGS:
-            if not text[lang].strip():
+    texts = list(walk(unit))
+    langs = LANGS + tuple(lg for lg in OPTIONAL_LANGS if any(lg in t for _, t in texts))
+    for where, text in texts:
+        for lang in langs:
+            if not text.get(lang, "").strip():
                 errors.append(f"{where}: empty {lang} text")
         for lang in ("en", "tl", "ur"):  # ur (PLT-03): no Latin transliteration in Urdu text either
             m = TRANSLITERATION.search(text.get(lang, ""))
@@ -363,7 +368,7 @@ def main(path, corpus=None, glossary=None):
     unit_cards = {c["id"]: c for l in unit["lessons"] for c in l["cards"]}
     err = errors.append
     def check_excerpt(cid, ex, verse_words):
-        for lg in ("ar", "en", "tl"):
+        for lg in langs:
             w = (ex.get(lg) or {}).get("words")
             if not (isinstance(w, list) and len(w) == 2 and 1 <= w[0] <= w[1] <= verse_words):
                 err(f"{cid}: excerpt words {w} for {lg} outside the verse (1..{verse_words})")
