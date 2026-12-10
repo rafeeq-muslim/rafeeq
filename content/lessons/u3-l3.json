@@ -5,7 +5,8 @@
   "title": {
     "ar": "الصوم والحج",
     "en": "Fasting and Hajj",
-    "tl": "Ang Pag-aayuno at ang Hajj"
+    "tl": "Ang Pag-aayuno at ang Hajj",
+    "ur": "روزہ اور حج"
   },
   "source": {
     "site_section": "أتعرف على أركان الإسلام › الركن الرابع والخامس (tab5_4, tab5_5)",
@@ -17,7 +18,8 @@
   "review_status": {
     "ar": "in_review",
     "en": "in_review",
-    "tl": "in_review"
+    "tl": "in_review",
+    "ur": "in_review"
   },
   "cards": [
     {
@@ -26,7 +28,8 @@
       "text": {
         "ar": "الركن الرابع :صومُ شهر رمضان.\nقال تعالى:",
         "en": "Fourth Pillar: Fasting the month of Ramadan\nAllah Almighty says:",
-        "tl": "Ang Ikaapat na Haligi\nAng pag-aayuno sa buwan ng Ramadhan.\nSinabi ng Allah:"
+        "tl": "Ang Ikaapat na Haligi\nAng pag-aayuno sa buwan ng Ramadhan.\nSinabi ng Allah:",
+        "ur": "چوتھا رکن: ماہ رمضان کے روزے رکھنا۔\nاللہ تعالیٰ نے فرمایا:"
       },
       "image_url": null,
       "quran": {
@@ -44,7 +47,8 @@
       "text": {
         "ar": "رمضان هو: الشهر التاسع في السنة من التقويم الهجري، وهو شهرٌ معظَّم عند المسلمين، وله مكانةٌ خاصة عن باقي شهور السنة، وصيامُه كاملًا أحد أركان الإسلام الخمسة.",
         "en": "Ramadan is the ninth month of the Hijri (Islamic) calendar. Muslims revere the month of Ramadan and give it a special place over all the other months of the year. Fasting the entire month of Ramadan is one of the five pillars of Islam.",
-        "tl": "Ang Ramadhan ay ika- siyam na buwan ng Hijri. Ito ang buwan na dinadakila ng mga muslim at binibigyan nila ito ng espesyal na katayuan kumpara sa ibang mga buwan. Ang pag-aayuno sa buwan ng Ramadhan ay kabilang sa mga haligi ng Islam."
+        "tl": "Ang Ramadhan ay ika- siyam na buwan ng Hijri. Ito ang buwan na dinadakila ng mga muslim at binibigyan nila ito ng espesyal na katayuan kumpara sa ibang mga buwan. Ang pag-aayuno sa buwan ng Ramadhan ay kabilang sa mga haligi ng Islam.",
+        "ur": "رمضان ہجری کیلنڈر کے سال کا نواں مہینہ ہے، یہ مسلمانوں کے یہاں ایک عظیم مہینہ ہے اور سال کے باقی مہینوں میں اسے ایک خاص مقام حاصل ہے، اس پورے مہینے کا روزہ رکھنا اسلام کے پانچ ارکان میں سے ایک ہے۔"
       },
       "image_url": null,
       "quran": null,
@@ -56,7 +60,8 @@
       "text": {
         "ar": "صوم رمضان هو: التعبُّد لله تعالى بالإِمساك عن الطعام والشراب والجماع، وسائر المفطرات من طلوع الفجر إلى غروبِ الشمسِ طوالَ أيامِ شهر رمضان المبارك.",
         "en": "Fasting Ramadan means worshiping Allah by abstaining from eating, drinking, and sexual intercourse from dawn to sunset during all days of the blessed month of Ramadan.",
-        "tl": "Ang Pag-aayuno sa Ramadhan: ito ay pagsamba sa Allah sa pamamagitan ng pag-iwas sa pagkain, inumin, pakikipagtalik at iba pang nakakasira mula sa pagsapit ng Fajr hanggang sa paglubog ng araw sa buong araw ng mabiyayang buwan ng Ramadhan."
+        "tl": "Ang Pag-aayuno sa Ramadhan: ito ay pagsamba sa Allah sa pamamagitan ng pag-iwas sa pagkain, inumin, pakikipagtalik at iba pang nakakasira mula sa pagsapit ng Fajr hanggang sa paglubog ng araw sa buong araw ng mabiyayang buwan ng Ramadhan.",
+        "ur": "ماہ رمضان کے روزوں سے مراد: رمضان المبارک کے پورے مہینے کے دنوں میں طلوع فجر سے غروب آفتاب تک کھانے، پینے، جماع اور دیگر سارے روزہ توڑ دینے والے کاموں سے بطور عبادت بچے رہنا ہے۔"
       },
       "image_url": null,
       "quran": null,
@@ -68,7 +73,8 @@
       "text": {
         "ar": "الركن الخامس :حجُّ بيت الله الحرام.\nقال تعالى:",
         "en": "Fifth Pillar: Pilgrimage to the Sacred House of Allah (Hajj)\nAllah Almighty says:",
-        "tl": "Ang Ikalimang Haligi\nAng Hajj o paglalakbay sa Makkah.\nSinabi ng Allah:"
+        "tl": "Ang Ikalimang Haligi\nAng Hajj o paglalakbay sa Makkah.\nSinabi ng Allah:",
+        "ur": "پانچواں رکن: اللہ کے مقدس گھر کا حج کرنا۔\nاللہ تعالیٰ نے فرمایا:"
       },
       "image_url": null,
       "quran": {
@@ -97,6 +103,13 @@
               18
             ],
             "translation": "At iniatang ng Allah para sa mga tao ang [tungkuling magsagawa ng] Hajj sa bahay-dalanginan [ang Ka’bah], sa sinumang may kakayahang maglakbay para rito."
+          },
+          "ur": {
+            "words": [
+              10,
+              18
+            ],
+            "translation": "اللہ تعالیٰ نے ان لوگوں پر جو اس کی طرف راہ پا سکتے ہوں اس گھر کا حج فرض کر دیا ہے"
           }
         }
       },
@@ -108,7 +121,8 @@
       "text": {
         "ar": "الحجُّ يكونُ لمن استطاعَ إليه سبيلًا، مرةً واحدةً في العمر، وهو: قصد البيت الحرام والمشاعر المقدسة بمكة المكرمة لأداء عبادات معينة في زمنٍ معين، وقد حجَّ النبي ﷺ وحجَّ غيره من الأنبياء من قبله، وأمر الله إبراهيم عليه السلام أن ينادي في الناس بالحج، كما أخبر بذلك الله تعالى في القرآن الكريم فقال:",
         "en": "Hajj is obligatory upon those who can afford the journey, once in a lifetime. Hajj is to go to the Sacred House and holy precincts in Makkah to perform certain acts of worship at certain times. Prophet Muhammad (pbuh) performed Hajj, and so did other prophets before him. Allah Almighty commanded Prophet Ibrāheem (pbuh) to proclaim Hajj to people, as revealed in the noble Qur'an:",
-        "tl": "Ang Hajj ay obligado sa sinumang may kakayahan, isang beses sa kanyang buhay. Para gawin ito, kinakailangan niyang magtungo sa Makkah at sa mga banal na lugar sa natatanging panahon upang isagawa ang mga natatanging mga gawaing pagsamba bilang pagsamba sa Allah ﷻ. Tunay na nagsagawa ng Hajj ang Propeta ﷺ at ang iba pang mga propeta na nauna sa kanya, at ipinag-utos ng Allah kay Ibrahim na manawagan sa sangkatauhan na magsagawa ng Hajj, tulad ng sinabi ng Allah sa Maluwalhating Qur’an:"
+        "tl": "Ang Hajj ay obligado sa sinumang may kakayahan, isang beses sa kanyang buhay. Para gawin ito, kinakailangan niyang magtungo sa Makkah at sa mga banal na lugar sa natatanging panahon upang isagawa ang mga natatanging mga gawaing pagsamba bilang pagsamba sa Allah ﷻ. Tunay na nagsagawa ng Hajj ang Propeta ﷺ at ang iba pang mga propeta na nauna sa kanya, at ipinag-utos ng Allah kay Ibrahim na manawagan sa sangkatauhan na magsagawa ng Hajj, tulad ng sinabi ng Allah sa Maluwalhating Qur’an:",
+        "ur": "حج طاقت رکھنے والے شخص پر عمر میں ایک بار فرض ہے، حج نام ہے معین وقت کے اندر معین عبادتوں کو ادا کرنے کے لیے، مکہ میں واقع اللہ کے مقدس گھر اور دیگر مقدس مقامات کا رخ کرنے کا۔ اللہ کے آخری نبی محمد صلی اللہ علیہ و سلم نے بھی حج کیا ہے اور آپ سے پہلے کے دیگر نبیوں نے بھی حج کیا ہے، اللہ نے ابراہیم علیہ السلام کو حکم بھی دیا تھا کہ لوگوں میں حج کا اعلان کر دیں، جس کا ذکر کرتے ہوئے اللہ تعالی نے قرآن پاک کے اندر فرمایا ہے:"
       },
       "image_url": null,
       "quran": {
@@ -127,12 +141,14 @@
       "text": {
         "ar": "يعرف أن رمضان الشهر التاسع من التقويم الهجري، وأن صيامه كاملًا أحد أركان الإسلام",
         "en": "Knows that Ramadan is the ninth month of the Hijri calendar and that fasting all of it is a pillar of Islam",
-        "tl": "Alam na ang Ramadhan ay ika-siyam na buwan ng Hijri at ang pag-aayuno rito ay haligi ng Islam"
+        "tl": "Alam na ang Ramadhan ay ika-siyam na buwan ng Hijri at ang pag-aayuno rito ay haligi ng Islam",
+        "ur": "جانتا ہے کہ رمضان ہجری کیلنڈر کا نواں مہینہ ہے، اور پورے مہینے کا روزہ اسلام کے ارکان میں سے ایک ہے"
       },
       "label": {
         "ar": "صيام رمضان ركن من أركان الإسلام",
         "en": "Fasting Ramadan, a pillar of Islam",
-        "tl": "Ang pag-aayuno sa Ramadan, isang haligi ng Islam"
+        "tl": "Ang pag-aayuno sa Ramadan, isang haligi ng Islam",
+        "ur": "رمضان کے روزے اسلام کا ایک رکن"
       },
       "cards": [
         "u3-l3-c1",
@@ -145,12 +161,14 @@
       "text": {
         "ar": "يعرف معنى صوم رمضان ووقته من الفجر إلى غروب الشمس",
         "en": "Knows what fasting Ramadan is, from dawn to sunset",
-        "tl": "Alam ang kahulugan ng pag-aayuno sa Ramadhan, mula Fajr hanggang paglubog ng araw"
+        "tl": "Alam ang kahulugan ng pag-aayuno sa Ramadhan, mula Fajr hanggang paglubog ng araw",
+        "ur": "رمضان کے روزے کا مطلب اور اس کا وقت جانتا ہے: طلوع فجر سے غروب آفتاب تک"
       },
       "label": {
         "ar": "معنى الصوم ووقته",
         "en": "What fasting is and when it starts and ends",
-        "tl": "Ang kahulugan ng pag-aayuno at ang oras nito"
+        "tl": "Ang kahulugan ng pag-aayuno at ang oras nito",
+        "ur": "روزے کا مطلب اور وقت"
       },
       "cards": [
         "u3-l3-c3"
@@ -162,12 +180,14 @@
       "text": {
         "ar": "يعرف أن الحج على المستطيع مرة واحدة في العمر",
         "en": "Knows that Hajj is due once in a lifetime on whoever is able",
-        "tl": "Alam na ang Hajj ay obligado nang isang beses sa buhay sa sinumang may kakayahan"
+        "tl": "Alam na ang Hajj ay obligado nang isang beses sa buhay sa sinumang may kakayahan",
+        "ur": "جانتا ہے کہ حج طاقت رکھنے والے پر عمر میں ایک بار فرض ہے"
       },
       "label": {
         "ar": "الحج على المستطيع مرة في العمر",
         "en": "Hajj once in a lifetime for those able",
-        "tl": "Ang Hajj minsan sa buhay para sa may kakayahan"
+        "tl": "Ang Hajj minsan sa buhay para sa may kakayahan",
+        "ur": "طاقت رکھنے والے پر عمر میں ایک بار حج"
       },
       "cards": [
         "u3-l3-c4",
@@ -190,7 +210,8 @@
       "prompt": {
         "ar": "رمضان هو الشهر … من التقويم الهجري",
         "en": "Ramadan is the … month of the Hijri calendar",
-        "tl": "Ang Ramadhan ay ang … na buwan ng Hijri"
+        "tl": "Ang Ramadhan ay ang … na buwan ng Hijri",
+        "ur": "رمضان ہجری کیلنڈر کا … مہینہ ہے"
       },
       "options": [
         {
@@ -198,7 +219,8 @@
           "text": {
             "ar": "التاسع",
             "en": "ninth",
-            "tl": "ika-siyam"
+            "tl": "ika-siyam",
+            "ur": "نواں"
           }
         },
         {
@@ -206,7 +228,8 @@
           "text": {
             "ar": "الأول",
             "en": "first",
-            "tl": "unang"
+            "tl": "unang",
+            "ur": "پہلا"
           }
         },
         {
@@ -214,7 +237,8 @@
           "text": {
             "ar": "الثاني عشر",
             "en": "twelfth",
-            "tl": "ika-labindalawang"
+            "tl": "ika-labindalawang",
+            "ur": "بارہواں"
           }
         }
       ],
@@ -232,7 +256,8 @@
       "prompt": {
         "ar": "صيام رمضان كاملًا:",
         "en": "Fasting the whole month of Ramadan:",
-        "tl": "Ang pag-aayuno sa buwan ng Ramadhan:"
+        "tl": "Ang pag-aayuno sa buwan ng Ramadhan:",
+        "ur": "پورے رمضان کے روزے:"
       },
       "options": [
         {
@@ -240,7 +265,8 @@
           "text": {
             "ar": "ليس من أركان الإسلام",
             "en": "is not one of the pillars of Islam",
-            "tl": "ay hindi kabilang sa mga haligi ng Islam"
+            "tl": "ay hindi kabilang sa mga haligi ng Islam",
+            "ur": "اسلام کے ارکان میں سے نہیں"
           }
         },
         {
@@ -248,7 +274,8 @@
           "text": {
             "ar": "أحد أركان الإسلام الخمسة",
             "en": "is one of the five pillars of Islam",
-            "tl": "ay kabilang sa mga haligi ng Islam"
+            "tl": "ay kabilang sa mga haligi ng Islam",
+            "ur": "اسلام کے پانچ ارکان میں سے ایک ہیں"
           }
         },
         {
@@ -256,7 +283,8 @@
           "text": {
             "ar": "مستحبّ لمن شاء",
             "en": "Recommended for whoever wishes",
-            "tl": "Mabuti lamang para sa may nais"
+            "tl": "Mabuti lamang para sa may nais",
+            "ur": "جو چاہے اس کے لیے مستحب ہیں"
           }
         }
       ],
@@ -274,7 +302,8 @@
       "prompt": {
         "ar": "يكون الصوم:",
         "en": "The fast lasts:",
-        "tl": "Ang pag-aayuno ay:"
+        "tl": "Ang pag-aayuno ay:",
+        "ur": "روزہ ہوتا ہے:"
       },
       "options": [
         {
@@ -282,7 +311,8 @@
           "text": {
             "ar": "من غروب الشمس إلى طلوع الفجر",
             "en": "from sunset to dawn",
-            "tl": "mula sa paglubog ng araw hanggang sa Fajr"
+            "tl": "mula sa paglubog ng araw hanggang sa Fajr",
+            "ur": "غروب آفتاب سے طلوع فجر تک"
           }
         },
         {
@@ -290,7 +320,8 @@
           "text": {
             "ar": "طوال اليوم والليلة",
             "en": "All day and all night",
-            "tl": "Buong araw at buong gabi"
+            "tl": "Buong araw at buong gabi",
+            "ur": "پورا دن اور پوری رات"
           }
         },
         {
@@ -298,7 +329,8 @@
           "text": {
             "ar": "من طلوع الفجر إلى غروب الشمس",
             "en": "from dawn to sunset",
-            "tl": "mula sa pagsapit ng Fajr hanggang sa paglubog ng araw"
+            "tl": "mula sa pagsapit ng Fajr hanggang sa paglubog ng araw",
+            "ur": "طلوع فجر سے غروب آفتاب تک"
           }
         }
       ],
@@ -320,7 +352,8 @@
       "prompt": {
         "ar": "صِل كل وصف بما يناسبه",
         "en": "Match each description with what it describes",
-        "tl": "Itugma ang bawat paglalarawan sa tinutukoy nito"
+        "tl": "Itugma ang bawat paglalarawan sa tinutukoy nito",
+        "ur": "ہر وصف کو اس سے ملائیں جس کا وہ وصف ہے"
       },
       "left": [
         {
@@ -328,7 +361,8 @@
           "text": {
             "ar": "الإمساك عن الطعام والشراب والجماع من الفجر إلى غروب الشمس",
             "en": "Abstaining from eating, drinking and intercourse from dawn to sunset",
-            "tl": "Pag-iwas sa pagkain, inumin at pakikipagtalik mula Fajr hanggang paglubog ng araw"
+            "tl": "Pag-iwas sa pagkain, inumin at pakikipagtalik mula Fajr hanggang paglubog ng araw",
+            "ur": "طلوع فجر سے غروب آفتاب تک کھانے، پینے اور جماع سے رکے رہنا"
           }
         },
         {
@@ -336,7 +370,8 @@
           "text": {
             "ar": "قصد البيت الحرام والمشاعر المقدسة بمكة لأداء عبادات معينة",
             "en": "Going to the Sacred House and holy places in Makkah for certain acts of worship",
-            "tl": "Pagtungo sa Makkah at sa mga banal na lugar upang isagawa ang mga natatanging pagsamba"
+            "tl": "Pagtungo sa Makkah at sa mga banal na lugar upang isagawa ang mga natatanging pagsamba",
+            "ur": "معین عبادتوں کے لیے مکہ میں اللہ کے مقدس گھر اور دیگر مقدس مقامات کا رخ کرنا"
           }
         },
         {
@@ -344,7 +379,8 @@
           "text": {
             "ar": "الشهر التاسع من التقويم الهجري",
             "en": "The ninth month of the Hijri calendar",
-            "tl": "Ika-siyam na buwan ng Hijri"
+            "tl": "Ika-siyam na buwan ng Hijri",
+            "ur": "ہجری کیلنڈر کا نواں مہینہ"
           }
         }
       ],
@@ -354,7 +390,8 @@
           "text": {
             "ar": "الحج",
             "en": "Hajj",
-            "tl": "Hajj"
+            "tl": "Hajj",
+            "ur": "حج"
           }
         },
         {
@@ -362,7 +399,8 @@
           "text": {
             "ar": "رمضان",
             "en": "Ramadan",
-            "tl": "Ramadhan"
+            "tl": "Ramadhan",
+            "ur": "رمضان"
           }
         },
         {
@@ -370,7 +408,8 @@
           "text": {
             "ar": "صوم رمضان",
             "en": "Fasting Ramadan",
-            "tl": "Pag-aayuno sa Ramadhan"
+            "tl": "Pag-aayuno sa Ramadhan",
+            "ur": "رمضان کے روزے رکھنا"
           }
         }
       ],
@@ -402,7 +441,8 @@
       "prompt": {
         "ar": "كم مرة يجب الحج على مَن استطاع؟",
         "en": "How often is Hajj due on whoever is able?",
-        "tl": "Ilang beses obligado ang Hajj sa may kakayahan?"
+        "tl": "Ilang beses obligado ang Hajj sa may kakayahan?",
+        "ur": "طاقت رکھنے والے پر حج کتنی بار فرض ہے؟"
       },
       "options": [
         {
@@ -410,7 +450,8 @@
           "text": {
             "ar": "كل سنة",
             "en": "Every year",
-            "tl": "Bawat taon"
+            "tl": "Bawat taon",
+            "ur": "ہر سال"
           }
         },
         {
@@ -418,7 +459,8 @@
           "text": {
             "ar": "مرة واحدة في العمر",
             "en": "Once in a lifetime",
-            "tl": "Isang beses sa buhay"
+            "tl": "Isang beses sa buhay",
+            "ur": "عمر میں ایک بار"
           }
         },
         {
@@ -426,7 +468,8 @@
           "text": {
             "ar": "كل عشر سنين",
             "en": "Every ten years",
-            "tl": "Bawat sampung taon"
+            "tl": "Bawat sampung taon",
+            "ur": "ہر دس سال میں"
           }
         }
       ],
@@ -444,7 +487,8 @@
       "prompt": {
         "ar": "هل حجّ الأنبياءُ البيتَ؟",
         "en": "Did the prophets perform Hajj to the House?",
-        "tl": "Nagsagawa ba ng Hajj ang mga propeta?"
+        "tl": "Nagsagawa ba ng Hajj ang mga propeta?",
+        "ur": "کیا انبیاء نے بیت اللہ کا حج کیا؟"
       },
       "options": [
         {
@@ -452,7 +496,8 @@
           "text": {
             "ar": "لم يحجّ أحد من الأنبياء",
             "en": "None of the prophets performed Hajj",
-            "tl": "Walang propeta na nagsagawa ng Hajj"
+            "tl": "Walang propeta na nagsagawa ng Hajj",
+            "ur": "کسی نبی نے حج نہیں کیا"
           }
         },
         {
@@ -460,7 +505,8 @@
           "text": {
             "ar": "حجّ النبي ﷺ وحده",
             "en": "Only the Prophet (peace be upon him)",
-            "tl": "Ang Propeta lamang"
+            "tl": "Ang Propeta lamang",
+            "ur": "صرف نبی ﷺ نے حج کیا"
           }
         },
         {
@@ -468,7 +514,8 @@
           "text": {
             "ar": "النبي ﷺ وغيره من الأنبياء من قبله",
             "en": "The Prophet ﷺ, and other prophets before him",
-            "tl": "Ang Propeta ﷺ at ang iba pang mga propeta na nauna sa kanya"
+            "tl": "Ang Propeta ﷺ at ang iba pang mga propeta na nauna sa kanya",
+            "ur": "نبی ﷺ نے بھی، اور آپ سے پہلے کے دیگر نبیوں نے بھی"
           }
         }
       ],

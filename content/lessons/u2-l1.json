@@ -5,7 +5,8 @@
   "title": {
     "ar": "ربي الله",
     "en": "My Lord Is Allah",
-    "tl": "Ang Aking Panginoon ay si Allah"
+    "tl": "Ang Aking Panginoon ay si Allah",
+    "ur": "میرا رب اللہ ہے"
   },
   "source": {
     "site_section": "ربي الله (until «من أسمائه الحسنى»)",
@@ -17,7 +18,8 @@
   "review_status": {
     "ar": "in_review",
     "en": "in_review",
-    "tl": "in_review"
+    "tl": "in_review",
+    "ur": "in_review"
   },
   "cards": [
     {
@@ -26,7 +28,8 @@
       "text": {
         "ar": "قال تعالى:",
         "en": "Allah Almighty says:",
-        "tl": "Sinabi ng Allah:"
+        "tl": "Sinabi ng Allah:",
+        "ur": "اللہ تعالیٰ نے فرمایا:"
       },
       "image_url": null,
       "quran": {
@@ -44,7 +47,8 @@
       "text": {
         "ar": "قال تعالى:",
         "en": "He also says:",
-        "tl": "At sinabi pa ng Allah:"
+        "tl": "At sinabi pa ng Allah:",
+        "ur": "اللہ تعالیٰ نے فرمایا:"
       },
       "image_url": null,
       "quran": {
@@ -73,6 +77,13 @@
               13
             ],
             "translation": "Siya ang Allah, bukod sa Kanya’y wala ng iba pang Diyos, Sya ang nakakaalam sa mga bagay na di nakikita at nakikita. Sya ang Mahabagin, Ang Maawain."
+          },
+          "ur": {
+            "words": [
+              1,
+              7
+            ],
+            "translation": "وہی اللہ ہے، جس کے سوا کوئی سچا معبود نہیں"
           }
         }
       },
@@ -84,7 +95,8 @@
       "text": {
         "ar": "قال تعالى:",
         "en": "He also says:",
-        "tl": ""
+        "tl": "",
+        "ur": "اللہ تعالیٰ نے فرمایا:"
       },
       "image_url": null,
       "quran": {
@@ -113,6 +125,13 @@
               19
             ],
             "translation": "Walang bagay ang makakahalintulad sa Kanya, at Siya ang Lubos na Nakakarinig, ang Lubos na Nakakakita."
+          },
+          "ur": {
+            "words": [
+              14,
+              19
+            ],
+            "translation": "اس جیسی کوئی چیز نہیں، اور وہ سننے اور دیکھنے والا ہے"
           }
         }
       },
@@ -124,7 +143,8 @@
       "text": {
         "ar": "الله هو ربي ورب كل شيء، المالك، الخالق، الرازق، المدبِّر كل شيءٍ.\nوهو المستحق وحده العبادة، لا ربَّ غيره ولا إله سواه.",
         "en": "Allah is my Lord and the Lord of all things, the Possessor, the Creator, the Provider, the Disposer of everything.\nHe alone is worthy of being worshiped. There is no lord or god other than Him.",
-        "tl": "Si Allah ang aking Panginoon at Panginoon ng lahat ng bagay. Sya ang Tagapagmay-ari, ang Tagapaglikha, ang Tagapagtustos, at ang Tagapangasiwa ng lahat ng bagay. Sya lang ang Bukod-tangi na karapat-dapat na pag-ukulan ng pagsamba. Walang ibang Panginoon at walang ibang Diyos maliban lamang sa Kanya."
+        "tl": "Si Allah ang aking Panginoon at Panginoon ng lahat ng bagay. Sya ang Tagapagmay-ari, ang Tagapaglikha, ang Tagapagtustos, at ang Tagapangasiwa ng lahat ng bagay. Sya lang ang Bukod-tangi na karapat-dapat na pag-ukulan ng pagsamba. Walang ibang Panginoon at walang ibang Diyos maliban lamang sa Kanya.",
+        "ur": "اللہ تعالیٰ میرا اور تمام چیزوں کا رب ہے، وہ ہر چیز کا مالک، رازق اور مدبر ہے۔\nوہی تن تنہا عبادت کا مستحق ہے، اس کے سوا کوئی سچا رب نہیں اور اس کے سوا کوئی معبود برحق نہیں۔"
       },
       "image_url": null,
       "quran": null,
@@ -136,7 +156,8 @@
       "text": {
         "ar": "له الأسماء الحسنى والصفات العلا التي أثبتها لنفسه وأثبتها له نبيه ﷺ، بلغت الغاية في الكمال والحُسن، ليس كمثله شيء وهو السميع البصير.",
         "en": "To Him belong the excellent names and sublime attributes which He established for Himself and the Prophet established for Him. They are at the pinnacle of perfection and beauty. There is nothing like unto Him, and He is the All-Hearing, the All-Seeing.",
-        "tl": "Siya ay nagtataglay ng magagandang Pangalan at mararangal na mga katangian na Kanyang inilarawan sa Kanyang sarili at inilarawan sa Kanya ng Kanyang Propetang si Muhammmad , na kung saan ay naabot nito ang sukdulan ng pagiging perpekto at kagandahan, wala Siyang kahalintulad na bagay, Siya ang Labis na Nakakarinig at Labis na Nakakakita."
+        "tl": "Siya ay nagtataglay ng magagandang Pangalan at mararangal na mga katangian na Kanyang inilarawan sa Kanyang sarili at inilarawan sa Kanya ng Kanyang Propetang si Muhammmad , na kung saan ay naabot nito ang sukdulan ng pagiging perpekto at kagandahan, wala Siyang kahalintulad na bagay, Siya ang Labis na Nakakarinig at Labis na Nakakakita.",
+        "ur": "اللہ تعالی تمام اسماء حسنی (اچھے ناموں) سے موسوم اور صفات علیا سے متصف ہے جنھیں اللہ تعالی نے خود اپنی کتاب میں اپنے لیے اور اپنے نبی محمد ﷺ کے زبانی ثابت کیا ہے، یہ ایسے نام و صفات ہیں جو حسن و خوبی اور کمال کی انتہا کو پہنچے ہوئے ہیں، اللہ کے جیسی کوئی چیز ہی نہیں اور وہ سننے، دیکھنے والا ہے۔"
       },
       "image_url": null,
       "quran": null,
@@ -149,12 +170,14 @@
       "text": {
         "ar": "يعرف أن الله ربه ورب كل شيء: المالك الخالق الرازق المدبّر",
         "en": "Knows that Allah is his Lord and the Lord of all things: the Possessor, the Creator, the Provider, the Disposer",
-        "tl": "Alam na si Allah ang kanyang Panginoon at Panginoon ng lahat ng bagay: ang Tagapaglikha, Tagapagtustos at Tagapangasiwa"
+        "tl": "Alam na si Allah ang kanyang Panginoon at Panginoon ng lahat ng bagay: ang Tagapaglikha, Tagapagtustos at Tagapangasiwa",
+        "ur": "جانتا ہے کہ اللہ اس کا اور ہر چیز کا رب ہے: مالک، خالق، رازق اور مدبر"
       },
       "label": {
         "ar": "الله ربي ورب كل شيء",
         "en": "Allah, my Lord and the Lord of all things",
-        "tl": "Si Allah, ang aking Panginoon at Panginoon ng lahat"
+        "tl": "Si Allah, ang aking Panginoon at Panginoon ng lahat",
+        "ur": "اللہ میرا اور ہر چیز کا رب"
       },
       "cards": [
         "u2-l1-c4"
@@ -166,12 +189,14 @@
       "text": {
         "ar": "يعرف أن الله وحده المستحق للعبادة، لا ربّ غيره ولا إله سواه",
         "en": "Knows that Allah alone is worthy of worship, with no lord or god other than Him",
-        "tl": "Alam na si Allah lamang ang karapat-dapat sambahin, walang ibang Panginoon at Diyos maliban sa Kanya"
+        "tl": "Alam na si Allah lamang ang karapat-dapat sambahin, walang ibang Panginoon at Diyos maliban sa Kanya",
+        "ur": "جانتا ہے کہ صرف اللہ عبادت کا مستحق ہے، اس کے سوا نہ کوئی رب ہے نہ کوئی معبود"
       },
       "label": {
         "ar": "الله وحده المستحق للعبادة",
         "en": "Allah alone is worthy of worship",
-        "tl": "Si Allah lamang ang karapat-dapat sambahin"
+        "tl": "Si Allah lamang ang karapat-dapat sambahin",
+        "ur": "صرف اللہ عبادت کا مستحق ہے"
       },
       "cards": [
         "u2-l1-c4",
@@ -185,12 +210,14 @@
       "text": {
         "ar": "يعرف أن لله الأسماء الحسنى والصفات العلا، وأنه ليس كمثله شيء",
         "en": "Knows that Allah has the excellent names and sublime attributes, and that nothing is like Him",
-        "tl": "Alam na si Allah ay may magagandang Pangalan at mararangal na katangian, at walang katulad Niya"
+        "tl": "Alam na si Allah ay may magagandang Pangalan at mararangal na katangian, at walang katulad Niya",
+        "ur": "جانتا ہے کہ اللہ کے اچھے نام اور اعلیٰ صفات ہیں، اور اس جیسی کوئی چیز نہیں"
       },
       "label": {
         "ar": "أسماء الله الحسنى وصفاته",
         "en": "Allah’s beautiful names and attributes",
-        "tl": "Ang magagandang pangalan at katangian ni Allah"
+        "tl": "Ang magagandang pangalan at katangian ni Allah",
+        "ur": "اللہ کے اچھے نام اور صفات"
       },
       "cards": [
         "u2-l1-c5",
@@ -215,7 +242,8 @@
       "prompt": {
         "ar": "صِل كل عبارة بما يتمّ معناها",
         "en": "Match each statement with what completes its meaning",
-        "tl": "Itugma ang bawat pahayag sa kukumpleto ng kahulugan nito"
+        "tl": "Itugma ang bawat pahayag sa kukumpleto ng kahulugan nito",
+        "ur": "ہر جملے کو اس حصے سے ملائیں جو اس کا مطلب پورا کرے"
       },
       "left": [
         {
@@ -223,7 +251,8 @@
           "text": {
             "ar": "الله هو ربي ورب كل شيء",
             "en": "Allah is my Lord and the Lord of all things",
-            "tl": "Si Allah ang aking Panginoon at Panginoon ng lahat ng bagay"
+            "tl": "Si Allah ang aking Panginoon at Panginoon ng lahat ng bagay",
+            "ur": "اللہ میرا اور ہر چیز کا رب ہے"
           }
         },
         {
@@ -231,7 +260,8 @@
           "text": {
             "ar": "وهو المستحق وحده العبادة",
             "en": "He alone is worthy of being worshiped",
-            "tl": "Siya lamang ang karapat-dapat na pag-ukulan ng pagsamba"
+            "tl": "Siya lamang ang karapat-dapat na pag-ukulan ng pagsamba",
+            "ur": "وہی تن تنہا عبادت کا مستحق ہے"
           }
         },
         {
@@ -239,7 +269,8 @@
           "text": {
             "ar": "له الأسماء الحسنى والصفات العلا",
             "en": "To Him belong the excellent names and sublime attributes",
-            "tl": "Siya ay may magagandang Pangalan at mararangal na katangian"
+            "tl": "Siya ay may magagandang Pangalan at mararangal na katangian",
+            "ur": "اس کے اچھے نام اور اعلیٰ صفات ہیں"
           }
         }
       ],
@@ -249,7 +280,8 @@
           "text": {
             "ar": "بلغت الغاية في الكمال والحُسن",
             "en": "at the pinnacle of perfection and beauty",
-            "tl": "na naabot ang sukdulan ng pagiging perpekto at kagandahan"
+            "tl": "na naabot ang sukdulan ng pagiging perpekto at kagandahan",
+            "ur": "جو حسن و خوبی اور کمال کی انتہا کو پہنچے ہوئے ہیں"
           }
         },
         {
@@ -257,7 +289,8 @@
           "text": {
             "ar": "المالك، الخالق، الرازق، المدبّر كل شيء",
             "en": "the Possessor, the Creator, the Provider, the Disposer of everything",
-            "tl": "ang Tagapaglikha, ang Tagapagtustos, at ang Tagapangasiwa ng lahat ng bagay"
+            "tl": "ang Tagapaglikha, ang Tagapagtustos, at ang Tagapangasiwa ng lahat ng bagay",
+            "ur": "ہر چیز کا مالک، خالق، رازق اور مدبر"
           }
         },
         {
@@ -265,7 +298,8 @@
           "text": {
             "ar": "لا ربّ غيره ولا إله سواه",
             "en": "there is no lord or god other than Him",
-            "tl": "walang ibang Panginoon at walang ibang Diyos maliban sa Kanya"
+            "tl": "walang ibang Panginoon at walang ibang Diyos maliban sa Kanya",
+            "ur": "اس کے سوا کوئی سچا رب نہیں اور کوئی معبود برحق نہیں"
           }
         }
       ],
@@ -296,7 +330,8 @@
       "prompt": {
         "ar": "مَن أثبت لله الأسماء الحسنى والصفات العلا؟",
         "en": "Who established the excellent names and sublime attributes for Allah?",
-        "tl": "Sino ang naglarawan kay Allah ng magagandang Pangalan at mararangal na katangian?"
+        "tl": "Sino ang naglarawan kay Allah ng magagandang Pangalan at mararangal na katangian?",
+        "ur": "اللہ کے اچھے نام اور اعلیٰ صفات کس نے ثابت کیے ہیں؟"
       },
       "options": [
         {
@@ -304,7 +339,8 @@
           "text": {
             "ar": "اخترعها الناس من عند أنفسهم",
             "en": "People made them up themselves",
-            "tl": "Inimbento ito ng mga tao mula sa kanilang sarili"
+            "tl": "Inimbento ito ng mga tao mula sa kanilang sarili",
+            "ur": "لوگوں نے اپنی طرف سے بنا لیے ہیں"
           }
         },
         {
@@ -312,7 +348,8 @@
           "text": {
             "ar": "أثبتها الله لنفسه، وأثبتها له نبيه ﷺ",
             "en": "Allah established them for Himself, and the Prophet established them for Him",
-            "tl": "Inilarawan Niya ito sa Kanyang sarili, at inilarawan ito sa Kanya ng Kanyang Propeta"
+            "tl": "Inilarawan Niya ito sa Kanyang sarili, at inilarawan ito sa Kanya ng Kanyang Propeta",
+            "ur": "اللہ نے خود اپنے لیے ثابت کیے ہیں، اور اس کے نبی ﷺ نے اس کے لیے ثابت کیے ہیں"
           }
         },
         {
@@ -320,7 +357,8 @@
           "text": {
             "ar": "الملائكة وحدهم",
             "en": "The angels alone",
-            "tl": "Ang mga anghel lamang"
+            "tl": "Ang mga anghel lamang",
+            "ur": "صرف فرشتوں نے"
           }
         }
       ],
@@ -340,7 +378,8 @@
       "prompt": {
         "ar": "ما معنى أن الله هو المستحق وحده العبادة؟",
         "en": "What does it mean that Allah alone is worthy of worship?",
-        "tl": "Ano ang kahulugan na si Allah lamang ang karapat-dapat sambahin?"
+        "tl": "Ano ang kahulugan na si Allah lamang ang karapat-dapat sambahin?",
+        "ur": "اس کا کیا مطلب ہے کہ صرف اللہ عبادت کا مستحق ہے؟"
       },
       "options": [
         {
@@ -348,7 +387,8 @@
           "text": {
             "ar": "يُعبد الله ويُعبد معه غيره",
             "en": "Allah is worshipped along with others",
-            "tl": "Sinasamba si Allah kasama ng iba"
+            "tl": "Sinasamba si Allah kasama ng iba",
+            "ur": "اللہ کی عبادت کی جائے اور اس کے ساتھ دوسروں کی بھی"
           }
         },
         {
@@ -356,7 +396,8 @@
           "text": {
             "ar": "العبادة لكل من نحبّه",
             "en": "Worship is for anyone we love",
-            "tl": "Ang pagsamba ay para sa sinumang mahal natin"
+            "tl": "Ang pagsamba ay para sa sinumang mahal natin",
+            "ur": "عبادت ہر اس کے لیے ہے جس سے ہمیں محبت ہو"
           }
         },
         {
@@ -364,7 +405,8 @@
           "text": {
             "ar": "لا ربّ غيره ولا إله سواه",
             "en": "There is no lord or god other than Him",
-            "tl": "Walang ibang Panginoon at walang ibang Diyos maliban sa Kanya"
+            "tl": "Walang ibang Panginoon at walang ibang Diyos maliban sa Kanya",
+            "ur": "اس کے سوا کوئی سچا رب نہیں اور کوئی معبود برحق نہیں"
           }
         }
       ],
@@ -383,7 +425,8 @@
       "prompt": {
         "ar": "أيّ هذه من معاني أن الله رب كل شيء؟",
         "en": "Which of these is part of Allah being the Lord of all things?",
-        "tl": "Alin dito ang bahagi ng pagiging Panginoon ni Allah ng lahat ng bagay?"
+        "tl": "Alin dito ang bahagi ng pagiging Panginoon ni Allah ng lahat ng bagay?",
+        "ur": "اللہ کے ہر چیز کا رب ہونے کے مطلب میں ان میں سے کون سی بات شامل ہے؟"
       },
       "options": [
         {
@@ -391,7 +434,8 @@
           "text": {
             "ar": "أنه المالك، الخالق، الرازق، المدبّر كل شيء",
             "en": "He is the Possessor, the Creator, the Provider and the Disposer of everything",
-            "tl": "Siya ang Tagapagmay-ari, ang Tagapaglikha, ang Tagapagtustos at ang Tagapangasiwa ng lahat ng bagay"
+            "tl": "Siya ang Tagapagmay-ari, ang Tagapaglikha, ang Tagapagtustos at ang Tagapangasiwa ng lahat ng bagay",
+            "ur": "وہ ہر چیز کا مالک، خالق، رازق اور مدبر ہے"
           }
         },
         {
@@ -399,7 +443,8 @@
           "text": {
             "ar": "أنه خلق الأشياء ثم تركها بلا تدبير",
             "en": "He created things and then left them unmanaged",
-            "tl": "Nilikha Niya ang mga bagay at pinabayaan"
+            "tl": "Nilikha Niya ang mga bagay at pinabayaan",
+            "ur": "اس نے چیزوں کو پیدا کیا، پھر انہیں بغیر تدبیر کے چھوڑ دیا"
           }
         },
         {
@@ -407,7 +452,8 @@
           "text": {
             "ar": "أن لكل شيء ربًّا غيره",
             "en": "Each thing has a lord other than Him",
-            "tl": "May ibang panginoon ang bawat bagay"
+            "tl": "May ibang panginoon ang bawat bagay",
+            "ur": "ہر چیز کا اس کے سوا کوئی اور رب ہے"
           }
         }
       ],
@@ -426,7 +472,8 @@
       "prompt": {
         "ar": "هل يشبه اللهَ شيءٌ من خلقه؟",
         "en": "Is anything in creation like Allah?",
-        "tl": "May katulad ba si Allah sa Kanyang mga nilikha?"
+        "tl": "May katulad ba si Allah sa Kanyang mga nilikha?",
+        "ur": "کیا اللہ کی مخلوق میں سے کوئی چیز اس جیسی ہے؟"
       },
       "options": [
         {
@@ -434,7 +481,8 @@
           "text": {
             "ar": "له مثيل من خلقه",
             "en": "Something in His creation is like Him",
-            "tl": "May katulad Siya sa Kanyang mga nilikha"
+            "tl": "May katulad Siya sa Kanyang mga nilikha",
+            "ur": "اس کی مخلوق میں اس جیسی چیز ہے"
           }
         },
         {
@@ -442,7 +490,8 @@
           "text": {
             "ar": "ليس كمثله شيء، وهو السميع البصير",
             "en": "There is nothing like unto Him, and He is the All-Hearing, the All-Seeing",
-            "tl": "Wala Siyang kahalintulad na bagay; Siya ang Labis na Nakakarinig at Labis na Nakakakita"
+            "tl": "Wala Siyang kahalintulad na bagay; Siya ang Labis na Nakakarinig at Labis na Nakakakita",
+            "ur": "اس جیسی کوئی چیز نہیں، اور وہ سننے والا، دیکھنے والا ہے"
           }
         },
         {
@@ -450,7 +499,8 @@
           "text": {
             "ar": "يشبه الإنسانَ في صفاته",
             "en": "He resembles people in His attributes",
-            "tl": "Kahawig Niya ang tao sa Kanyang mga katangian"
+            "tl": "Kahawig Niya ang tao sa Kanyang mga katangian",
+            "ur": "وہ اپنی صفات میں انسان جیسا ہے"
           }
         }
       ],

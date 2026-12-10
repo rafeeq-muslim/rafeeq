@@ -24,6 +24,8 @@ sys.path.insert(0, HERE)
 import edits  # noqa: E402
 ROOT = os.path.dirname(HERE)
 LANGS = ('ar', 'en', 'tl')
+# Urdu (PLT-03 R1): in every text of a lesson or unit that has it, in none of the others.
+UR = 'ur'
 errors, warnings = [], []
 
 
@@ -31,11 +33,12 @@ def err(msg):
     errors.append(msg)
 
 
-def text3(obj, where, allow_empty=False):
-    if not isinstance(obj, dict) or set(obj) != set(LANGS):
-        err(f'{where}: needs exactly ar/en/tl, got {obj!r:.80}')
+def text3(obj, where, allow_empty=False, ur=False):
+    need = LANGS + ((UR,) if ur else ())
+    if not isinstance(obj, dict) or set(obj) != set(need):
+        err(f'{where}: needs exactly {"/".join(need)}, got {obj!r:.80}')
         return
-    for l in LANGS:
+    for l in need:
         if not isinstance(obj[l], str):
             err(f'{where}.{l}: not a string')
         elif not obj[l].strip() and not allow_empty:
@@ -63,6 +66,8 @@ def check_lang_safety(lang, t, where):
     m = TRANSLIT.search(plain(t))
     if m:
         err(f'{where}.{lang}: transliteration "{m.group(0)}" in: {t[:90]!r}')
+    if lang == UR:      # Urdu is written in Arabic script
+        return
     a = ARABIC.search(t)
     if a:
         err(f'{where}.{lang}: Arabic script "{a.group(0)}" in en/tl text: {t[:90]!r}')
@@ -80,15 +85,33 @@ def load_stream(name):
     return ' \n '.join(out)
 
 
-STREAM = {'ar': load_stream('ar_sheet.txt'), 'en': load_stream('en_sheet.txt'), 'tl': load_stream('tl.txt')}
+# The Urdu edition writes ي, ى and ك for Urdu ی and ک: compared with both made Urdu.
+UR_LETTERS = str.maketrans({'ي': 'ی', 'ك': 'ک', 'ى': 'ی'})
+STREAM = {'ar': load_stream('ar_sheet.txt'), 'en': load_stream('en_sheet.txt'), 'tl': load_stream('tl.txt'),
+          UR: load_stream('ur.txt').translate(UR_LETTERS)}
+
+
+SEPARATORS = ' \t\n،؛:۔«»'
 
 
 def pieces_of_source(line, stream):
     """True if `line` = source pieces in source order (pieces may be separated by dropped text,
-    a list bullet, or a line break). Greedy longest-prefix matching."""
-    p, rest, n = 0, line, 0
+    a list bullet, or a line break). Greedy longest-prefix matching, tried from each place the
+    line's first piece occurs (a heading like «پہلا رکن» occurs in more than one section)."""
+    start, bad = 0, ''
+    for _ in range(50):
+        ok, bad, first = _pieces_from(line, stream, start)
+        if ok or first is None:
+            break
+        start = first + 1
+    return ok, bad
+
+
+def _pieces_from(line, stream, p):
+    """(ok, where it failed, stream index of the first piece)."""
+    first, rest, n = None, line, 0
     while rest:
-        rest = rest.lstrip()
+        rest = rest.lstrip(SEPARATORS)   # spaces, and Urdu/Arabic comma, colon, full stop and quote marks
         if not rest:
             break
         lo, hi, best = 1, len(rest), 0
@@ -99,20 +122,22 @@ def pieces_of_source(line, stream):
             else:
                 hi = mid - 1
         if best == 0:
-            return False, rest[:40]
+            return False, rest[:40], first
         chunk = rest[:best]
         if not any(ch.isalpha() for ch in chunk):   # list numbers / punctuation: no anchor
             rest = rest[best:]
             continue
         if n and len(chunk.strip()) < 3:
-            return False, chunk                 # refuse tiny letter fragments stitched together
+            return False, chunk, first          # refuse tiny letter fragments stitched together
         idx = stream.find(chunk, p)
         if n and idx - p > 4000:
-            return False, chunk                 # pieces must come from nearby source text
+            return False, chunk, first          # pieces must come from nearby source text
+        if first is None:
+            first = idx
         p = idx + len(chunk)
         rest = rest[best:]
         n += 1
-    return True, ''
+    return True, '', first
 
 
 # ------------------------------------------------------------------ main checks
@@ -141,8 +166,8 @@ def main():
             if k not in u:
                 err(f"unit {u.get('id')}: missing {k}")
         for k in ('title', 'badge_name', 'source_credit'):
-            text3(u.get(k), f"{u.get('id')}.{k}")
-            for l in LANGS:
+            text3(u.get(k), f"{u.get('id')}.{k}", ur=UR in (u.get('title') or {}))
+            for l in LANGS + (UR,):
                 check_lang_safety(l, (u.get(k) or {}).get(l, ''), f"{u.get('id')}.{k}")
         for lid in u.get('lessons', []):
             listed.append(lid)
@@ -165,11 +190,13 @@ def main():
                   'exercises', 'dropped', 'notes'):
             if k not in d:
                 err(f'{lid}: missing {k}')
-        text3(d.get('title'), f'{lid}.title')
-        for l in LANGS:
+        ur = UR in d.get('review_status', {})
+        langs = LANGS + ((UR,) if ur else ())
+        text3(d.get('title'), f'{lid}.title', ur=ur)
+        for l in langs:
             check_lang_safety(l, d['title'][l], f'{lid}.title')
         rs = d.get('review_status', {})
-        if set(rs) != set(LANGS) or any(v not in ('in_review', 'approved', 'changes_requested') for v in rs.values()):
+        if set(rs) != set(langs) or any(v not in ('in_review', 'approved', 'changes_requested') for v in rs.values()):
             err(f'{lid}: bad review_status {rs}')
         for k in ('site_section', 'page_ar'):
             if k not in d.get('source', {}):
@@ -196,11 +223,11 @@ def main():
                         and isinstance(q.get('ayat'), list) and len(q['ayat']) == 2
                         and 1 <= q['ayat'][0] <= q['ayat'][1]):
                     err(f'{cid}: bad quran {q}')
-            text3(c.get('text'), f'{cid}.text', allow_empty=q is not None)
+            text3(c.get('text'), f'{cid}.text', allow_empty=q is not None, ur=ur)
             img = c.get('image_url')
             if img is not None and not str(img).startswith('https://newmuslimguideline.com/Areas/'):
                 err(f'{cid}: image_url not from the site\'s Arabic page: {img}')
-            for l in LANGS:
+            for l in (lg for lg in langs if lg in (c.get('text') or {})):
                 t = edits.undo(c['text'][l], d.get('edited', []), cid, l)  # reviewer edits are recorded, not source
                 if not t.strip():
                     empty_verse_cards.append(f'{cid}.{l}')
@@ -210,7 +237,7 @@ def main():
                 if l != 'ar' and ('{' in t or '}' in t):
                     err(f'{cid}.{l}: braces (verse quotation) in card text')
                 for ln in ([] if c.get('authored') else t.split('\n')):  # authored notes: safety only
-                    ok, bad = pieces_of_source(ln, STREAM[l])
+                    ok, bad = pieces_of_source(ln.translate(UR_LETTERS) if l == UR else ln, STREAM[l])
                     if not ok:
                         err(f'{cid}.{l}: text not found in source near {bad!r}')
             ref = c.get('source_ref', '')
@@ -234,10 +261,11 @@ def main():
             if not o['id'].startswith(lid + '-o'):
                 err(f"{o['id']}: id not prefixed by lesson")
             # unit 1 is served from content/units/unit-01, which carries its own names
-            if not lid.startswith('u1-') and not all((o.get('label') or {}).get(lg, '').strip() for lg in ('ar', 'en', 'tl')):
-                err(f"{o['id']}: needs a learner name (label) in ar, en and tl, in content/objective_labels.json")
-            text3(o.get('text'), f"{o['id']}.text")
-            for l in LANGS:
+            if not lid.startswith('u1-') and not all((o.get('label') or {}).get(lg, '').strip() for lg in langs):
+                err(f"{o['id']}: needs a learner name (label) in {', '.join(langs)}, in content/objective_labels.json"
+                    + (' (Urdu: tools/urdu_*.py)' if ur else ''))
+            text3(o.get('text'), f"{o['id']}.text", ur=ur)
+            for l in langs:
                 check_lang_safety(l, o['text'][l], o['id'])
             for k in o.get('cards', []):
                 if k not in card_ids:
@@ -268,7 +296,7 @@ def main():
                     err(f'{xid}: unknown card {k} (exercises may only use their own lesson\'s cards)')
                 else:
                     card_hits[k] += 1
-            text3(x.get('prompt'), f'{xid}.prompt')
+            text3(x.get('prompt'), f'{xid}.prompt', ur=ur)
             texts = [x.get('prompt', {})]
             if t == 'choose':
                 opts = x.get('options', [])
@@ -278,7 +306,7 @@ def main():
                 if x.get('answer') not in ids:
                     err(f'{xid}: answer {x.get("answer")} not an option')
                 for o in opts:
-                    text3(o.get('text'), f"{xid}.option.{o['id']}")
+                    text3(o.get('text'), f"{xid}.option.{o['id']}", ur=ur)
                     texts.append(o['text'])
             elif t == 'order':
                 items = x.get('items', [])
@@ -290,7 +318,7 @@ def main():
                 if x.get('answer') == ids:
                     warnings.append(f'{xid}: items are stored already in the answer order')
                 for i in items:
-                    text3(i.get('text'), f"{xid}.item.{i['id']}")
+                    text3(i.get('text'), f"{xid}.item.{i['id']}", ur=ur)
                     texts.append(i['text'])
             elif t == 'match':
                 left, right = x.get('left', []), x.get('right', [])
@@ -301,10 +329,10 @@ def main():
                 if sorted(a for a, _ in ans) != sorted(lids) or sorted(b for _, b in ans) != sorted(rids):
                     err(f'{xid}: answer pairs must use each left and right id exactly once')
                 for i in left + right:
-                    text3(i.get('text'), f"{xid}.{i['id']}")
+                    text3(i.get('text'), f"{xid}.{i['id']}", ur=ur)
                     texts.append(i['text'])
             for tx in texts:
-                for l in LANGS:
+                for l in langs:
                     check_lang_safety(l, (tx or {}).get(l, ''), xid)
         for k, n in card_hits.items():
             if n < 1:
@@ -315,7 +343,7 @@ def main():
 
         # dropped list
         for dr in d['dropped']:
-            if set(dr) != {'lang', 'card', 'text', 'reason'} or dr['lang'] not in LANGS or not dr['text']:
+            if set(dr) != {'lang', 'card', 'text', 'reason'} or dr['lang'] not in langs or not dr['text']:
                 err(f'{lid}: malformed dropped entry {dr}')
         counts[lid] = (len(d['cards']), len(objs), len(d['exercises']), len(d['dropped']))
 
@@ -340,7 +368,7 @@ def main():
         excerpts = json.load(f)['cards']
     cards_by_id = {c['id']: c for d in lessons.values() for c in d['cards']}
     def check_excerpt(cid, ex, verse_words):
-        for lg in ("ar", "en", "tl"):
+        for lg in ("ar", "en", "tl") + ((UR,) if UR in ex else ()):
             w = (ex.get(lg) or {}).get("words")
             if not (isinstance(w, list) and len(w) == 2 and 1 <= w[0] <= w[1] <= verse_words):
                 err(f"{cid}: excerpt words {w} for {lg} outside the verse (1..{verse_words})")

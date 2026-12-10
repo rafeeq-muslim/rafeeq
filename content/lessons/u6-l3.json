@@ -5,7 +5,8 @@
   "title": {
     "ar": "سعادتي في ديني (1)",
     "en": "My Happiness in My Religion (1)",
-    "tl": "Ang Aking Kaligayahan sa Aking Relihiyon (1)"
+    "tl": "Ang Aking Kaligayahan sa Aking Relihiyon (1)",
+    "ur": "میری سعادت میرے دین میں ہے (1)"
   },
   "source": {
     "site_section": "سعادتي في ديني الإسلام (first half)",
@@ -17,7 +18,8 @@
   "review_status": {
     "ar": "in_review",
     "en": "in_review",
-    "tl": "in_review"
+    "tl": "in_review",
+    "ur": "in_review"
   },
   "cards": [
     {
@@ -26,7 +28,8 @@
       "text": {
         "ar": "قال تعالى:",
         "en": "Allah Almighty says:",
-        "tl": "Sinabi ng Allah:"
+        "tl": "Sinabi ng Allah:",
+        "ur": "اللہ تعالیٰ نے فرمایا:"
       },
       "image_url": null,
       "quran": {
@@ -44,7 +47,8 @@
       "text": {
         "ar": "من أعظم ما يدخل السرور والانشراح والسعادة في قلب المسلم ارتباطه المباشر بربه دون وسيط من الأحياء أو الأموات أو الأصنام، فالله تعالى ذكر في كتابه الكريم أنه قريب من عباده دائمًا، يسمعهم ويستجيب دعاءهم، كما قال سبحانه:",
         "en": "One of the most important things that brings joy and comfort to the Muslim’s heart is his direct connection to his Lord without a mediator from the living or the dead or the idols. Allah (SWT) said in the Qur’an that He is always near to us to hear and answer our Duā (supplication). Allah says:",
-        "tl": "Isa sa pinakadakilang bagay na dahilan upang makamit ang kasiyahan, kagalakan at kaligayahan sa puso ng isang Muslim ay ang kanyang direktang koneksyon sa kanyang Panginoon nang walang tagapamagitan mula sa mga buhay, patay, o idolo. Tunay na binanggit ng Allah sa Kanyang Maluwalhating Aklat na Siya ay laging malapit sa Kanyang mga alipin, pinapakinggan sila at sinasagot ang kanilang mga panalangin, katulad ng sinabi ng Allah:"
+        "tl": "Isa sa pinakadakilang bagay na dahilan upang makamit ang kasiyahan, kagalakan at kaligayahan sa puso ng isang Muslim ay ang kanyang direktang koneksyon sa kanyang Panginoon nang walang tagapamagitan mula sa mga buhay, patay, o idolo. Tunay na binanggit ng Allah sa Kanyang Maluwalhating Aklat na Siya ay laging malapit sa Kanyang mga alipin, pinapakinggan sila at sinasagot ang kanilang mga panalangin, katulad ng sinabi ng Allah:",
+        "ur": "ایک مسلمان کے دل میں خوشی، مسرت اور سعادت کے جوت جگانے کا ایک بہت بڑا سبب اس کا اپنے رب سے ایسا براہ راست تعلق ہے، جس میں زندوں، مردوں اور بتوں کا واسطہ نہ ہو، چنانچہ خود اللہ تعالیٰ نے اپنی کتاب میں ذکر کیا ہے کہ وہ اپنے بندوں سے ہمیشہ قریب رہتا ہے، ان کی فریاد سنتا ہے اور ان کی دعائیں قبول کرتا ہے، اللہ تعالیٰ نے فرمایا ہے:"
       },
       "image_url": null,
       "quran": {
@@ -62,7 +66,8 @@
       "text": {
         "ar": "وأمرنا سبحانه بدعائه، وجعل هذا الأمر من أعظم العبادات التي يتقرب بها المسلم إلى ربه، حيث قال عز وجل:",
         "en": "Allah commands us to call upon Him, and He made supplication one of the great acts of worship whereby a Muslim draws close to Him. Allah says:",
-        "tl": "Inutusan tayo ni Allah manalangin sa Kanya, at ginawa Niya ang bagay na ito na isa sa pinakadakilang gawain ng pagsamba kung saan ang isang Muslim ay lumalapit sa kanyang Panginoon, sinabi ng Allah:"
+        "tl": "Inutusan tayo ni Allah manalangin sa Kanya, at ginawa Niya ang bagay na ito na isa sa pinakadakilang gawain ng pagsamba kung saan ang isang Muslim ay lumalapit sa kanyang Panginoon, sinabi ng Allah:",
+        "ur": "اللہ تعالیٰ نے ہمیں حکم دیا ہے کہ ہم اس سے دعا کریں اور دعا کو ان اہم عبادات میں سے قرار دیا ہے جن کو اختیار کرکے بندہ اللہ کی قربت حاصل کرتا ہے، اس کا فرمان ہے:"
       },
       "image_url": null,
       "quran": {
@@ -91,6 +96,13 @@
               5
             ],
             "translation": "At ang inyong Panginoon ay nagsabi: “Manalangin kayo sa akin at kayo ay Aking diringgin.”"
+          },
+          "ur": {
+            "words": [
+              1,
+              5
+            ],
+            "translation": "تمہارے رب نے کہا ہے کہ مجھ سے دعا کرو، میں تمہاری دعا قبول کروں گا"
           }
         }
       },
@@ -102,7 +114,8 @@
       "text": {
         "ar": "فالمسلم الصالح دائم الاحتياج إلى ربه، ودائم الدعاء بين يديه، والتقرب إليه بالعبادات الصالحة.",
         "en": "A true Muslim is permanently in need of his Lord and always seeks to supplicate Him and get close to Him through good deeds.",
-        "tl": "Ang matuwid na Muslim ay palaging nangangailangan sa kanyang Panginoon, palaging humihingi ng panalangin, at lumalapit sa kanya sa paggawa ng mabubuting pagsamba."
+        "tl": "Ang matuwid na Muslim ay palaging nangangailangan sa kanyang Panginoon, palaging humihingi ng panalangin, at lumalapit sa kanya sa paggawa ng mabubuting pagsamba.",
+        "ur": "ایک نیکوکار مسلمان ہمیشہ اپنے رب سے لو لگاتا ہے، اس کے سامنے دست بدعا ہوتا ہے اور صالح اعمال کے ذریعے اس کا تقرب حاصل کرتا ہے۔"
       },
       "image_url": null,
       "quran": null,
@@ -114,7 +127,8 @@
       "text": {
         "ar": "وقد أوجدنا الله تعالى في هذا الكون لحكمة عظيمة ولم يخلقنا عبثًا؛ وهي عبادته وحده لا شريك له، وشرع لنا دينًا ربانيًا شاملًا ينظِّم جميع شؤون حياتنا الخاصة والعامة، وحفظ بهذه الشريعة العادلة ضرورات الحياة وهي ديننا وأنفسنا وأعراضنا وعقولنا وأموالنا، ومن عاش متبعًا للأوامر الشرعية مجتنبًا للمحرمات فقد حفظ هذه الضرورات وعاش سعيدًا مطمئنًا في حياته بلا شك.",
         "en": "Allah Almighty created us in this universe for a great wisdom and not in vain; He created us to worship Him alone without any partner unto Him. He set for us a comprehensive divine religion that organizes all the affairs of our lives, public and private, thereby preserving the five necessities of life: our religion, life, honor, mind, and property. Whoever follows the Sharia commandments and avoids its prohibitions, without doubt, will preserve these necessities and enjoy a happy peaceful life.",
-        "tl": "Nilikha tayo ng Allah sa mundong ito na may dakilang karunungan, at hindi Niya tayo nilikha nang walang kabuluhan; at ito ay ang sambahin lamang Siya nang nag-iisa at bukod tangi at walang halong pagtatambal. Isinabatas Niya ang isang komprehensibong banal na relihiyon na namamahala sa lahat ng ating pribado at pampublikong gawain sa buhay, at sa makatarungang batas na ito ay napapanatili ang mga pangangailangan ng buhay. Ito ay ang ating relihiyon, ating sarili, ating karangalan, ating isipan, at ating kayamanan. Sinuman ang namuhay alinsunod sa batas ng Sharia at iniwasan ang mga ipinagbabawal na bagay, tiyak na kanyang napangalagaan ang mga panganagilanagan na ito; sya ay mamumuhay nang masaya at payapa sa kanyang buhay nang walang duda."
+        "tl": "Nilikha tayo ng Allah sa mundong ito na may dakilang karunungan, at hindi Niya tayo nilikha nang walang kabuluhan; at ito ay ang sambahin lamang Siya nang nag-iisa at bukod tangi at walang halong pagtatambal. Isinabatas Niya ang isang komprehensibong banal na relihiyon na namamahala sa lahat ng ating pribado at pampublikong gawain sa buhay, at sa makatarungang batas na ito ay napapanatili ang mga pangangailangan ng buhay. Ito ay ang ating relihiyon, ating sarili, ating karangalan, ating isipan, at ating kayamanan. Sinuman ang namuhay alinsunod sa batas ng Sharia at iniwasan ang mga ipinagbabawal na bagay, tiyak na kanyang napangalagaan ang mga panganagilanagan na ito; sya ay mamumuhay nang masaya at payapa sa kanyang buhay nang walang duda.",
+        "ur": "اس کائنات میں اللہ تعالیٰ نے ہماری تخلیق ایک عظیم حکمت کے تحت کی ہے، ہمیں بے کار پیدا نہیں کیا ہے، وہ حکمت ہے صرف اسی کی عبادت کرنا اور کسی کو اس کا شریک نہ بنانا، اس نے ہمیں ایک ایسا ربانی اور ہمہ گیر دین دیا ہے جو ہماری خاص اور عام زندگی کے معاملات کو منظم کر دیتا ہے، اس نے اس انصاف پر مبنی شریعت کے ذریعے زندگی کی ضرورتوں یعنی ہمارے دین، ہماری جان، ہماری عزت و آبرو، ہماری عقل اور ہمارے اموال کو تحفظ فراہم کیا ہے، جس نے شریعت کے احکام کی پابندی کرتے ہوئے اور حرام چیزوں سے بچتے ہوئے زندگی گزاری اس نے ان ضروری اشیاء کی حفاظت کی اور سعادت بخش اور اطمینان کی زندگی گزاری۔"
       },
       "image_url": null,
       "quran": null,
@@ -126,7 +140,8 @@
       "text": {
         "ar": "ورابطة المسلم بربه عميقة تبعث الطمأنينة والراحة النفسية، والشعور بالسكون والأمان والسرور، واستشعار معية الرب جل جلاله وعنايته وولايته لعبده المؤمن، قال تعالى:",
         "en": "The bond between the Muslim and his Lord is profound, bringing reassurance, spiritual comfort, tranquility, safety, and delight. It makes him feel that Allah is \"with\" him, taking care of Him and protecting Him. Allah says:",
-        "tl": "Ang ugnayan ng Muslim sa kanyang Panginoon ay napakalalim, dahilan upang magkaroon ng kapanatagan at kaginhawaan ng sarili, pakiramdam na pagiging mahinahon, katiwasayan at kasiyahan, at pakiramdam na kasama ang Panginoon sa Kanyang pangangalaga sa Kanyang tapat na mga alipin na mananampalataya. Sinabi ng Allah:"
+        "tl": "Ang ugnayan ng Muslim sa kanyang Panginoon ay napakalalim, dahilan upang magkaroon ng kapanatagan at kaginhawaan ng sarili, pakiramdam na pagiging mahinahon, katiwasayan at kasiyahan, at pakiramdam na kasama ang Panginoon sa Kanyang pangangalaga sa Kanyang tapat na mga alipin na mananampalataya. Sinabi ng Allah:",
+        "ur": "مسلمان کا اپنے رب سے مضبوط تعلق اسے راحت و سکون، خوشی و مسرت، اپنے رب کی معیت، اس کی توجہ اور نظر کرم کا احساس دلاتا ہے، اللہ تعالیٰ نے فرمایا ہے:"
       },
       "image_url": null,
       "quran": {
@@ -155,6 +170,13 @@
               9
             ],
             "translation": "Ang Allah ay Wali [tagapangalaga] ng yaong mga naniniwala. Sila ay Kanyang hinahango mula sa mga kadiliman tungo sa liwanag."
+          },
+          "ur": {
+            "words": [
+              1,
+              9
+            ],
+            "translation": "ایمان لانے والوں کا کارساز اللہ تعالیٰ خود ہے، وہ انہیں اندھیروں سے روشنی کی طرف نکال لے جاتا ہے"
           }
         }
       },
@@ -166,7 +188,8 @@
       "text": {
         "ar": "هذه العلاقة العظيمة هي حالة وجدانية تحمل على التنعُّم بعبادة الرحمن، والشوق إلى لقائه وتُحلِّق بقلبه في سماء السعادة باستشعاره حلاوة الإيمان.",
         "en": "This great relationship is a spiritual state that makes the Muslim feel bliss in worshiping Allah, the Most-Merciful, and yearn to meet Him. It makes the heart filled with happiness when it savors the sweetness of faith.",
-        "tl": "Ang mahusay na ugnayan na ito ay isang pang-sentimental na estado na humahantong sa pagtamasa ng pagsamba sa Pinakamaawain, ang pananabik na makita Siya sa kabilang buhay, at para bagang nakataas ang kanyang puso sa kalangitan dahil sa kaligayahan sa pamamagitan ng pakiramdam ng tamis ng pananampalataya."
+        "tl": "Ang mahusay na ugnayan na ito ay isang pang-sentimental na estado na humahantong sa pagtamasa ng pagsamba sa Pinakamaawain, ang pananabik na makita Siya sa kabilang buhay, at para bagang nakataas ang kanyang puso sa kalangitan dahil sa kaligayahan sa pamamagitan ng pakiramdam ng tamis ng pananampalataya.",
+        "ur": "یہ عظیم تعلق ایک وجدانی حالت ہے، جو اللہ کی عبادت کو نعمت سمجھنے اور اس سے ملنے کا شوق عطا کرتی ہے اور بندے کے دل کو سعادت کی دنیا کی سیر کراتی ہے اور اسے ایمان کی چاشنی کا احساس کراتی ہے۔"
       },
       "image_url": null,
       "quran": null,
@@ -179,12 +202,14 @@
       "text": {
         "ar": "يعرف أن من أعظم أسباب السعادة ارتباط المسلم المباشر بربه دون وسيط",
         "en": "Knows that one of the greatest sources of happiness is the Muslim’s direct connection to his Lord, without a mediator",
-        "tl": "Alam na isa sa pinakadakilang dahilan ng kaligayahan ang direktang koneksyon ng Muslim sa kanyang Panginoon, nang walang tagapamagitan"
+        "tl": "Alam na isa sa pinakadakilang dahilan ng kaligayahan ang direktang koneksyon ng Muslim sa kanyang Panginoon, nang walang tagapamagitan",
+        "ur": "جانتا ہے کہ سعادت کا ایک بہت بڑا سبب مسلمان کا اپنے رب سے بغیر کسی واسطے کے براہ راست تعلق ہے"
       },
       "label": {
         "ar": "الصلة المباشرة بالله",
         "en": "A direct bond with Allah",
-        "tl": "Ang tuwirang ugnayan kay Allah"
+        "tl": "Ang tuwirang ugnayan kay Allah",
+        "ur": "اللہ سے براہ راست تعلق"
       },
       "cards": [
         "u6-l3-c2",
@@ -198,12 +223,14 @@
       "text": {
         "ar": "يعرف الحكمة من خلقنا: عبادة الله وحده",
         "en": "Knows why we were created: to worship Allah alone",
-        "tl": "Alam kung bakit tayo nilikha: upang sambahin ang Allah lamang"
+        "tl": "Alam kung bakit tayo nilikha: upang sambahin ang Allah lamang",
+        "ur": "ہماری تخلیق کی حکمت جانتا ہے: صرف اللہ کی عبادت"
       },
       "label": {
         "ar": "الحكمة من خلقنا",
         "en": "Why we were created",
-        "tl": "Kung bakit tayo nilikha"
+        "tl": "Kung bakit tayo nilikha",
+        "ur": "ہماری تخلیق کی حکمت"
       },
       "cards": [
         "u6-l3-c5"
@@ -215,12 +242,14 @@
       "text": {
         "ar": "يعرف أن الشريعة حفظت ضرورات الحياة الخمس",
         "en": "Knows that the Sharia preserves the five necessities of life",
-        "tl": "Alam na pinapanatili ng Sharia ang limang pangangailangan ng buhay"
+        "tl": "Alam na pinapanatili ng Sharia ang limang pangangailangan ng buhay",
+        "ur": "جانتا ہے کہ شریعت نے زندگی کی پانچ ضرورتوں کی حفاظت کی ہے"
       },
       "label": {
         "ar": "الضرورات الخمس",
         "en": "The five essentials the Sharia protects",
-        "tl": "Ang limang mahalagang bagay na pinangangalagaan ng Shariah"
+        "tl": "Ang limang mahalagang bagay na pinangangalagaan ng Shariah",
+        "ur": "زندگی کی پانچ ضرورتیں"
       },
       "cards": [
         "u6-l3-c5"
@@ -232,12 +261,14 @@
       "text": {
         "ar": "يعرف ما تبعثه رابطة المسلم بربه من طمأنينة وسعادة",
         "en": "Knows the reassurance and happiness that the bond with his Lord brings",
-        "tl": "Alam ang kapanatagan at kaligayahang dulot ng ugnayan ng Muslim sa kanyang Panginoon"
+        "tl": "Alam ang kapanatagan at kaligayahang dulot ng ugnayan ng Muslim sa kanyang Panginoon",
+        "ur": "جانتا ہے کہ رب سے تعلق مسلمان کو کیسا اطمینان اور سعادت دیتا ہے"
       },
       "label": {
         "ar": "الطمأنينة مع الله",
         "en": "Peace of heart with Allah",
-        "tl": "Ang kapanatagan ng puso kay Allah"
+        "tl": "Ang kapanatagan ng puso kay Allah",
+        "ur": "اللہ کے ساتھ اطمینان"
       },
       "cards": [
         "u6-l3-c6",
@@ -260,7 +291,8 @@
       "prompt": {
         "ar": "من أعظم ما يدخل السعادة في قلب المسلم:",
         "en": "One of the greatest things that brings joy to the Muslim’s heart:",
-        "tl": "Isa sa pinakadakilang nagdudulot ng kaligayahan sa puso ng Muslim:"
+        "tl": "Isa sa pinakadakilang nagdudulot ng kaligayahan sa puso ng Muslim:",
+        "ur": "مسلمان کے دل میں سعادت لانے والی سب سے بڑی چیزوں میں سے:"
       },
       "options": [
         {
@@ -268,7 +300,8 @@
           "text": {
             "ar": "ارتباطه المباشر بربه دون وسيط",
             "en": "his direct connection to his Lord without a mediator",
-            "tl": "ang direktang koneksyon sa kanyang Panginoon nang walang tagapamagitan"
+            "tl": "ang direktang koneksyon sa kanyang Panginoon nang walang tagapamagitan",
+            "ur": "اپنے رب سے بغیر کسی واسطے کے براہ راست تعلق"
           }
         },
         {
@@ -276,7 +309,8 @@
           "text": {
             "ar": "اتخاذ وسيط بينه وبين ربه من الأحياء أو الأموات",
             "en": "taking a mediator between him and his Lord from the living or the dead",
-            "tl": "pagkakaroon ng tagapamagitan sa pagitan niya at ng kanyang Panginoon mula sa mga buhay o patay"
+            "tl": "pagkakaroon ng tagapamagitan sa pagitan niya at ng kanyang Panginoon mula sa mga buhay o patay",
+            "ur": "اپنے اور رب کے درمیان زندوں یا مردوں میں سے کسی کو واسطہ بنانا"
           }
         },
         {
@@ -284,7 +318,8 @@
           "text": {
             "ar": "كثرة المال",
             "en": "Having much wealth",
-            "tl": "Pagkakaroon ng maraming kayamanan"
+            "tl": "Pagkakaroon ng maraming kayamanan",
+            "ur": "زیادہ مال"
           }
         }
       ],
@@ -303,7 +338,8 @@
       "prompt": {
         "ar": "بماذا أمرنا الله سبحانه؟",
         "en": "What has Allah commanded us to do?",
-        "tl": "Ano ang iniutos sa atin ni Allah?"
+        "tl": "Ano ang iniutos sa atin ni Allah?",
+        "ur": "اللہ تعالیٰ نے ہمیں کس بات کا حکم دیا ہے؟"
       },
       "options": [
         {
@@ -311,7 +347,8 @@
           "text": {
             "ar": "بترك الدعاء",
             "en": "to give up supplication",
-            "tl": "na itigil ang pananalangin"
+            "tl": "na itigil ang pananalangin",
+            "ur": "دعا چھوڑ دینے کا"
           }
         },
         {
@@ -319,7 +356,8 @@
           "text": {
             "ar": "بدعائه، وجعله من أعظم العبادات",
             "en": "to call upon Him; He made supplication one of the great acts of worship",
-            "tl": "na manalangin sa Kanya; ginawa Niya itong isa sa pinakadakilang pagsamba"
+            "tl": "na manalangin sa Kanya; ginawa Niya itong isa sa pinakadakilang pagsamba",
+            "ur": "اس سے دعا کرنے کا، اور دعا کو اہم عبادات میں سے قرار دیا"
           }
         },
         {
@@ -327,7 +365,8 @@
           "text": {
             "ar": "بأن ندعو غيره",
             "en": "To call upon others besides Him",
-            "tl": "Na manalangin sa iba bukod sa Kanya"
+            "tl": "Na manalangin sa iba bukod sa Kanya",
+            "ur": "اس کے سوا دوسروں کو پکارنے کا"
           }
         }
       ],
@@ -345,7 +384,8 @@
       "prompt": {
         "ar": "لماذا أوجدنا الله في هذا الكون؟",
         "en": "Why did Allah create us in this universe?",
-        "tl": "Bakit tayo nilikha ng Allah sa mundong ito?"
+        "tl": "Bakit tayo nilikha ng Allah sa mundong ito?",
+        "ur": "اللہ نے ہمیں اس کائنات میں کیوں پیدا کیا؟"
       },
       "options": [
         {
@@ -353,7 +393,8 @@
           "text": {
             "ar": "عبثًا بلا حكمة",
             "en": "in vain, without wisdom",
-            "tl": "nang walang kabuluhan"
+            "tl": "nang walang kabuluhan",
+            "ur": "بے کار، بغیر کسی حکمت کے"
           }
         },
         {
@@ -361,7 +402,8 @@
           "text": {
             "ar": "للّهو واللعب",
             "en": "For amusement and play",
-            "tl": "Para sa libangan at laro"
+            "tl": "Para sa libangan at laro",
+            "ur": "کھیل کود کے لیے"
           }
         },
         {
@@ -369,7 +411,8 @@
           "text": {
             "ar": "لعبادته وحده لا شريك له",
             "en": "to worship Him alone without any partner",
-            "tl": "upang sambahin lamang Siya nang walang katambal"
+            "tl": "upang sambahin lamang Siya nang walang katambal",
+            "ur": "صرف اس کی عبادت کے لیے، جس کا کوئی شریک نہیں"
           }
         }
       ],
@@ -387,7 +430,8 @@
       "prompt": {
         "ar": "ضرورات الحياة التي حفظتها الشريعة:",
         "en": "The necessities of life that the Sharia preserves:",
-        "tl": "Ang mga pangangailangan ng buhay na pinapanatili ng Sharia:"
+        "tl": "Ang mga pangangailangan ng buhay na pinapanatili ng Sharia:",
+        "ur": "زندگی کی وہ ضرورتیں جن کی شریعت نے حفاظت کی ہے:"
       },
       "options": [
         {
@@ -395,7 +439,8 @@
           "text": {
             "ar": "الدين والنفس والعرض والعقل والمال",
             "en": "religion, life, honor, mind and property",
-            "tl": "relihiyon, sarili, karangalan, isipan at kayamanan"
+            "tl": "relihiyon, sarili, karangalan, isipan at kayamanan",
+            "ur": "دین، جان، عزت و آبرو، عقل اور مال"
           }
         },
         {
@@ -403,7 +448,8 @@
           "text": {
             "ar": "الطمأنينة والراحة والسرور",
             "en": "reassurance, comfort and delight",
-            "tl": "kapanatagan, kaginhawaan at kasiyahan"
+            "tl": "kapanatagan, kaginhawaan at kasiyahan",
+            "ur": "اطمینان، راحت اور خوشی"
           }
         },
         {
@@ -411,7 +457,8 @@
           "text": {
             "ar": "المال والجاه فقط",
             "en": "Wealth and status only",
-            "tl": "Kayamanan at katayuan lamang"
+            "tl": "Kayamanan at katayuan lamang",
+            "ur": "صرف مال اور مرتبہ"
           }
         }
       ],
@@ -430,7 +477,8 @@
       "prompt": {
         "ar": "مَن عاش متبعًا للأوامر الشرعية مجتنبًا للمحرمات:",
         "en": "Whoever follows the Sharia commandments and avoids its prohibitions:",
-        "tl": "Sinuman ang namuhay alinsunod sa Sharia at umiwas sa ipinagbabawal:"
+        "tl": "Sinuman ang namuhay alinsunod sa Sharia at umiwas sa ipinagbabawal:",
+        "ur": "جس نے شریعت کے احکام کی پابندی کرتے ہوئے اور حرام چیزوں سے بچتے ہوئے زندگی گزاری:"
       },
       "options": [
         {
@@ -438,7 +486,8 @@
           "text": {
             "ar": "ضيّع هذه الضرورات",
             "en": "loses these necessities",
-            "tl": "nawawala sa kanya ang mga ito"
+            "tl": "nawawala sa kanya ang mga ito",
+            "ur": "اس نے ان ضرورتوں کو ضائع کر دیا"
           }
         },
         {
@@ -446,7 +495,8 @@
           "text": {
             "ar": "حفظ هذه الضرورات وعاش سعيدًا مطمئنًا",
             "en": "preserves these necessities and lives a happy, peaceful life",
-            "tl": "napangalagaan ang mga pangangailangang ito at namumuhay nang masaya at payapa"
+            "tl": "napangalagaan ang mga pangangailangang ito at namumuhay nang masaya at payapa",
+            "ur": "اس نے ان ضرورتوں کی حفاظت کی اور سعادت اور اطمینان کی زندگی گزاری"
           }
         },
         {
@@ -454,7 +504,8 @@
           "text": {
             "ar": "لا فرق بينه وبين غيره",
             "en": "Is no different from anyone else",
-            "tl": "Walang pagkakaiba sa iba"
+            "tl": "Walang pagkakaiba sa iba",
+            "ur": "اس میں اور دوسروں میں کوئی فرق نہیں"
           }
         }
       ],
@@ -473,7 +524,8 @@
       "prompt": {
         "ar": "ماذا تبعث رابطة المسلم بربه؟",
         "en": "What does the Muslim’s bond with his Lord bring?",
-        "tl": "Ano ang dulot ng ugnayan ng Muslim sa kanyang Panginoon?"
+        "tl": "Ano ang dulot ng ugnayan ng Muslim sa kanyang Panginoon?",
+        "ur": "رب سے تعلق مسلمان کو کیا دیتا ہے؟"
       },
       "options": [
         {
@@ -481,7 +533,8 @@
           "text": {
             "ar": "ضرورات الحياة الخمس",
             "en": "the five necessities of life",
-            "tl": "ang limang pangangailangan ng buhay"
+            "tl": "ang limang pangangailangan ng buhay",
+            "ur": "زندگی کی پانچ ضرورتیں"
           }
         },
         {
@@ -489,7 +542,8 @@
           "text": {
             "ar": "الحزن والقلق",
             "en": "Sadness and worry",
-            "tl": "Kalungkutan at pag-aalala"
+            "tl": "Kalungkutan at pag-aalala",
+            "ur": "غم اور بے چینی"
           }
         },
         {
@@ -497,7 +551,8 @@
           "text": {
             "ar": "الطمأنينة والراحة النفسية والأمان والسرور",
             "en": "reassurance, spiritual comfort, safety and delight",
-            "tl": "kapanatagan, kaginhawaan ng sarili, katiwasayan at kasiyahan"
+            "tl": "kapanatagan, kaginhawaan ng sarili, katiwasayan at kasiyahan",
+            "ur": "اطمینان، دل کا سکون، امن اور خوشی"
           }
         }
       ],
@@ -517,7 +572,8 @@
       "prompt": {
         "ar": "صِل كل عبارة بما يتمّ معناها",
         "en": "Match each statement with what completes its meaning",
-        "tl": "Itugma ang bawat pahayag sa kukumpleto ng kahulugan nito"
+        "tl": "Itugma ang bawat pahayag sa kukumpleto ng kahulugan nito",
+        "ur": "ہر جملے کو اس حصے سے ملائیں جو اس کا مطلب پورا کرے"
       },
       "left": [
         {
@@ -525,7 +581,8 @@
           "text": {
             "ar": "هذه العلاقة العظيمة",
             "en": "This great relationship",
-            "tl": "Ang mahusay na ugnayan na ito"
+            "tl": "Ang mahusay na ugnayan na ito",
+            "ur": "یہ عظیم تعلق"
           }
         },
         {
@@ -533,7 +590,8 @@
           "text": {
             "ar": "المسلم الصالح",
             "en": "A true Muslim",
-            "tl": "Ang matuwid na Muslim"
+            "tl": "Ang matuwid na Muslim",
+            "ur": "نیکوکار مسلمان"
           }
         }
       ],
@@ -543,7 +601,8 @@
           "text": {
             "ar": "دائم الاحتياج إلى ربه، ودائم الدعاء بين يديه",
             "en": "is permanently in need of his Lord and always supplicates Him",
-            "tl": "ay palaging nangangailangan sa kanyang Panginoon at palaging nananalangin"
+            "tl": "ay palaging nangangailangan sa kanyang Panginoon at palaging nananalangin",
+            "ur": "ہمیشہ اپنے رب سے لو لگاتا ہے اور اس کے سامنے دست بدعا رہتا ہے"
           }
         },
         {
@@ -551,7 +610,8 @@
           "text": {
             "ar": "حالة وجدانية تحمل على التنعّم بعبادة الرحمن",
             "en": "is a spiritual state that makes the Muslim feel bliss in worshiping Allah",
-            "tl": "ay isang estado na humahantong sa pagtamasa ng pagsamba sa Pinakamaawain"
+            "tl": "ay isang estado na humahantong sa pagtamasa ng pagsamba sa Pinakamaawain",
+            "ur": "ایک وجدانی حالت ہے جو اللہ کی عبادت کو نعمت سمجھنے پر آمادہ کرتی ہے"
           }
         }
       ],

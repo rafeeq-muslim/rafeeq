@@ -404,7 +404,7 @@ with open(os.path.join(ROOT, 'quran_excerpts.json'), encoding='utf-8') as f:
 
 def excerpt_view(e):
     """The served form of a quran_excerpts.json entry: per language, the word span and the book's translation."""
-    return {lg: {k: v for k, v in e[lg].items() if k != 'shown'} for lg in ('ar', 'en', 'tl')}
+    return {lg: {k: v for k, v in e[lg].items() if k != 'shown'} for lg in ('ar', 'en', 'tl', 'ur') if lg in e}
 
 
 def attach_excerpts(docs):
@@ -431,17 +431,17 @@ def main():
         b.check_coverage(les)
     import edits  # reviewer-decided edits, after coverage (recorded in each lesson's `edited`)
     edits.apply({d['id']: d for d in out})
+    units = [dict(u) for u in UNITS]
+    import urdu   # Urdu after the build: the Urdu edition's text, with its edits recorded (PLT-03 R1)
+    urdu.apply(out, units)
     attach_excerpts(out)
     os.makedirs(os.path.join(ROOT, 'lessons'), exist_ok=True)
     for doc in out:
         with open(os.path.join(ROOT, 'lessons', f"{doc['id']}.json"), 'w', encoding='utf-8') as f:
             json.dump(doc, f, ensure_ascii=False, indent=2)
             f.write('\n')
-    units = []
-    for u in UNITS:
-        u = dict(u)
+    for u in units:
         u['lessons'] = [d['id'] for d in out if d['unit'] == u['id']]
-        units.append(u)
     with open(os.path.join(ROOT, 'units.json'), 'w', encoding='utf-8') as f:
         json.dump(units, f, ensure_ascii=False, indent=2)
         f.write('\n')
