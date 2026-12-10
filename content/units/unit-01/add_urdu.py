@@ -341,6 +341,20 @@ BY_ARABIC = {
     "أرفع يديّ وأكبّر": "دونوں ہاتھ اٹھا کر الله أكبر کہتا ہوں",
 }
 
+# IslamHouse, Urdu (2026-12-10). Wudu and prayer: the Urdu versions of the Arabic
+# «صفة الوضوء» (item 2846112) and «صفة الصلاة» (item 2844734), both with Urdu
+# subtitles. Al-Fatihah: the King Fahd Complex Urdu translation of the meanings,
+# read aloud (item 385256). Rejected: ur-sifat-alsalah.mp4, whose subtitles are Persian.
+MEDIA = {
+    "support_video": {
+        "wudu": "https://d1.islamhouse.com/data/ur/ih_books/single/risala_ur_Ablution_new.mp4",
+        "salah": "https://d1.islamhouse.com/data/ur/ih_videos/mp4/single/ur_Description_of_prayer.mp4",
+    },
+    "audio": {
+        "fatiha": ["https://d1.islamhouse.com/data/ur/ih_sounds/chain/Translation_of_alFatihahs_and_Ammah_Part_meanings/ur_001_AlFatiha.mp3"],
+    },
+}
+
 URDU_NOTE = ("Urdu (added 2026-12-10, PLT-03 R1): card texts are the Urdu edition of the book "
              "(content/tools/source/ur.txt), with corrections in each card's `edited.ur`; exercises, "
              "objectives, labels and adhkar meanings not printed in the Urdu edition were written for "
@@ -394,12 +408,9 @@ def main():
                 card["excerpt"]["ur"] = {"words": card["excerpt"]["en"]["words"],
                                          "translation": EXCERPTS[card["id"]]}
 
-    # No Urdu video or audio yet: the app falls back to English (PLT-03 R6).
-    for kind in unit["media"].values():
-        if isinstance(kind, dict):
-            for item in kind.values():
-                if isinstance(item, dict) and "ar" in item:
-                    item.setdefault("ur", None)
+    for kind, files in MEDIA.items():
+        for name, url in files.items():
+            unit["media"][kind][name]["ur"] = url
     unit["urdu_note"] = URDU_NOTE
 
     if missing:
