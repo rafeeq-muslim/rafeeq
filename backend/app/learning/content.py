@@ -61,10 +61,14 @@ def store() -> ContentStore:
     return s
 
 
+# Content may also carry Urdu (PLT-03 R1); a text object is still a text object then.
+TEXT_KEYS = frozenset((*LANGS, "ur"))
+
+
 def lang_view(node: Any, lang: str) -> Any:
-    """Keep only `lang` in every {ar,en,tl} object: what a learner reads."""
+    """Keep only `lang` in every {ar,en,tl} object (with or without `ur`): what a learner reads."""
     if isinstance(node, dict):
-        if node and set(node) <= set(LANGS):
+        if node and set(node) <= TEXT_KEYS:
             return node.get(lang, "")
         return {k: lang_view(v, lang) for k, v in node.items() if k not in _PRIVATE}
     if isinstance(node, list):
