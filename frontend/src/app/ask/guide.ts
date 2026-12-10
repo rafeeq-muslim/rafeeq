@@ -7,6 +7,7 @@
  * same summary is shown (LRN-07 R4).
  */
 import { api } from "@/app/lib/api"
+import { isRtl } from "@/app/i18n"
 import { levelOf, type ObjectiveState } from "@/app/learning/bkt"
 import { nextLesson, type Progress } from "@/app/learning/path"
 import { inReview } from "@/app/learning/review"
@@ -71,7 +72,7 @@ export const GUIDE_MAX_SENTENCES = 3
 export const GUIDE_MAX_WORDS = 30
 
 export function fixedMessage(s: Summary, lessons: Lesson[], t: (key: GuideKey, vars?: Record<string, string>) => string): string {
-  const sep = s.lang === "ar" ? "، " : ", "
+  const sep = isRtl(s.lang) ? "، " : ", "
   const label = new Map(lessons.flatMap((l) => l.objectives.map((o) => [o.id, o.label || l.title] as const)))
   const titles = new Map(lessons.map((l) => [l.id, l.title]))
   const names = (ids: string[]) => [...new Set(ids.map((id) => label.get(id)).filter((n): n is string => !!n))]

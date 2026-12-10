@@ -1,7 +1,8 @@
 /** Number-aware forms (issue #9: «سلسلتك 1 أيام» → «سلسلتك يوم واحد»).
  * Keys mirror the dictionary keys; categories are CLDR plural categories
  * from Intl.PluralRules. A missing category falls back to the plain string
- * in the dictionary. Tagalog uses the same word for one and many. */
+ * in the dictionary. Tagalog uses the same word for one and many; Urdu has
+ * one / other like English. */
 import type { Locale } from "./index"
 
 type Forms = Partial<Record<Intl.LDMLPluralRule, string>>
@@ -53,6 +54,15 @@ export const PLURALS: Partial<Record<Locale, Record<string, Forms>>> = {
     "ask.guide.masteredCount": { one: "You mastered 1 idea." },
     "ask.guide.reviewCount": { one: "1 idea needs a short review." },
     "home.org.soon": { one: "{name} in 1 minute" }, // PLT-09 R2
+  },
+  // PLT-03 (Urdu, 2026-12-10): one / other like English; the dictionary holds
+  // the plural. Needs native review like the rest of ur.ts.
+  ur: {
+    "home.reviewBody": { one: "1 مقصد جسے پختہ کرنا ہے" },
+    "lesson.streakBadge": { one: "سیکھنے کا 1 دن" },
+    "path.lessonsCount": { one: "1 سبق" },
+    "ask.guide.masteredCount": { one: "آپ نے 1 بات میں مہارت حاصل کی۔" },
+    "ask.guide.reviewCount": { one: "1 بات کو مختصر دہرائی کی ضرورت ہے۔" },
   },
 }
 

@@ -1694,4 +1694,7 @@ export const ar = {
   "ask.personalGeneral.title": "قد تختلف حالتك",
   "ask.personalGeneral.body": "يساعدك فيها إنسان من فريقنا، بسرّية وبلغتك.",
   "ask.personalGeneral.action": "اسأل إنسانًا الآن",
+  // --- PLT-03-URDU (plt-03-urdu-frontend): Urdu as the fourth language ---
+  "org.missing.f.ur": "مرشدة بالأردية",
+  "org.missing.m.ur": "مرشد بالأردية",
 } as const

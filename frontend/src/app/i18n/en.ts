@@ -1695,4 +1695,7 @@ export const en: Dict = {
   "ask.personalGeneral.title": "Your own situation may differ",
   "ask.personalGeneral.body": "A person from our team can help you with it privately, in your language.",
   "ask.personalGeneral.action": "Ask a person now",
+  // --- PLT-03-URDU (plt-03-urdu-frontend): Urdu as the fourth language ---
+  "org.missing.f.ur": "a sister mentor in Urdu",
+  "org.missing.m.ur": "a brother mentor in Urdu",
 }

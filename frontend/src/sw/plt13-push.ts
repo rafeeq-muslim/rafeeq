@@ -15,6 +15,7 @@ export const FALLBACK_TEXT = {
   ar: { title: "لحظة لك", body: "لديك درس قصير جاهز متى شئت" },
   en: { title: "A moment for you", body: "A short lesson is ready whenever you are" },
   tl: { title: "Sandali para sa iyo", body: "May maikling aralin na handa kapag gusto mo" },
+  ur: { title: "آپ کے لیے ایک لمحہ", body: "جب آپ چاہیں، ایک مختصر سبق تیار ہے" }, // PLT-03: needs native review
 } as const
 export type PushLocale = keyof typeof FALLBACK_TEXT
 

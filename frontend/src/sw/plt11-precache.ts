@@ -23,7 +23,8 @@ export const ON_DEMAND_GLOBS = [
   ...ROLE_CHUNKS.map((n) => `assets/${n}-*.js`),
   "assets/cities-data-*.js", // prayer-times city list (Qibla / city picker)
   "assets/amiri-quran-*", // Quran font: only when Quran text is shown
-  "fonts/**", // brand font (Thmanyah, not in the repo): each weight on first use
+  "fonts/**", // brand font (Thmanyah, not in the repo) and Urdu Nastaliq: on first use
+  "assets/ur-*.js", // PLT-03: the Urdu dictionary, fetched only by Urdu learners
 ]
 
 export const PRECACHE_GLOB_PATTERNS = ["**/*.{js,css,html,svg,woff2,png}"]

@@ -7,7 +7,7 @@ export type Me = {
   display_name: string
   username: string
   roles: string[]
-  locale: "ar" | "en" | "tl"
+  locale: "ar" | "en" | "tl" | "ur"
   two_factor_enabled: boolean
   email_hint: string | null
   gender: string | null

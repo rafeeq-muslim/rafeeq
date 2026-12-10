@@ -13,6 +13,7 @@ import { LOCALES, dirOf, num, translate, type Key } from "@/app/i18n"
 import { ar } from "@/app/i18n/ar"
 import { en } from "@/app/i18n/en"
 import { tl } from "@/app/i18n/tl"
+import { ur } from "@/app/i18n/ur"
 import { useAuth, type Me as MeUser } from "@/app/stores/auth"
 import { guessLocale, useDevice } from "@/app/stores/device"
 import { useLearning } from "@/app/stores/learning"
@@ -175,7 +176,7 @@ describe("plt-01-r1 the first screen asks only for the language, the device's on
   })
 
   it("plt01_r1_each_language_is_written_in_its_own_script", () => {
-    expect(LOCALES.map((l) => l.label)).toEqual(["العربية", "English", "Tagalog"])
+    expect(LOCALES.map((l) => l.label)).toEqual(["العربية", "English", "Tagalog", "اردو"])
   })
 })
 
@@ -331,7 +332,7 @@ describe("plt-03 languages and direction", () => {
   })
 
   it("plt03_r2_arabic_is_right_to_left_and_the_back_arrow_points_right", () => {
-    expect(LOCALES.map((l) => dirOf(l.code))).toEqual(["rtl", "ltr", "ltr"])
+    expect(LOCALES.map((l) => dirOf(l.code))).toEqual(["rtl", "ltr", "ltr", "rtl"])
     wrap(<Privacy />, "/privacy", "/privacy")
     expect(document.documentElement.dir).toBe("rtl")
     const back = screen.getByRole("button", { name: ar_("common.back") })
@@ -367,7 +368,7 @@ describe("plt-03 languages and direction", () => {
     expect(num(244)).toBe("244")
     expect(translate("ar", "practice.qibla.degrees", { deg: num(244) })).toContain("244°")
     const arabicIndic = /[٠-٩۰-۹]/
-    for (const d of [ar, en, tl]) expect(Object.values(d).filter((s) => arabicIndic.test(s))).toEqual([])
+    for (const d of [ar, en, tl, ur]) expect(Object.values(d).filter((s) => arabicIndic.test(s))).toEqual([])
   })
 
   it("plt03_r6_a_missing_tagalog_string_shows_in_english_never_a_code", () => {
@@ -399,7 +400,7 @@ describe("plt-05-r1 a short privacy policy, before any data and without an accou
   it("plt05_r1_policy_exists_in_all_three_languages", () => {
     const keys = Object.keys(ar).filter((k) => k.startsWith("policy.")) as Key[]
     expect(keys.length).toBeGreaterThan(18)
-    for (const d of [en, tl]) expect(keys.filter((k) => !d[k])).toEqual([])
+    for (const d of [en, tl, ur]) expect(keys.filter((k) => !d[k])).toEqual([])
   })
 
   // Every host the CSP lets the browser fetch media from (infra/web.security-headers.inc
@@ -407,7 +408,7 @@ describe("plt-05-r1 a short privacy policy, before any data and without an accou
   const MEDIA_HOSTS = ["files.quranpedia.net", "d1.islamhouse.com", "d.quranenc.com", "ih-download.islamenc.com"]
 
   it("plt05_r1_policy_names_every_media_host_and_what_the_site_sees_in_all_three_languages", () => {
-    const sees = { ar: /عنوان IP/, en: /IP address/, tl: /IP address/ }
+    const sees = { ar: /عنوان IP/, en: /IP address/, tl: /IP address/, ur: /IP ایڈریس/ }
     for (const { code } of LOCALES) {
       const body = translate(code, "policy.media.body")
       for (const host of MEDIA_HOSTS) expect(body, `${code} ${host}`).toContain(host)
@@ -426,7 +427,7 @@ describe("plt-05-r1 a short privacy policy, before any data and without an accou
   })
 
   it("plt05_r1_policy_says_where_data_is_hosted_in_all_three_languages", () => {
-    const own = { ar: "خادم رفيق نفسه", en: "Rafeeq's own server", tl: "sariling server ng Rafeeq" }
+    const own = { ar: "خادم رفيق نفسه", en: "Rafeeq's own server", tl: "sariling server ng Rafeeq", ur: "«رفیق» کے اپنے سرور" }
     for (const { code } of LOCALES) {
       const body = translate(code, "policy.hosting.body")
       expect(body, code).toContain(own[code as keyof typeof own])
@@ -451,6 +452,7 @@ describe("plt-05-r1 a short privacy policy, before any data and without an accou
       ar: ["محادثتك مع المساعد", "التبويب", "لا تُحفظ في خادمنا", "الخروج السريع", "مسح بيانات جهازك", "تسجيل الخروج", "يوم بلا استعمال"],
       en: ["conversation with the assistant", "browser tab", "never kept on our server", "quick exit", "erasing this device's data", "signing out", "a day without use"],
       tl: ["usapan mo sa assistant", "tab na ito ng browser", "hindi kailanman itinatago sa aming server", "mabilisang paglabas", "pagbura ng data ng device", "pag-sign out", "isang araw na hindi ginagamit"],
+      ur: ["اسسٹنٹ کے ساتھ آپ کی گفتگو", "براؤزر ٹیب", "ہمارے سرور پر کبھی محفوظ نہیں", "فوری اخراج", "اس آلے کا ڈیٹا مٹانا", "سائن آؤٹ", "ایک دن استعمال نہ کرنے"],
     }
     for (const { code } of LOCALES) {
       const line = translate(code, "policy.device.ask")

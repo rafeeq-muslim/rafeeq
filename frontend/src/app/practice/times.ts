@@ -102,7 +102,7 @@ export function currentPrayer(times: DayTimes, now: Date): PrayerKey | null {
   return cur
 }
 
-const LOCALE_TAG: Record<string, string> = { ar: "ar-u-nu-latn", en: "en-US", tl: "fil-PH" }
+const LOCALE_TAG: Record<string, string> = { ar: "ar-u-nu-latn", en: "en-US", tl: "fil-PH", ur: "ur-PK-u-nu-latn" }
 
 /** «4:30» in the city's zone, Latin digits, 12-hour without the day period. */
 export function formatTime(d: Date, tz: string): string {

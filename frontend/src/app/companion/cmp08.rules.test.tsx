@@ -435,7 +435,7 @@ describe("cmp-08-r4 the team sees who applied and decides", () => {
 describe("cmp-08-r6 the privacy policy says what an application keeps and for how long", () => {
   it("cmp08_r6_the_policy_section_exists_in_three_languages_with_the_90_days", () => {
     expect(POLICY_SECTIONS).toContain("apply")
-    const words = { ar: ["بريدك", "منسّق", "فورًا"], en: ["email", "coordinator", "at once"], tl: ["email", "coordinator", "agad"] }
+    const words = { ar: ["بريدك", "منسّق", "فورًا"], en: ["email", "coordinator", "at once"], tl: ["email", "coordinator", "agad"], ur: ["ای میل", "کوآرڈینیٹر", "فوراً"] }
     for (const { code } of LOCALES) {
       const body = translate(code, "policy.apply.body")
       expect(body.match(/90/g), code).toHaveLength(2)
