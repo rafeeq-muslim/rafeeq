@@ -10,7 +10,7 @@
 | --- | --- |
 | `quran_excerpts.json` | Verses the book quotes only in part (12 cards: 2 in unit 1, 10 in units 2–6): the word span of the stored verse to show per language, and the book's own translation of the quoted part; read by both builders and checked by both checkers |
 | `objective_labels.json` | The learner's name for every objective of units 1–6 (ar/en/tl), read by both builders; a missing name stops the build |
-| `units/unit-01/unit.json` | Unit 1 «دليل اليوم الأول» (LRN-01): 7 lessons, 21 learning objectives, 39 cards, 43 exercises, in Arabic, English and Filipino |
+| `units/unit-01/unit.json` | Unit 1 «دليل اليوم الأول» (LRN-01): 7 lessons, 21 learning objectives, 39 cards, 43 exercises, in Arabic, English and Filipino, plus Urdu (`units/unit-01/add_urdu.py`, PLT-03) |
 | `units/unit-01/images/` | 21 step photos from the Arabic edition (WebP, transparent background, no text), about 0.6 MB |
 | `units/unit-01/build_unit.py` | How `unit.json` was built from the book's site text (needs the git-ignored source texts) |
 | `check_content.py` | Checker: run it after every edit |
@@ -30,7 +30,7 @@ python3 content/check_content.py --learner-content   # KNW-05 R2: verse/hadith r
 
 ## File format (`unit.json`)
 
-Every user-facing text is an object `{"ar": …, "en": …, "tl": …}`.
+Every user-facing text is an object `{"ar": …, "en": …, "tl": …}`, with `"ur": …` in every text of a unit or in none (PLT-03 R6: missing Urdu shows the English). The required and optional languages come from `backend/app/core/langs.py` (`LANGS`, `FALLBACK`); `check_content.py` reads them from there.
 
 | Field | Meaning |
 | --- | --- |
@@ -84,6 +84,7 @@ from a card, with its reference), `sheet_vs_site.txt` (all wording differences s
 | --- | --- |
 | Arabic, English | The aligned Arabic/English spreadsheet of «المختصر المفيد للمسلم الجديد» supplied by the coordinator (258 rows; `page_number` 1–10). Not committed. |
 | Filipino (tl) | The book's official site, page `/Filipino` (saved 2026-10-05) |
+| Urdu (ur) | The book's Urdu edition on the official site (`tools/source/ur.txt`), added after the build by `tools/urdu.py` (PLT-03 R1); written for native review |
 | Step photos | The official site, page `/` (Arabic), wudu tabs 2–8 and prayer tabs 2–13 |
 
 The coordinator asked to prefer the spreadsheet wording where it differs from the site. It agrees with the

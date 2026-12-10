@@ -1,8 +1,9 @@
 /** Presentation helpers for Companion screens: Latin digits everywhere
  * (brand guide), dates with month names in each language (copy.md). */
 import { LOCALES, type Locale } from "@/app/i18n"
+import { dateTag } from "@/app/i18n/langs"
 
-const intlLocale = (l: Locale) => (l === "ar" ? "ar-u-nu-latn" : l === "tl" ? "fil" : l === "ur" ? "ur-u-nu-latn" : "en")
+const intlLocale = (l: Locale) => dateTag(l)
 
 /** «منذ 20 دقيقة» / "20 minutes ago". */
 export function ago(iso: string, locale: Locale, now = Date.now()): string {

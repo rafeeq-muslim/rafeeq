@@ -1,13 +1,14 @@
 /** Signed-in account (PLT-02). The access token lives in memory only; the
  * refresh token is an httpOnly cookie the page cannot read. */
 import { create } from "zustand"
+import type { Locale } from "@/app/i18n/langs"
 
 export type Me = {
   id: string
   display_name: string
   username: string
   roles: string[]
-  locale: "ar" | "en" | "tl" | "ur"
+  locale: Locale
   two_factor_enabled: boolean
   email_hint: string | null
   gender: string | null

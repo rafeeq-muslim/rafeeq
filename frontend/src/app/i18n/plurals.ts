@@ -3,10 +3,11 @@
  * from Intl.PluralRules. A missing category falls back to the plain string
  * in the dictionary. Tagalog uses the same word for one and many; Urdu has
  * one / other like English. */
-import type { Locale } from "./index"
+import { intlLang, type Locale } from "./langs"
 
 type Forms = Partial<Record<Intl.LDMLPluralRule, string>>
 
+// langs-subset: only languages whose counted words change form; the rest use the plain string.
 export const PLURALS: Partial<Record<Locale, Record<string, Forms>>> = {
   ar: {
     "streak.days": { one: "سلسلتك يوم واحد", two: "سلسلتك يومان", few: "سلسلتك {n} أيام", many: "سلسلتك {n} يومًا", other: "سلسلتك {n} يوم" },
@@ -71,6 +72,6 @@ const rules = new Map<Locale, Intl.PluralRules>()
 export function pluralForm(locale: Locale, key: string, n: number): string | undefined {
   const forms = PLURALS[locale]?.[key]
   if (!forms) return undefined
-  if (!rules.has(locale)) rules.set(locale, new Intl.PluralRules(locale === "tl" ? "fil" : locale))
+  if (!rules.has(locale)) rules.set(locale, new Intl.PluralRules(intlLang(locale)))
   return forms[rules.get(locale)!.select(n)]
 }

@@ -1697,4 +1697,6 @@ export const ar = {
   // --- PLT-03-URDU (plt-03-urdu-frontend): Urdu as the fourth language ---
   "org.missing.f.ur": "مرشدة بالأردية",
   "org.missing.m.ur": "مرشد بالأردية",
+  // --- PLT-03-UNIVERSAL (plt-03-urdu-universal): a language whose text falls back (R6) ---
+  "practice.adhkar.meaningFallback": "معنى الأذكار بلغتك لم يتوفر بعد، فيظهر بالإنجليزية. استمع إلى النص العربي وردّده.",
 } as const

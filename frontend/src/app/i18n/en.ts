@@ -1698,4 +1698,6 @@ export const en: Dict = {
   // --- PLT-03-URDU (plt-03-urdu-frontend): Urdu as the fourth language ---
   "org.missing.f.ur": "a sister mentor in Urdu",
   "org.missing.m.ur": "a brother mentor in Urdu",
+  // --- PLT-03-UNIVERSAL (plt-03-urdu-universal): a language whose text falls back (R6) ---
+  "practice.adhkar.meaningFallback": "The meaning in your language is not available yet, so it is shown in English. Listen to the Arabic and repeat it.",
 }

@@ -14,6 +14,7 @@ import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Skeleton } from "@/components/ui/skeleton"
 import { useT, type Key } from "@/app/i18n"
+import { FALLBACK } from "@/app/i18n/langs"
 import { useDevice } from "@/app/stores/device"
 import { VerseBlock } from "@/app/lesson/VerseBlock"
 import { useAdhkarChapter, useAdhkarIndex, useNow, useRamadan, type Dhikr } from "./api"
@@ -142,6 +143,8 @@ export function AdhkarChapterScreen() {
       <BackBar title={q.data ? <bdi dir="auto">{q.data.title}</bdi> : t("practice.adhkar")} to="/practice/adhkar" />
       <div className="flex flex-col gap-4 px-4 pt-4 pb-10">
         {locale === "tl" && <p className="rounded-md bg-muted p-3 text-label text-muted-foreground">{t("practice.adhkar.noTagalog")}</p>}
+        {/* PLT-03 R6: no machine-translated meanings (PRC-07 R3); a fallback language reads the English one. */}
+        {FALLBACK[locale] && <p className="rounded-md bg-muted p-3 text-label text-muted-foreground">{t("practice.adhkar.meaningFallback")}</p>}
         {q.isLoading && <Skeleton className="h-48 rounded-card" />}
         {unreachable(q) && <p className="text-body text-muted-foreground">{t("common.offline")}</p>}{/* PLT-15 R3 */}
         {q.data && q.data.items.length === 0 && <p className="text-body text-muted-foreground">{t("practice.adhkar.inReview")}</p>}

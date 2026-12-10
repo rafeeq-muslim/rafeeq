@@ -104,7 +104,7 @@ def _connectors() -> dict[str, Connector]:
                 "islamic_content",
                 {"ar": "موسوعة المحتوى الإسلامي", "default": "Islamic Content Encyclopedia"},
                 frozenset({"islamenc.com"}),
-                frozenset({"ar", "en", "tl"}),  # no Urdu edition known (PLT-03): Urdu questions skip it
+                frozenset({"ar", "en", "tl"}),  # langs-subset: no Urdu edition known (PLT-03): Urdu questions skip it
                 islamic_content,
                 "All rights reserved; search disallowed by robots.txt; data access to request",
             ),

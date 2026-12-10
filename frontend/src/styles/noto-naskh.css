@@ -1,5 +1,6 @@
 /* PLT-11 R3: Noto Naskh Arabic (variable, SIL OFL 1.1) with only the subsets a
-   screen can show: Arabic, Latin and Latin Extended (for Tagalog and English).
+   screen can show: Arabic, Latin and Latin Extended (for Tagalog and English;
+   Urdu text uses Noto Nastaliq Urdu, styles/urdu.css).
    The package's math and symbols subsets are left out of the bundle. Same
    @font-face rules as "@fontsource-variable/noto-naskh-arabic" otherwise. */
 /* noto-naskh-arabic-arabic-wght-normal */

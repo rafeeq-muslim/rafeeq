@@ -14,7 +14,7 @@ from app.knowledge.eval.grade import question_verdict
 from app.knowledge.models import EvalAnswer, EvalRun
 
 LIMITS = [
-    "Answers come only from the indexed sources in the asker's language; Tagalog has fewer passages, so more apologies are expected there.",
+    "Answers come only from the indexed sources in the asker's language; Tagalog and Urdu have fewer passages, so more apologies are expected there.",
     "The code checks cannot detect a verse or hadith written by the model from outside the retrieved passages without quotation marks; the Sharia reviewer reads every Arabic answer for this (plan §4.6 check 7).",
     "Content verdicts on normal questions are the Sharia reviewer's; until given they are 'pending review' and never counted as passed.",
     "The bare model's verdicts are manual (plan §5.7); the hints shown are automatic heuristics only.",

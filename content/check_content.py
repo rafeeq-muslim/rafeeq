@@ -26,9 +26,25 @@ import sys
 import unicodedata
 from pathlib import Path
 
-LANGS = ("ar", "en", "tl")
-# Added later (PLT-03 R1): a unit either has Urdu in every text or in none (PLT-03 R6 falls back to English).
-OPTIONAL_LANGS = ("ur",)
+
+
+def _app_langs():
+    """backend/app/core/langs.py, the one list of the app's languages (PLT-03).
+    Loaded by path: this checker runs with a bare python3, without the backend's packages."""
+    import importlib.util
+
+    path = Path(__file__).resolve().parent.parent / "backend" / "app" / "core" / "langs.py"
+    spec = importlib.util.spec_from_file_location("rafeeq_app_langs", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+_APP = _app_langs()
+# Every unit has every language that has no fallback; a language that falls back
+# (Urdu -> English, PLT-03 R6) is in every text of a unit or in none.
+LANGS = tuple(lg for lg in _APP.LANGS if lg not in _APP.FALLBACK)
+OPTIONAL_LANGS = tuple(lg for lg in _APP.LANGS if lg in _APP.FALLBACK)
 # Latin spellings of adhkar and Quran that must never be shown.
 TRANSLITERATION = re.compile(
     r"allahu\s*-?\s*a?kbar|allahukbar|subh[aā]n|sami[‘'`ʿ]?\s*-?\s*allah|rabban[aā]|rabbi\s*-?\s*ighfir|"
@@ -303,7 +319,7 @@ def main(path, corpus=None, glossary=None):
         for lang in langs:
             if not text.get(lang, "").strip():
                 errors.append(f"{where}: empty {lang} text")
-        for lang in ("en", "tl", "ur"):  # ur (PLT-03): no Latin transliteration in Urdu text either
+        for lang in (lg for lg in _APP.LANGS if lg != "ar"):  # no Latin transliteration in any translation
             m = TRANSLITERATION.search(text.get(lang, ""))
             if m:
                 errors.append(f"{where}: transliteration in {lang}: {m.group(0)!r}")

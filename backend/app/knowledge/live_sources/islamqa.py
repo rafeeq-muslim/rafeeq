@@ -11,7 +11,8 @@ disallows only /_next/). No key. Checked from this backend on 2026-10-06:
               "source": {"title"}, "updatedAt", ...}
 
 Canonical page: https://islamqa.info/{lang}/answers/{reference}. Languages
-used here: ar, en (the site has no Tagalog).
+used here: ar, en (the site has no Tagalog; its Urdu edition is not
+added while the permission request is pending, PLT-03).
 
 ⚠️ Licence: the Terms of Use allow personal, non-commercial use; Rafeeq's
 use is an owner decision (2026-10-05) with the permission request still to

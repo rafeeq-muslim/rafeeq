@@ -11,6 +11,7 @@
  * R4: everything is formatted in the CITY's time zone, never the device's.
  */
 import { CalculationMethod, Coordinates, PrayerTimes, Qibla, Rounding } from "adhan"
+import { dateTag } from "@/app/i18n/langs"
 
 export type PrayerKey = "fajr" | "dhuhr" | "asr" | "maghrib" | "isha"
 export type TimeKey = PrayerKey | "sunrise"
@@ -102,7 +103,6 @@ export function currentPrayer(times: DayTimes, now: Date): PrayerKey | null {
   return cur
 }
 
-const LOCALE_TAG: Record<string, string> = { ar: "ar-u-nu-latn", en: "en-US", tl: "fil-PH", ur: "ur-PK-u-nu-latn" }
 
 /** «4:30» in the city's zone, Latin digits, 12-hour without the day period. */
 export function formatTime(d: Date, tz: string): string {
@@ -116,7 +116,7 @@ export function formatTime(d: Date, tz: string): string {
 
 /** «4:30 ص» / «4:30 AM» in the city's zone, Latin digits. */
 export function formatTimeFull(d: Date, tz: string, locale: string): string {
-  return new Intl.DateTimeFormat(LOCALE_TAG[locale] ?? "en-US", { timeZone: tz, hour: "numeric", minute: "2-digit", hour12: true }).format(d)
+  return new Intl.DateTimeFormat(dateTag(locale), { timeZone: tz, hour: "numeric", minute: "2-digit", hour12: true }).format(d)
 }
 
 export function splitDuration(ms: number): { h: number; m: number } {

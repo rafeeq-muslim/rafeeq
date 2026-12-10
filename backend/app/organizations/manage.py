@@ -107,7 +107,7 @@ async def dashboard(
     org_id: uuid.UUID,
     session: Session,
     user: CurrentUser,
-    lang: Annotated[Literal["ar", "en", "tl", "ur", "other"] | None, Query()] = None,
+    lang: Annotated[Lang | Literal["other"] | None, Query()] = None,
 ) -> dict:
     """R1: counts and shares only. R5: `lang` is the only split."""
     await coordinator_of(session, user, org_id)

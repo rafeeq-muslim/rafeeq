@@ -24,11 +24,12 @@ import time
 from collections.abc import Iterator
 from pathlib import Path
 
+from app.core.langs import LANGS as APP_LANGS
 from app.knowledge.sources._common import SOURCES_DIR, iso_from_mtime, make_passage, strip_html, write_jsonl
 
 SOURCE_ID = "hadeethenc"
 API = "https://hadeethenc.com/api/v1"
-LANGS = ("ar", "en", "tl", "ur")
+LANGS = APP_LANGS  # HadeethEnc has every app language (Urdu checked 2026-12-10, PLT-03)
 RATE = 4.0  # requests per second, kept under the 5 req/s ceiling
 BATCH = 50  # ids per /hadeeths/multiple/ call (50 verified 2026-10-05)
 

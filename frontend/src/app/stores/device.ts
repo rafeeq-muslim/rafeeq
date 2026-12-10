@@ -5,6 +5,7 @@
 import { create } from "zustand"
 import { persist } from "zustand/middleware"
 import type { Locale } from "@/app/i18n"
+import { LANGS, LANG_INFO } from "@/app/i18n/langs"
 
 export type City = { id: string; name: Record<string, string>; country: string; lat: number; lng: number; tz: string }
 /** PLT-04: light, dark, or "system" (follow the device's own setting). */
@@ -46,11 +47,8 @@ const newId = () =>
 /** PLT-01 R1: the device's language, suggested on the first screen. */
 export function guessLocale(language = typeof navigator !== "undefined" ? navigator.language : "ar"): Locale {
   const l = (language || "ar").toLowerCase()
-  if (l.startsWith("ar")) return "ar"
-  if (l.startsWith("tl") || l.startsWith("fil")) return "tl"
-  if (l.startsWith("ur")) return "ur" // PLT-01 R1: «اردو» suggested on an Urdu phone
-  if (l.startsWith("en")) return "en"
-  return "ar"
+  // Every app language by its code or another name the device may give it (fil for Tagalog).
+  return LANGS.find((code) => [code, ...LANG_INFO[code].device].some((p) => l.startsWith(p))) ?? "ar"
 }
 
 export const useDevice = create<DeviceState>()(

@@ -9,6 +9,7 @@ import { TooltipProvider } from "@/components/ui/tooltip"
 import { Toaster } from "@/components/ui/sonner"
 import { AppShell, type NavKey } from "@/components/rafeeq"
 import { LOCALES, useT } from "@/app/i18n"
+import { LANG_INFO } from "@/app/i18n/langs"
 import { useDevice } from "@/app/stores/device"
 import { useGuideTracker } from "@/app/guide/useGuide"
 import { flushEvents } from "@/app/lib/api"
@@ -66,7 +67,8 @@ export function useDocumentLocale() {
   React.useEffect(() => {
     document.documentElement.lang = locale
     document.documentElement.dir = dir
-    document.title = discreet ? "Notes" : locale === "ar" ? "رفيق" : locale === "ur" ? "رفیق" : "Rafeeq"
+    // PLT-05 R3: «Notes» in every language in discreet mode.
+    document.title = discreet ? "Notes" : LANG_INFO[locale].appName
   }, [locale, dir, discreet])
   // PLT-05 R3 / PLT-06 R6: the service worker picks a neutral notification icon.
   React.useEffect(() => void saveDiscreet(discreet), [discreet])

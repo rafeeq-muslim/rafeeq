@@ -42,14 +42,12 @@ import { Create, SignIn } from "@/app/pages/Account"
 import { Input } from "@/components/ui/input"
 import { Field, FieldError, FieldLabel } from "@/components/ui/field"
 import { OrgQuestion } from "@/app/org/OrgQuestion"
+import { linkLocale } from "@/app/i18n/langs"
 
 type Step = "lang" | "intro" | "org" | "placement" | "signin" | "create"
 
-/** R2: only a known language code is taken from a link. */
-export function linkLocale(search: URLSearchParams): Locale | null {
-  const l = search.get("lang")
-  return LOCALES.some((x) => x.code === l) ? (l as Locale) : null
-}
+/** R2: only a known language code is taken from a link (shared with /mentor-apply, i18n/langs.ts). */
+export { linkLocale }
 
 /** ORG-01 R1: an organisation's code, if the link has a well-formed one. */
 export function linkOrgCode(search: URLSearchParams): string | null {

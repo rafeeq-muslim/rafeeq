@@ -2,7 +2,8 @@
 
 Used now for ONE book: «المختصر المفيد للمسلم الجديد — الطبعة الأولى» / "NEW MUSLIM GUIDELINE"
 (Muhammad al-Shahri, 1441 H / 2020), enc book 160, Arabic + English. It is the book the learning
-path is built on (LRN-01). The enc site has no Tagalog edition of it (verified 2026-10-05).
+path is built on (LRN-01). The enc site has no Tagalog edition of it (verified 2026-10-05);
+it has an Urdu one (`languages` lists `ur`, checked 2026-12-10, PLT-03), fetched with English.
 
 API (linked as "API Docs" from enc.islamhouse.com; Postman 5211979/2s8YzMZ6Fu), base https://cnt.islamhouse.com/api/v1:
   GET books/book-info/{id}?locale=ar                 -> {"data": {id, title, languages[], ...}, "meta": {"total_pages"}}
@@ -31,7 +32,7 @@ from app.knowledge.sources._common import SOURCES_DIR, iso_from_mtime, split_pas
 
 SOURCE_ID = "islamhouse_enc"
 API = "https://cnt.islamhouse.com/api/v1"
-BOOKS = {160: ("en",)}  # book id -> translation languages to fetch alongside Arabic
+BOOKS = {160: ("en", "ur")}  # book id -> translation languages to fetch alongside Arabic (a raw dir without ur yields no ur passages)
 
 
 def fetch(raw_dir: Path) -> None:
