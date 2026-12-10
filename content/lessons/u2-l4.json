@@ -5,7 +5,8 @@
   "title": {
     "ar": "القرآن كلام ربي",
     "en": "The Qur’an Is the Word of My Lord",
-    "tl": "Ang Qur’an ay Salita ng Aking Panginoon"
+    "tl": "Ang Qur’an ay Salita ng Aking Panginoon",
+    "ur": "قرآن کریم میرے رب کا کلام ہے"
   },
   "source": {
     "site_section": "القرآن كلام ربي",
@@ -17,7 +18,8 @@
   "review_status": {
     "ar": "in_review",
     "en": "in_review",
-    "tl": "in_review"
+    "tl": "in_review",
+    "ur": "in_review"
   },
   "cards": [
     {
@@ -26,7 +28,8 @@
       "text": {
         "ar": "قال تعالى:",
         "en": "Allah Almighty says:",
-        "tl": "Sinabi ng Allah:"
+        "tl": "Sinabi ng Allah:",
+        "ur": "اللہ تعالیٰ کا فرمان ہے:"
       },
       "image_url": null,
       "quran": {
@@ -44,7 +47,8 @@
       "text": {
         "ar": "القرآن الكريم هو كلام الله تعالى الذي أنزله على نبيه محمد ﷺ ليُخرج الناس من الظلمات إلى النور ويهديهم إلى الصراط المستقيم.",
         "en": "The noble Qur'an is the word of Allah Almighty which He revealed to His Prophet Muhammad (pbuh) to bring mankind out of darknesses into the light and guide them to the straight path.",
-        "tl": "Ang Maluwalhating Qur’an ay salita ng Allah na ipinahayag Niya kay propeta Muhammad ﷺ upang hanguin ang mga tao mula sa kadiliman tungo sa liwanag at sa matuwid na landas."
+        "tl": "Ang Maluwalhating Qur’an ay salita ng Allah na ipinahayag Niya kay propeta Muhammad ﷺ upang hanguin ang mga tao mula sa kadiliman tungo sa liwanag at sa matuwid na landas.",
+        "ur": "قرآن کریم اللہ تعالیٰ کا کلام ہے جسے اس نے اپنے نبی محمد صلی اللہ علیہ و سلم پر اتارا تاکہ لوگوں کو تاریکیوں سے نکال کر روشنی کی جانب لے آئیں اور انہیں سیدھی راہ دکھا دیں۔"
       },
       "image_url": null,
       "quran": null,
@@ -56,7 +60,8 @@
       "text": {
         "ar": "من قرأهُ حصل له أجرٌ عظيم، ومن عملَ بهدْيهِ سَلَكَ الطريق القويم.",
         "en": "Whoever reads it earns a great reward, and whoever acts upon its guidance is on the true path.",
-        "tl": "Sinuman ang magbasa nito ay makakatamo ng dakilang gantimpala, at sinuman ang gawing patnubay ang Qur’an ay katotohanang tinahak niya ang matuwid na landas."
+        "tl": "Sinuman ang magbasa nito ay makakatamo ng dakilang gantimpala, at sinuman ang gawing patnubay ang Qur’an ay katotohanang tinahak niya ang matuwid na landas.",
+        "ur": "اسے پڑھنے والے کو بڑا اجر و ثواب ملتا ہے اور اس کے بتائے ہوئے راہ ہدایت پر عمل کرنے والا ہی دراصل سچائی کی راہ پر گامزن ہے۔"
       },
       "image_url": null,
       "quran": null,
@@ -69,12 +74,14 @@
       "text": {
         "ar": "يعرف أن القرآن كلام الله أنزله على نبيه محمد ﷺ",
         "en": "Knows that the Qur’an is the word of Allah, revealed to His Prophet Muhammad ﷺ",
-        "tl": "Alam na ang Qur’an ay salita ng Allah na ipinahayag kay Propeta Muhammad ﷺ"
+        "tl": "Alam na ang Qur’an ay salita ng Allah na ipinahayag kay Propeta Muhammad ﷺ",
+        "ur": "جانتا ہے کہ قرآن اللہ کا کلام ہے جسے اس نے اپنے نبی محمد ﷺ پر اتارا"
       },
       "label": {
         "ar": "القرآن كلام الله",
         "en": "The Quran, the word of Allah",
-        "tl": "Ang Quran, ang salita ni Allah"
+        "tl": "Ang Quran, ang salita ni Allah",
+        "ur": "قرآن اللہ کا کلام ہے"
       },
       "cards": [
         "u2-l4-c2",
@@ -87,12 +94,14 @@
       "text": {
         "ar": "يعرف لماذا أنزل الله القرآن",
         "en": "Knows why Allah revealed the Qur’an",
-        "tl": "Alam kung bakit ipinahayag ng Allah ang Qur’an"
+        "tl": "Alam kung bakit ipinahayag ng Allah ang Qur’an",
+        "ur": "جانتا ہے کہ اللہ نے قرآن کیوں اتارا"
       },
       "label": {
         "ar": "لماذا أنزل الله القرآن",
         "en": "Why Allah sent down the Quran",
-        "tl": "Kung bakit ipinahayag ni Allah ang Quran"
+        "tl": "Kung bakit ipinahayag ni Allah ang Quran",
+        "ur": "اللہ نے قرآن کیوں اتارا"
       },
       "cards": [
         "u2-l4-c2"
@@ -104,12 +113,14 @@
       "text": {
         "ar": "يعرف فضل قراءة القرآن والعمل بهديه",
         "en": "Knows the reward of reading the Qur’an and acting upon its guidance",
-        "tl": "Alam ang gantimpala ng pagbasa ng Qur’an at pagsunod sa patnubay nito"
+        "tl": "Alam ang gantimpala ng pagbasa ng Qur’an at pagsunod sa patnubay nito",
+        "ur": "قرآن پڑھنے اور اس کی ہدایت پر عمل کرنے کی فضیلت جانتا ہے"
       },
       "label": {
         "ar": "فضل قراءة القرآن والعمل به",
         "en": "The virtue of reading the Quran and following it",
-        "tl": "Ang kabutihan ng pagbasa sa Quran at pagsunod dito"
+        "tl": "Ang kabutihan ng pagbasa sa Quran at pagsunod dito",
+        "ur": "قرآن پڑھنے اور اس پر عمل کرنے کی فضیلت"
       },
       "cards": [
         "u2-l4-c3"
@@ -131,7 +142,8 @@
       "prompt": {
         "ar": "القرآن الكريم هو:",
         "en": "The Noble Qur’an is:",
-        "tl": "Ang Maluwalhating Qur’an ay:"
+        "tl": "Ang Maluwalhating Qur’an ay:",
+        "ur": "قرآن کریم کیا ہے؟"
       },
       "options": [
         {
@@ -139,7 +151,8 @@
           "text": {
             "ar": "كلام الله تعالى",
             "en": "the word of Allah Almighty",
-            "tl": "salita ng Allah"
+            "tl": "salita ng Allah",
+            "ur": "اللہ تعالیٰ کا کلام"
           }
         },
         {
@@ -147,7 +160,8 @@
           "text": {
             "ar": "كلام النبي ﷺ",
             "en": "the word of the Prophet ﷺ",
-            "tl": "salita ng Propeta ﷺ"
+            "tl": "salita ng Propeta ﷺ",
+            "ur": "نبی ﷺ کا کلام"
           }
         },
         {
@@ -155,7 +169,8 @@
           "text": {
             "ar": "كلام الناس",
             "en": "the word of people",
-            "tl": "salita ng mga tao"
+            "tl": "salita ng mga tao",
+            "ur": "لوگوں کا کلام"
           }
         }
       ],
@@ -174,7 +189,8 @@
       "prompt": {
         "ar": "صِل كل جزء بما يتمّ معناه",
         "en": "Match each part with what completes its meaning",
-        "tl": "Itugma ang bawat bahagi sa kukumpleto ng kahulugan nito"
+        "tl": "Itugma ang bawat bahagi sa kukumpleto ng kahulugan nito",
+        "ur": "ہر حصے کو اس سے ملائیں جو اس کا مطلب پورا کرے"
       },
       "left": [
         {
@@ -182,7 +198,8 @@
           "text": {
             "ar": "أنزله الله",
             "en": "Allah revealed it",
-            "tl": "Ipinahayag ito ng Allah"
+            "tl": "Ipinahayag ito ng Allah",
+            "ur": "اللہ نے اسے اتارا"
           }
         },
         {
@@ -190,7 +207,8 @@
           "text": {
             "ar": "ليخرج الناس",
             "en": "to bring mankind",
-            "tl": "upang hanguin ang mga tao"
+            "tl": "upang hanguin ang mga tao",
+            "ur": "تاکہ لوگوں کو نکالے"
           }
         },
         {
@@ -198,7 +216,8 @@
           "text": {
             "ar": "ويهديهم",
             "en": "and guide them",
-            "tl": "at gabayan sila"
+            "tl": "at gabayan sila",
+            "ur": "اور انہیں دکھائے"
           }
         }
       ],
@@ -208,7 +227,8 @@
           "text": {
             "ar": "من الظلمات إلى النور",
             "en": "out of darknesses into the light",
-            "tl": "mula sa kadiliman tungo sa liwanag"
+            "tl": "mula sa kadiliman tungo sa liwanag",
+            "ur": "تاریکیوں سے روشنی کی جانب"
           }
         },
         {
@@ -216,7 +236,8 @@
           "text": {
             "ar": "إلى الصراط المستقيم",
             "en": "to the straight path",
-            "tl": "sa matuwid na landas"
+            "tl": "sa matuwid na landas",
+            "ur": "سیدھی راہ"
           }
         },
         {
@@ -224,7 +245,8 @@
           "text": {
             "ar": "على نبيه محمد ﷺ",
             "en": "to His Prophet Muhammad (pbuh)",
-            "tl": "kay Propeta Muhammad ﷺ"
+            "tl": "kay Propeta Muhammad ﷺ",
+            "ur": "اپنے نبی محمد ﷺ پر"
           }
         }
       ],
@@ -255,7 +277,8 @@
       "prompt": {
         "ar": "أنزل الله القرآن ليخرج الناس:",
         "en": "Allah revealed the Qur’an to bring mankind:",
-        "tl": "Ipinahayag ng Allah ang Qur’an upang hanguin ang mga tao:"
+        "tl": "Ipinahayag ng Allah ang Qur’an upang hanguin ang mga tao:",
+        "ur": "اللہ نے قرآن اتارا تاکہ لوگوں کو نکالے:"
       },
       "options": [
         {
@@ -263,7 +286,8 @@
           "text": {
             "ar": "من النور إلى الظلمات",
             "en": "out of the light into darknesses",
-            "tl": "mula sa liwanag tungo sa kadiliman"
+            "tl": "mula sa liwanag tungo sa kadiliman",
+            "ur": "روشنی سے تاریکیوں کی جانب"
           }
         },
         {
@@ -271,7 +295,8 @@
           "text": {
             "ar": "ليشقّ عليهم في حياتهم",
             "en": "To make their lives hard",
-            "tl": "Upang pahirapan ang kanilang buhay"
+            "tl": "Upang pahirapan ang kanilang buhay",
+            "ur": "تاکہ ان کی زندگی مشکل بنا دے"
           }
         },
         {
@@ -279,7 +304,8 @@
           "text": {
             "ar": "من الظلمات إلى النور",
             "en": "out of darknesses into the light",
-            "tl": "mula sa kadiliman tungo sa liwanag"
+            "tl": "mula sa kadiliman tungo sa liwanag",
+            "ur": "تاریکیوں سے روشنی کی جانب"
           }
         }
       ],
@@ -297,7 +323,8 @@
       "prompt": {
         "ar": "صِل كل عمل بثمرته",
         "en": "Match each deed with its fruit",
-        "tl": "Itugma ang bawat gawa sa bunga nito"
+        "tl": "Itugma ang bawat gawa sa bunga nito",
+        "ur": "ہر عمل کو اس کے پھل سے ملائیں"
       },
       "left": [
         {
@@ -305,7 +332,8 @@
           "text": {
             "ar": "من قرأه",
             "en": "Whoever reads it",
-            "tl": "Sinuman ang magbasa nito"
+            "tl": "Sinuman ang magbasa nito",
+            "ur": "جو اسے پڑھے"
           }
         },
         {
@@ -313,7 +341,8 @@
           "text": {
             "ar": "من عمل بهديه",
             "en": "Whoever acts upon its guidance",
-            "tl": "Sinuman ang gawing patnubay ang Qur’an"
+            "tl": "Sinuman ang gawing patnubay ang Qur’an",
+            "ur": "جو اس کی ہدایت پر عمل کرے"
           }
         }
       ],
@@ -323,7 +352,8 @@
           "text": {
             "ar": "سلك الطريق القويم",
             "en": "is on the true path",
-            "tl": "ay tinahak ang matuwid na landas"
+            "tl": "ay tinahak ang matuwid na landas",
+            "ur": "وہ سچائی کی راہ پر گامزن ہے"
           }
         },
         {
@@ -331,7 +361,8 @@
           "text": {
             "ar": "حصل له أجر عظيم",
             "en": "earns a great reward",
-            "tl": "ay makakatamo ng dakilang gantimpala"
+            "tl": "ay makakatamo ng dakilang gantimpala",
+            "ur": "اسے بڑا اجر و ثواب ملتا ہے"
           }
         }
       ],
@@ -358,7 +389,8 @@
       "prompt": {
         "ar": "ماذا يحصل لمن قرأ القرآن؟",
         "en": "What does the one who reads the Qur’an earn?",
-        "tl": "Ano ang makakamit ng sinumang magbasa ng Qur’an?"
+        "tl": "Ano ang makakamit ng sinumang magbasa ng Qur’an?",
+        "ur": "قرآن پڑھنے والے کو کیا ملتا ہے؟"
       },
       "options": [
         {
@@ -366,7 +398,8 @@
           "text": {
             "ar": "الظلمات",
             "en": "Darknesses",
-            "tl": "Kadiliman"
+            "tl": "Kadiliman",
+            "ur": "تاریکیاں"
           }
         },
         {
@@ -374,7 +407,8 @@
           "text": {
             "ar": "أجر عظيم",
             "en": "A great reward",
-            "tl": "Dakilang gantimpala"
+            "tl": "Dakilang gantimpala",
+            "ur": "بڑا اجر و ثواب"
           }
         },
         {
@@ -382,7 +416,8 @@
           "text": {
             "ar": "لا شيء",
             "en": "Nothing",
-            "tl": "Wala"
+            "tl": "Wala",
+            "ur": "کچھ نہیں"
           }
         }
       ],
@@ -390,5 +425,14 @@
     }
   ],
   "dropped": [],
-  "notes": "Section «القرآن كلام ربي». The verse (An-Nisa 4:174) is shown from the Quran database (LRN-09 rule 2 example)."
+  "notes": "Section «القرآن كلام ربي». The verse (An-Nisa 4:174) is shown from the Quran database (LRN-09 rule 2 example).",
+  "edited": [
+    {
+      "card": "u2-l4-c2",
+      "lang": "ur",
+      "from": "تاکہ کہ",
+      "to": "تاکہ",
+      "why": "a repeated word in the Urdu edition removed"
+    }
+  ]
 }

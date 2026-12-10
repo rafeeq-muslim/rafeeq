@@ -33,17 +33,20 @@
     "title": {
       "ar": "ربي ونبيي وكتابي",
       "en": "My Lord, My Prophet and My Book",
-      "tl": "Ang Aking Panginoon, Propeta at Aklat"
+      "tl": "Ang Aking Panginoon, Propeta at Aklat",
+      "ur": "میرا رب، میرے نبی اور میری کتاب"
     },
     "badge_name": {
       "ar": "أكملت وحدة ربي ونبيي وكتابي",
       "en": "Completed My Lord, My Prophet and My Book",
-      "tl": "Natapos ang Ang Aking Panginoon, Propeta at Aklat"
+      "tl": "Natapos ang Ang Aking Panginoon, Propeta at Aklat",
+      "ur": "میرا رب، میرے نبی اور میری کتاب مکمل کر لی"
     },
     "source_credit": {
       "ar": "دروس هذه الوحدة من كتاب «المختصر المفيد للمسلم الجديد» لمحمد بن الشيبة الشهري، من الموقع الرسمي للكتاب newmuslimguideline.com.",
       "en": "The lessons in this unit are from the book New Muslim Guideline by Muhammad al-Shehri, from the book’s official site newmuslimguideline.com.",
-      "tl": "Ang mga aralin sa yunit na ito ay mula sa aklat na Patnubay Para Sa Bagong Muslim ni Muhammad Ash-Shahrīy, mula sa opisyal na website ng aklat, newmuslimguideline.com."
+      "tl": "Ang mga aralin sa yunit na ito ay mula sa aklat na Patnubay Para Sa Bagong Muslim ni Muhammad Ash-Shahrīy, mula sa opisyal na website ng aklat, newmuslimguideline.com.",
+      "ur": "اس یونٹ کے اسباق محمد بن الشیبہ الشہری کی کتاب «المختصر المفید للمسلم الجدید» کے اردو ایڈیشن سے ہیں، جو کتاب کی سرکاری ویب سائٹ newmuslimguideline.com پر ہے۔"
     },
     "lessons": [
       "u2-l1",
