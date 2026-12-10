@@ -248,10 +248,15 @@ async def test_a_hundred_people_asking_at_once_all_get_answers(ai, slow_model, m
 
 async def test_one_client_is_still_limited_while_others_are_served(ai, seed, monkeypatch):  # noqa: F811
     ai.always("explainer", {"text": "The intention is made in the heart."}).always("support", SUPPORTED)
-    release = asyncio.Event()
+    release, held_inside = asyncio.Event(), asyncio.Event()
     real = ai_client._post
+    inside = 0
 
     async def post(path, body, timeout_s):
+        nonlocal inside
+        inside += 1
+        if inside == 3:
+            held_inside.set()
         await release.wait()
         return await real(path, body, timeout_s)
 
@@ -259,7 +264,9 @@ async def test_one_client_is_still_limited_while_others_are_served(ai, seed, mon
     async with at(7) as abuser, at(8) as other:
         token = auth((await register(abuser, username="busy-one"))["access_token"])
         held = [asyncio.create_task(abuser.post("/api/learning/explain", json=EXPLAIN, headers=token)) for _ in range(3)]
-        await asyncio.sleep(0.2)
+        # all three inside their model call (a fixed sleep was too short on a loaded CI runner:
+        # the fourth then got in too and waited for `release` forever)
+        await asyncio.wait_for(held_inside.wait(), 30)
         # a fourth at once from the same client: refused at once, no model call, no wait
         r = await abuser.post("/api/learning/explain", json=EXPLAIN, headers=token)
         assert r.status_code == 200 and r.json() == {"text": None}
