@@ -121,6 +121,10 @@ def reset_spend_cache() -> None:
 # A-L1: estimated cost of the calls now in flight, per daily ceiling
 # (True = the embedding job). Added to the recorded spend in every check.
 _reserved: dict[bool, float] = {False: 0.0, True: 0.0}
+# Holds in flight per ceiling. When the last one settles, the held amount is
+# exactly zero again: adding and subtracting estimates in a different order
+# leaves a float residue (1e-19) that would otherwise never go away.
+_holds: dict[bool, int] = {False: 0, True: 0}
 
 
 def estimate(model: str, prompt_chars: int, max_tokens: int = 0) -> float:
@@ -149,13 +153,18 @@ async def guard(agent: str | None = None, reserve: float = 0.0) -> None:
     ceiling = st.ai_embed_daily_budget_usd if job else limits.get("ai_daily_budget_usd")
     if ((_today_embed if job else _today) or 0.0) + _reserved[job] + reserve + MARGIN_USD >= ceiling:
         raise BudgetExceeded("daily_budget")
-    _reserved[job] += reserve
+    if reserve > 0:
+        _reserved[job] += reserve
+        _holds[job] += 1
 
 
 def _settle(agent: str, reserve: float) -> None:
     """The call ended (its real cost is recorded, or it failed): drop its hold."""
     job = agent == EMBED_JOB_AGENT
-    _reserved[job] = max(0.0, _reserved[job] - reserve)
+    if reserve <= 0:
+        return
+    _holds[job] = max(0, _holds[job] - 1)
+    _reserved[job] = max(0.0, _reserved[job] - reserve) if _holds[job] else 0.0
 
 
 def _cost(model: str, usage: dict) -> float:
