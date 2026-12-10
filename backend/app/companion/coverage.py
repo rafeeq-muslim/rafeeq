@@ -17,10 +17,10 @@ from sqlalchemy import ARRAY, String, cast, select
 from app.companion.common import RESPONDER_ROLES, is_team
 from app.companion.models import MentorProfile
 from app.core.deps import CurrentUser, Session
+from app.core.langs import LANGS
 from app.platform.models import User
 
 router = APIRouter(prefix="/api/team", tags=["companion"])
-LANGS = ("ar", "en", "tl")
 GENDERS = ("f", "m")
 
 

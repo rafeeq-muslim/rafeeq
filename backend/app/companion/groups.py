@@ -32,12 +32,13 @@ from fastapi import APIRouter, Depends, HTTPException, status
 from pydantic import BaseModel, Field
 from sqlalchemy import delete, func, select
 
-from app.companion.common import Lang, not_found, now
+from app.companion.common import not_found, now
 from app.companion.models import Block, Group, GroupMember, GroupMessage, GroupRemoval, Report
 from app.companion.text import clean_body_async
 from app.core import ratelimit
 from app.core.deps import CurrentUser, Session
 from app.core.events import publish
+from app.core.langs import Lang
 from app.platform.models import User
 
 router = APIRouter(prefix="/api/groups", tags=["companion"])

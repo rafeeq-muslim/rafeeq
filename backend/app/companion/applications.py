@@ -48,6 +48,7 @@ from app.companion import notify
 from app.companion.models import MentorApplication
 from app.core import ratelimit
 from app.core.deps import CurrentUser, OptionalUser, Session, require_role
+from app.core.langs import Lang
 from app.organizations.manage import INVITE_DAYS, coordinator_of
 from app.organizations.public import approve_mentor, org_id_of_code, org_names
 from app.platform.admin import new_invite
@@ -56,7 +57,6 @@ from app.platform.models import Invite, User
 KEEP_DAYS = 90  # R6 (open question: 90 days until decided)
 ABOUT_MAX = 600
 LIMIT, WINDOW_S = 5, 3600  # R2: applications per IP per hour
-Lang = Literal["ar", "en", "tl"]
 EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
 PHONE_RE = re.compile(r"^\+?[0-9]{7,15}$")
 

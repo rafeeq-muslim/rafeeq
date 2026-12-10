@@ -38,7 +38,7 @@ from app.knowledge.sources._common import strip_html
 
 SEARCH = "https://islamhouse.com/search/search.php"
 HOSTS = frozenset({"islamhouse.com"})
-LANGS = frozenset({"ar", "en", "tl"})
+LANGS = frozenset({"ar", "en", "tl", "ur"})  # IslamHouse has Urdu (PLT-03)
 PAGE_SIZE = 20  # fixed by the site
 SNIPPET_CHARS = 280
 

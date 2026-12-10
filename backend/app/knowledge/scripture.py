@@ -6,12 +6,13 @@ is fetched by its HadeethEnc id (`/hadith/{id}`), with its stored grade and
 source reference.
 """
 
-from typing import Annotated, Literal
+from typing import Annotated
 
 from fastapi import APIRouter, HTTPException, Path, Query, Response, status
 from sqlalchemy import select
 
 from app.core.deps import Session
+from app.core.langs import Lang, chain
 from app.knowledge import source_policy
 from app.knowledge.ask import source_cards
 from app.knowledge.models import Passage, Source
@@ -19,10 +20,12 @@ from app.knowledge.models import Passage, Source
 router = APIRouter(prefix="/api/scripture", tags=["scripture"])
 
 # Translation shown with the Arabic for each learner language (QuranEnc keys).
-TRANSLATION = {"en": "english_saheeh", "tl": "tagalog_rwwad"}
+# Urdu (PLT-03 R3, 2026-12-10): Muhammad Junagarhi; until it is loaded, the English meaning (R6).
+TRANSLATION = {"en": "english_saheeh", "tl": "tagalog_rwwad", "ur": "urdu_junagarhi"}
 TRANSLATION_NAME = {
     "english_saheeh": "Saheeh International (QuranEnc)",
     "tagalog_rwwad": "Rowwad Translation Center (QuranEnc)",
+    "urdu_junagarhi": "Muhammad Junagarhi (QuranEnc)",
 }
 
 
@@ -33,7 +36,7 @@ async def quran(
     sura: int = Query(ge=1, le=114),
     start: int = Query(ge=1, le=286, alias="from"),
     end: int | None = Query(default=None, ge=1, le=286, alias="to"),
-    lang: Literal["ar", "en", "tl"] = "ar",
+    lang: Lang = "ar",
 ) -> dict:
     end = end or start
     if end < start or end - start > 40:
@@ -43,8 +46,12 @@ async def quran(
     arabic = {p.ref_key: p for p in rows if p.kind == "quran_arabic"}
     if len(arabic) != len(keys):
         raise HTTPException(status.HTTP_404_NOT_FOUND, "not_loaded")
-    tkey = TRANSLATION.get(lang)
-    trans = {p.ref_key: p for p in rows if p.kind == "quran_translation" and p.meta.get("translation_key") == tkey}
+    tkey, trans = None, {}
+    for lg in chain(lang):
+        tkey = TRANSLATION.get(lg)
+        trans = {p.ref_key: p for p in rows if p.kind == "quran_translation" and p.meta.get("translation_key") == tkey}
+        if trans:
+            break
     src = await session.get(Source, "quranenc")
     response.headers["Cache-Control"] = "public, max-age=86400"
     return {
@@ -61,6 +68,7 @@ async def quran(
         "source": {
             "name": "QuranEnc.com",
             "translation": TRANSLATION_NAME.get(tkey or "") if trans else None,
+            "translation_lang": next(iter(trans.values())).lang if trans else None,
             "version": next(iter(trans.values())).version if trans else arabic[keys[0]].version,
             "loaded": (src.versions or {}).get("loaded_at") if src else None,
         },
@@ -89,16 +97,22 @@ async def hadith(
     session: Session,
     response: Response,
     hadith_id: int = Path(ge=1, le=10_000_000),
-    lang: Literal["ar", "en", "tl"] = "ar",
+    lang: Lang = "ar",
 ) -> dict:
     """The stored HadeethEnc record in `lang`, exactly as loaded: its text,
     grade and source reference (attribution and reference). No record in that
-    language → 404 `not_loaded`; no other text is offered in its place."""
-    p = await session.scalar(
-        select(Passage).where(
-            Passage.source_id == "hadeethenc", Passage.kind == "hadith", Passage.lang == lang, Passage.ref_key == str(hadith_id)
+    language → 404 `not_loaded`; no other text is offered in its place, except
+    that Urdu shows the stored English record until Urdu is loaded (PLT-03 R6;
+    `lang` in the answer says which)."""
+    p = None
+    for lg in chain(lang):
+        p = await session.scalar(
+            select(Passage).where(
+                Passage.source_id == "hadeethenc", Passage.kind == "hadith", Passage.lang == lg, Passage.ref_key == str(hadith_id)
+            )
         )
-    )
+        if p is not None:
+            break
     src = await session.get(Source, "hadeethenc")
     if p is None or src is None or src.mode != "index":
         raise HTTPException(status.HTTP_404_NOT_FOUND, "not_loaded")
@@ -106,7 +120,7 @@ async def hadith(
     response.headers["Cache-Control"] = "public, max-age=86400"
     return {
         "id": hadith_id,
-        "lang": lang,
+        "lang": p.lang,
         "text": p.quote_text,
         "arabic": meta.get("hadeeth_ar") or None,
         "grade": meta.get("grade") or None,

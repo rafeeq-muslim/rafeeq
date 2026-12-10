@@ -31,10 +31,9 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.deps import Session, require_role
 from app.core.events import publish
+from app.core.langs import LANGS, chain
 from app.knowledge.models import ContentApproval, ContentReview, Passage
 from app.platform.models import User
-
-LANGS = ("ar", "en", "tl")
 
 
 def fingerprint(view: Any) -> str:
@@ -79,19 +78,22 @@ def find(item_type: str, item_id: str) -> ReviewItem:
     raise HTTPException(status.HTTP_404_NOT_FOUND, "item_not_found")
 
 
-async def published(session: AsyncSession, item_type: str, lang: str) -> dict[str, Any]:
+async def published(session: AsyncSession, item_type: str, lang: str, fallback: bool = True) -> dict[str, Any]:
     """item_id -> what learners see in `lang`: the merged text, except a
     version the reviewer returned (withdrawn until corrected). Gated items are
-    left out: they wait for approval (approved_ids)."""
+    left out: they wait for approval (approved_ids). An item with no Urdu
+    version is shown in English (PLT-03 R6), unless `fallback` is False
+    (e.g. the search index, which keeps each language's own text)."""
     decisions = await _latest_decisions(session, item_type)
     out: dict[str, Any] = {}
     for it in items(item_type):
-        if lang not in it.views or it.gated:
+        lg = shown_lang(it, lang) if fallback else (lang if lang in it.views else None)
+        if lg is None or it.gated:
             continue
-        last = decisions.get((item_type, it.item_id, lang))
-        if last is not None and last.decision == "returned" and last.content_hash == it.hash(lang):
+        last = decisions.get((item_type, it.item_id, lg))
+        if last is not None and last.decision == "returned" and last.content_hash == it.hash(lg):
             continue
-        out[it.item_id] = it.views[lang]
+        out[it.item_id] = it.views[lg]
     return out
 
 
@@ -100,6 +102,11 @@ async def _latest_decisions(session: AsyncSession, item_type: str | None = None)
     if item_type:
         q = q.where(ContentReview.item_type == item_type)
     return {(r.item_type, r.item_id, r.lang): r for r in await session.scalars(q)}
+
+
+def shown_lang(it: ReviewItem, lang: str) -> str | None:
+    """The language of `it` a learner of `lang` sees: `lang`, else its fallback (PLT-03 R6)."""
+    return next((x for x in chain(lang) if x in it.views), None)
 
 
 def _status(item: ReviewItem, lang: str, approval: ContentApproval | None, last: ContentReview | None) -> str:
@@ -114,17 +121,21 @@ def _status(item: ReviewItem, lang: str, approval: ContentApproval | None, last:
 
 async def approved_ids(session: AsyncSession, item_type: str, lang: str) -> set[str]:
     """Items whose current version in `lang` the reviewer approved (and did not
-    return since). For gated content, which waits for approval (KNW-08 R4)."""
+    return since). For gated content, which waits for approval (KNW-08 R4).
+    An item with no Urdu version counts by its English one (PLT-03 R6)."""
     approvals = {
-        a.item_id: a
-        for a in await session.scalars(select(ContentApproval).where(ContentApproval.item_type == item_type, ContentApproval.lang == lang))
+        (a.item_id, a.lang): a
+        for a in await session.scalars(
+            select(ContentApproval).where(ContentApproval.item_type == item_type, ContentApproval.lang.in_(chain(lang)))
+        )
     }
     decisions = await _latest_decisions(session, item_type)
-    return {
-        it.item_id
-        for it in items(item_type)
-        if lang in it.views and _status(it, lang, approvals.get(it.item_id), decisions.get((item_type, it.item_id, lang))) == "approved"
-    }
+    out = set()
+    for it in items(item_type):
+        lg = shown_lang(it, lang)
+        if lg and _status(it, lg, approvals.get((it.item_id, lg)), decisions.get((item_type, it.item_id, lg))) == "approved":
+            out.add(it.item_id)
+    return out
 
 
 router = APIRouter(prefix="/api/review", tags=["review"])

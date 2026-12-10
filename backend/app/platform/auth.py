@@ -15,6 +15,7 @@ from app.core import pwhash, ratelimit
 from app.core.config import get_settings
 from app.core.deps import CurrentUser, Session
 from app.core.events import OutboxEvent, payload_text, publish
+from app.core.langs import Lang
 from app.core.security import (
     create_access_token,
     hash_password,
@@ -75,7 +76,7 @@ async def _revoke_other_sessions(session, user, response: Response) -> None:
 
 
 USERNAME_RE = re.compile(r"^[a-z0-9][a-z0-9._-]{2,38}[a-z0-9]$")
-Locale = Literal["ar", "en", "tl"]
+Locale = Lang
 
 
 class Suggestion(BaseModel):

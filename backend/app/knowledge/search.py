@@ -65,6 +65,10 @@ _STOP = {
         "ang ng sa mga na ay ito iyon siya sila kami tayo ako ko mo ka ba po ano paano bakit kailan saan sino at o kung para hindi may mayroon wala din rin lang naman nang ni kay".split()
     ),
 }
+# PLT-03: as `words` leaves them (Urdu letters are not folded, like the stored text).
+_STOP["ur"] = {
+    words(w)[0] for w in "کیا ہے ہیں کے کی کا میں اور سے نہیں کو یہ وہ بھی کر ہو تو پر ایک کس کیسے کیوں کب کہاں مجھے میرا میری".split()
+}
 _PREFIXES = ("وال", "بال", "فال", "كال", "لل", "ال", "و", "ف", "ب", "ل")
 _cache: OrderedDict[str, list[float]] = OrderedDict()
 

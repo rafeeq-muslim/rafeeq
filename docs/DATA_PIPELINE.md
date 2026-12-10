@@ -20,8 +20,9 @@ Conventions:
 
 | # | What | From (URL) | Command (from `backend/` unless noted) | Output | Size (measured) | Key | Runs |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Quran Arabic, translations (en, tl), Arabic tafsir | `https://quranenc.com/api/v1/…`, `https://quranenc.com/downloads/sqlite/{key}.sqlite` | `uv run python -m app.knowledge.sources.quranenc --fetch` | `$DATA/corpus/quranenc.jsonl` | raw 20 MB, corpus 26 MB, 37,416 passages | no | by hand |
-| 2 | Hadith with grade and explanation (ar, en, tl) | `https://hadeethenc.com/api/v1/…` | `uv run python -m app.knowledge.sources.hadeethenc --fetch` | `$DATA/corpus/hadeethenc.jsonl` | raw 51 MB, corpus 36 MB, 7,851 passages | no | by hand |
+| 1 | Quran Arabic, translations (en, tl, ur), Arabic tafsir | `https://quranenc.com/api/v1/…`, `https://quranenc.com/downloads/sqlite/{key}.sqlite` | `uv run python -m app.knowledge.sources.quranenc --fetch` | `$DATA/corpus/quranenc.jsonl` | raw 20 MB, corpus 26 MB, 37,416 passages (+6,236 Urdu: corpus 36 MB) | no | by hand; a key added in code: at deploy (#1b) |
+| 2 | Hadith with grade and explanation (ar, en, tl, ur) | `https://hadeethenc.com/api/v1/…` | `uv run python -m app.knowledge.sources.hadeethenc --fetch` | `$DATA/corpus/hadeethenc.jsonl` | raw 51 MB, corpus 36 MB, 7,851 passages (+2,220 Urdu: corpus 48 MB) | no | by hand; a language added in code: at deploy (#1b) |
+| 1b | What #1 and #2 are missing (a QuranEnc key or HadeethEnc language added in code, e.g. Urdu 2026-12-10) | as #1 and #2 | `uv run python -m app.knowledge.sources.sync` (`infra/scripts/deploy.sh` runs it before #6; log in `~/.local/state/rafeeq/source-sync.log`) | rewrites `quranenc.jsonl` / `hadeethenc.jsonl` | Urdu: one 3 MB SQLite + ~50 API calls (measured 2026-12-10) | no | every deploy (nothing to do once complete) |
 | 3 | «المختصر المفيد للمسلم الجديد» (ar + en) | `https://cnt.islamhouse.com/api/v1/books/…` | `uv run python -m app.knowledge.sources.islamhouse_enc --fetch` | `$DATA/corpus/islamhouse_enc.jsonl` | raw 240 KB, corpus 120 KB, 43 passages | no | by hand |
 | 4 | Ibn Baz fatwas (ar) | `git clone https://github.com/rn0x/binbaz_database.git` | `uv run python -m app.knowledge.sources.binbaz --fetch` | `$DATA/corpus/binbaz.jsonl` | raw 52 MB, corpus 48 MB, 19,229 passages | no | by hand |
 | 5 | islamqa.info answers and articles (ar, en) | `https://files.zadapps.info/m.islamqa.info/dumps/manifest.json` + the listed `data.ndjson.gz` | `uv run python -m app.knowledge.sources.islamqa --fetch` | `$DATA/corpus/islamqa.jsonl` | raw 92 MB, corpus 358 MB, 96,511 passages | no | weekly (timer) |
@@ -54,7 +55,7 @@ uv run alembic upgrade head
 
 # 1. Fetch and normalize the approved corpus sources (network; writes $DATA)
 uv run python -m app.knowledge.sources.quranenc --fetch
-uv run python -m app.knowledge.sources.hadeethenc --fetch          # --langs ar,en,tl by default
+uv run python -m app.knowledge.sources.hadeethenc --fetch          # --langs ar,en,tl,ur by default
 uv run python -m app.knowledge.sources.islamhouse_enc --fetch
 uv run python -m app.knowledge.sources.binbaz --fetch              # needs git
 uv run python -m app.knowledge.sources.islamqa --fetch             # largest download
@@ -85,6 +86,7 @@ Embedding time, derived from the measured rate in `core/config.py` (6.7 s per 64
   - `GET https://quranenc.com/api/v1/translation/sura/{key}/{sura}` for the Arabic text.
 - **Keys:**
   - `tagalog_rwwad` (tl);
+  - `urdu_junagarhi` (ur, Muhammad Junagarhi, 1.1.3 on 2026-12-10; PLT-03 R3);
   - `english_saheeh` and `english_rwwad` (en);
   - `arabic_moyassar` and `arabic_mokhtasar` (ar tafsir; not in the list endpoint, so they carry no version number).
 - **Raw:** `$DATA/sources/quranenc/` (`translations_list.json`, `{key}.sqlite`, `arabic/{sura}.json`).
@@ -105,7 +107,7 @@ uv run python -m app.knowledge.load quranenc
 
 ```bash
 cd backend
-uv run python -m app.knowledge.sources.hadeethenc --fetch --langs ar,en,tl
+uv run python -m app.knowledge.sources.hadeethenc --fetch --langs ar,en,tl,ur
 uv run python -m app.knowledge.load hadeethenc
 ```
 

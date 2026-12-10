@@ -20,6 +20,7 @@ from sqlalchemy import func, select
 from app.companion.public import mentor_loads, waiting_pairs
 from app.core.deps import CurrentUser, Session, require_role
 from app.core.events import publish
+from app.core.langs import Lang
 from app.organizations import figures
 from app.organizations.models import Organization, OrgCode, OrgLink, OrgLinkStatus, OrgMember, OrgSnapshot
 from app.platform.models import Invite, User
@@ -27,7 +28,6 @@ from app.platform.models import Invite, User
 router = APIRouter(prefix="/api/org", tags=["organizations"])
 admin = APIRouter(prefix="/api/admin/orgs", tags=["organizations"])
 Admin = Annotated[User, Depends(require_role("admin"))]
-Lang = Literal["ar", "en", "tl"]
 INVITE_DAYS = 7  # ORG-02 open question: 7 days until decided
 CODE_ALPHABET = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"  # no 0/O, 1/I/L
 
@@ -107,7 +107,7 @@ async def dashboard(
     org_id: uuid.UUID,
     session: Session,
     user: CurrentUser,
-    lang: Annotated[Literal["ar", "en", "tl", "other"] | None, Query()] = None,
+    lang: Annotated[Literal["ar", "en", "tl", "ur", "other"] | None, Query()] = None,
 ) -> dict:
     """R1: counts and shares only. R5: `lang` is the only split."""
     await coordinator_of(session, user, org_id)

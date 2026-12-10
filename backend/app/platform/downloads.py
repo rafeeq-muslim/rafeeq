@@ -33,7 +33,7 @@ import json
 import re
 import time
 from contextlib import suppress
-from typing import Any, Literal
+from typing import Any
 from urllib.parse import urlsplit
 
 import httpx
@@ -45,6 +45,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.core import clientkey, ratelimit
 from app.core.config import get_settings
 from app.core.deps import Session
+from app.core.langs import LANGS, Lang
 from app.knowledge import glossary, library, recitation
 from app.knowledge.models import Passage, Source
 from app.knowledge.review import fingerprint, published
@@ -52,8 +53,6 @@ from app.learning.content import build_content
 from app.learning.team_units import MEDIA_ROUTE
 
 router = APIRouter(prefix="/api/downloads", tags=["downloads"])
-Lang = Literal["ar", "en", "tl"]
-LANGS = ("ar", "en", "tl")
 
 # Lead decision 2026-10-06: refuse any file over 300 MB (it stays streamed only).
 CAP_BYTES = 300 * 1024 * 1024
@@ -83,7 +82,7 @@ HEAD_RETRY_S = 120
 CATALOG_PER_MIN, ITEM_PER_MIN = 30, 120
 PAGE = 40  # ayat per /api/scripture/quran call, as the reader pages (discover/verses.ts)
 # Estimated bytes of one verse in /api/scripture/quran (41 verses with English ≈ 22 KB, measured 2026-10-06).
-VERSE_BYTES = {"ar": 330, "en": 560, "tl": 560}
+VERSE_BYTES = {"ar": 330, "en": 560, "tl": 560, "ur": 900}  # ur: two bytes a letter, estimate (PLT-03)
 AYA_COUNT = (
     7, 286, 200, 176, 120, 165, 206, 75, 129, 109, 123, 111, 43, 52, 99, 128, 111, 110, 98, 135, 112, 78, 118, 64, 77, 227, 93, 88, 69,
     60, 34, 30, 73, 54, 45, 83, 182, 88, 75, 85, 54, 53, 89, 59, 37, 35, 38, 29, 18, 45, 60, 49, 62, 55, 78, 96, 29, 22, 24, 13, 14, 11,
@@ -344,10 +343,12 @@ async def _quran(session: AsyncSession, lang: str) -> list[dict]:
 
 
 async def _library(session: AsyncSession, lang: str) -> list[dict]:
-    live = await published(session, library.ITEM_TYPE, lang)
+    live = await library.live_items(session, lang)
     hidden = await library.hidden_ids(session)
     snaps = [live[it["id"]] for it in library.load() if it["id"] in live and it["id"] not in hidden]
-    list_file = _text(f"/api/discover/library?lang={lang}", _json_bytes({"lang": lang, "topics": library.learner_topics(live, hidden)}))
+    list_file = _text(
+        f"/api/discover/library?lang={lang}", _json_bytes({"lang": lang, "topics": library.learner_topics(live, hidden, lang)})
+    )
     out = []
     for snap in snaps:
         media = [_media(f["url"], parse_size(f.get("size")), f.get("ext")) for f in snap.get("files", []) if allowed_url(f.get("url", ""))]

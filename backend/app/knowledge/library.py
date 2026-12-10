@@ -30,6 +30,7 @@ from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.config import get_settings
+from app.core.langs import LANGS, fallback, pick
 from app.knowledge import review
 from app.knowledge.models import LibraryItem
 from app.knowledge.review import ReviewItem
@@ -37,7 +38,6 @@ from app.knowledge.review import ReviewItem
 log = logging.getLogger(__name__)
 
 ITEM_TYPE = "library_item"
-LANGS = ("ar", "en", "tl")
 API = "https://api3.islamhouse.com/v3/paV29H2gm56kvLPy"
 # The two curated IslamHouse categories items are fetched from. Learners see
 # them grouped by the path's units instead (KNW-06 R2, see learner_topics).
@@ -94,6 +94,15 @@ def unplayable_ids() -> frozenset[str]:
     return frozenset(json.loads(f.read_text(encoding="utf-8"))["items"])
 
 
+async def live_items(session: AsyncSession, lang: str) -> dict[str, Any]:
+    """Approved items of `lang`. Each item is in one language, so Urdu shows
+    Urdu items only, or, while there are none, the English ones (PLT-03 R6)."""
+    live = await review.published(session, ITEM_TYPE, lang, fallback=False)
+    if not live and fallback(lang):
+        live = await review.published(session, ITEM_TYPE, fallback(lang), fallback=False)
+    return live
+
+
 async def hidden_ids(session: AsyncSession) -> set[str]:
     rows = await session.scalars(select(LibraryItem.external_id).where(LibraryItem.status == "hidden"))
     return set(rows) | unplayable_ids()
@@ -126,7 +135,7 @@ def learner_topics(live: dict[str, Any], hidden: set[str], lang: str = "ar") -> 
     links = unit_links()
     linked = set(links.values())
     topics: dict[str, dict] = {
-        u["id"]: {"id": u["id"], "unit": u["id"], "title": u["title"].get(lang) or u["title"].get("ar", u["id"]), "items": []}
+        u["id"]: {"id": u["id"], "unit": u["id"], "title": pick(u["title"], lang) or u["title"].get("ar", u["id"]), "items": []}
         for u in path_units()
         if u["id"] in linked
     }

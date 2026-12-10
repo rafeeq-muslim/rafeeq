@@ -298,8 +298,8 @@ def main(path, corpus=None, glossary=None):
         for lang in LANGS:
             if not text[lang].strip():
                 errors.append(f"{where}: empty {lang} text")
-        for lang in ("en", "tl"):
-            m = TRANSLITERATION.search(text[lang])
+        for lang in ("en", "tl", "ur"):  # ur (PLT-03): no Latin transliteration in Urdu text either
+            m = TRANSLITERATION.search(text.get(lang, ""))
             if m:
                 errors.append(f"{where}: transliteration in {lang}: {m.group(0)!r}")
 

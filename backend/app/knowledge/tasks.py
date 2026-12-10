@@ -13,7 +13,7 @@ the sourced answer (KNW-01).
 
 import json
 import re
-from typing import Annotated, Any, Literal
+from typing import Annotated, Any
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Request, status
 from pydantic import BaseModel, Field, field_validator
@@ -22,10 +22,11 @@ from sqlalchemy import select
 from app.core import clientkey, limits
 from app.core.db import release
 from app.core.deps import OptionalUser, Session, require_role
+from app.core.langs import Lang, pick
 from app.knowledge import glossary
 from app.knowledge.ai import agents, gate
 from app.knowledge.ai.client import AiUnavailable
-from app.knowledge.ai.textcheck import ATTRIBUTION, TRANSLIT, has_arabic, quoted_spans, words
+from app.knowledge.ai.textcheck import ATTRIBUTION, TRANSLIT, arabic_in, quoted_spans, words
 from app.knowledge.models import ExplanationLog
 from app.knowledge.request_context import call_budget
 from app.knowledge.review import published
@@ -34,7 +35,6 @@ from app.learning.models import ExplanationBlock
 from app.platform.models import User
 
 router = APIRouter(prefix="/api/learning", tags=["learning-assistant"])
-Lang = Literal["ar", "en", "tl"]
 EXPLAIN_MAX_WORDS = 60  # LRN-03 R6
 GUIDE_MAX_SENTENCES = 3  # LRN-07 R1
 GUIDE_MAX_WORDS = 30  # LRN-07 R1 "about 25 words"; R4: a longer message falls back to the fixed one
@@ -136,7 +136,7 @@ def check_explanation(text: str, lang: str) -> list[str]:
         fails.append("quotation")
     if ATTRIBUTION.search(text):
         fails.append("attributed_saying")
-    if lang != "ar" and has_arabic(text):
+    if arabic_in(text, lang):
         fails.append("arabic_script")
     if TRANSLIT.search(text):
         fails.append("transliterated_dhikr")
@@ -223,8 +223,8 @@ def check_guide(text: str, lang: str, allowed: set[str]) -> list[str]:
         fails.append("too_long")
     if any(len(quoted_spans(sent)) > GUIDE_MAX_NAMES_PER_SENTENCE for sent in sentences):
         fails.append("too_many_names")
-    if lang != "ar" and ("«" in text or "»" in text):
-        fails.append("wrong_quote_marks")  # LRN-07 R1: each language uses its own quote marks
+    if lang not in ("ar", "ur") and ("«" in text or "»" in text):
+        fails.append("wrong_quote_marks")  # LRN-07 R1: each language uses its own quote marks (Urdu may use «»)
     for span in quoted_spans(text):
         if span.strip() not in allowed:
             fails.append("unknown_name")
@@ -232,7 +232,7 @@ def check_guide(text: str, lang: str, allowed: set[str]) -> list[str]:
     outside = re.sub(r"«[^»]*»|“[^”]*”|\"[^\"]*\"", " ", text)
     if ATTRIBUTION.search(outside) or TRANSLIT.search(outside):
         fails.append("religious_content")
-    if lang != "ar" and has_arabic(outside):
+    if arabic_in(outside, lang):
         fails.append("arabic_script")
     if _BLAME.search(outside):
         fails.append("blame")
@@ -300,7 +300,7 @@ Reviewer = Annotated[User, Depends(require_role("sharia_reviewer"))]
 
 
 def _pick(text: Any, lang: str) -> str:
-    return (text.get(lang) or text.get("ar") or "") if isinstance(text, dict) else str(text or "")
+    return (pick(text, lang) or text.get("ar") or "") if isinstance(text, dict) else str(text or "")
 
 
 def _exercise_info(exercise_id: str, lang: str) -> dict[str, str]:

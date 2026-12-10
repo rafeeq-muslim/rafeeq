@@ -81,6 +81,19 @@ async def test_sec_l1_a_failed_call_gives_its_hold_back(ai):
     assert ai_client._reserved == {False: 0.0, True: 0.0}
 
 
+def test_sec_l1_holds_settled_in_another_order_leave_exactly_nothing(monkeypatch):
+    """0.1 + 0.2 - 0.1 - 0.2 is 2.8e-17 in floats: the last hold to settle resets the amount."""
+    monkeypatch.setattr(ai_client, "_reserved", {False: 0.0, True: 0.0})
+    monkeypatch.setattr(ai_client, "_holds", {False: 0, True: 0})
+    for r in (0.1, 0.2):  # what guard() holds for two calls in flight
+        ai_client._reserved[False] += r
+        ai_client._holds[False] += 1
+    ai_client._settle("router", 0.1)
+    assert ai_client._reserved[False] > 0  # one call still in flight
+    ai_client._settle("router", 0.2)
+    assert ai_client._reserved == {False: 0.0, True: 0.0} and ai_client._holds == {False: 0, True: 0}
+
+
 # --- M1: no database connection is held across a model or network call ----------------
 
 

@@ -22,9 +22,12 @@ from pathlib import Path
 from typing import Any
 
 from app.core.config import get_settings
+from app.core.langs import pick
 from app.knowledge import review
 from app.knowledge.review import ReviewItem
 
+# Hisn al-Muslim's own languages here; Urdu learners see the English view, its
+# title and meaning (PLT-03 R6, review.published).
 LANGS = ("ar", "en", "tl")
 ITEM_TYPE = "dhikr"
 _SPAN = re.compile(r"﴿(.*?)﴾", re.S)
@@ -123,7 +126,7 @@ def view(ch: Chapter, item: dict[str, Any], lang: str, verses: dict[int, dict[st
         if en and (mapping is None or mapping.get("en_meaning", False)):
             meaning = (en.get("TRANSLATED_TEXT") or "").strip() or None
     return {
-        "title": ch.title.get(lang) or ch.title["ar"],
+        "title": pick(ch.title, lang) or ch.title["ar"],
         "chapter": ch.id,
         "segments": segs,
         "meaning": meaning,

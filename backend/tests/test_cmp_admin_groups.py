@@ -38,7 +38,9 @@ async def staff_list(client, who) -> list[dict]:
 
 async def events(name: str) -> list[dict]:
     async with SessionLocal() as s:
-        return list(await s.scalars(select(OutboxEvent.payload).where(OutboxEvent.name == name)))
+        # in the order they were written: a SELECT without ORDER BY returns rows in heap order,
+        # which depends on the space earlier tests freed (it flipped in the full suite)
+        return list(await s.scalars(select(OutboxEvent.payload).where(OutboxEvent.name == name).order_by(OutboxEvent.created_at)))
 
 
 async def org_mentor(client, org, username="abu-abdullah") -> Person:

@@ -49,8 +49,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.companion import notify, urgent
 from app.companion.models import Group, GroupMember, GroupMessage, HelpRequest, MenteeStatus, MentorApplication, MentorEnded, MentorLink
 from app.core.events import subscribe
-
-LANGS = {"ar", "en", "tl"}
+from app.core.langs import LANGS
 
 
 @subscribe("DangerDetected")

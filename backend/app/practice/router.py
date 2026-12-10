@@ -14,13 +14,13 @@ from pydantic import BaseModel, Field, HttpUrl
 
 from app.core.config import get_settings
 from app.core.deps import Session, require_role
+from app.core.langs import Lang, pick
 from app.knowledge import review
 from app.knowledge.review import ReviewItem
 from app.platform.models import User
 from app.practice import adhkar, sightings
 
 router = APIRouter(prefix="/api/practice", tags=["practice"])
-Lang = Literal["ar", "en", "tl"]
 PUBLIC = "public, max-age=300"
 
 
@@ -56,7 +56,7 @@ async def lines(session: Session, response: Response, lang: Lang = "ar") -> dict
 async def adhkar_index(session: Session, response: Response, lang: Lang = "ar") -> dict:
     lib = adhkar.library()
     live = await review.published(session, adhkar.ITEM_TYPE, lang)
-    offered = {i.item_id for i in review.items(adhkar.ITEM_TYPE) if lang in i.views}
+    offered = {i.item_id for i in review.items(adhkar.ITEM_TYPE) if review.shown_lang(i, lang)}  # Urdu: the English (PLT-03 R6)
     groups = []
     for g in lib.groups:
         chapters = []
@@ -66,11 +66,11 @@ async def adhkar_index(session: Session, response: Response, lang: Lang = "ar") 
                 continue
             ids = [iid for iid, _ in adhkar.chapter_items(cid) if iid in offered]
             approved = [iid for iid in ids if iid in live]
-            title = live[approved[0]]["title"] if approved else ch.title.get(lang) or ch.title["ar"]
+            title = live[approved[0]]["title"] if approved else pick(ch.title, lang) or ch.title["ar"]
             chapters.append({"id": cid, "title": title, "approved_count": len(approved), "total": len(ids)})
         groups.append({"key": g["key"], "chapters": chapters})
     response.headers["Cache-Control"] = PUBLIC
-    return {"lang": lang, "groups": groups, "source": {"name": lib.source["name"].get(lang), "url": lib.source["url"]}}
+    return {"lang": lang, "groups": groups, "source": {"name": pick(lib.source["name"], lang, None), "url": lib.source["url"]}}
 
 
 @router.get("/adhkar/audio/{dhikr_id}.mp3")
@@ -95,9 +95,9 @@ async def adhkar_chapter(chapter_id: int, session: Session, response: Response, 
         "lang": lang,
         "id": chapter_id,
         "group": ch.group,
-        "title": items[0]["title"] if items else ch.title.get(lang) or ch.title["ar"],
+        "title": items[0]["title"] if items else pick(ch.title, lang) or ch.title["ar"],
         "items": items,
-        "source": {"name": lib.source["name"].get(lang), "url": lib.source["url"]},
+        "source": {"name": pick(lib.source["name"], lang, None), "url": lib.source["url"]},
     }
 
 

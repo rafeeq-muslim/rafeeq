@@ -27,6 +27,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.db import SessionLocal
 from app.core.events import subscribe
+from app.core.langs import LANGS
 from app.knowledge import review
 from app.knowledge.load import SOURCES, upsert
 from app.knowledge.models import Passage, Source
@@ -37,7 +38,6 @@ log = logging.getLogger("rafeeq.cards")
 
 SOURCE_ID = "rafeeq_cards"
 KIND = "approved_card"
-LANGS = ("ar", "en", "tl")
 LESSON_URL = "/app/learn/lesson/{}"  # PLT-10 R2
 
 
@@ -56,8 +56,9 @@ async def card_rows(session: AsyncSession) -> list[dict[str, Any]]:
     rows: list[dict[str, Any]] = []
     seen: set[str] = set()
     for lang in LANGS:
-        units = await review.published(session, "unit", lang)
-        lessons = await review.published(session, "lesson", lang)
+        # each language's own text only: a lesson with no Urdu is not indexed as Urdu (PLT-03 R6 is for display)
+        units = await review.published(session, "unit", lang, fallback=False)
+        lessons = await review.published(session, "lesson", lang, fallback=False)
         for lid, view in sorted(lessons.items()):
             if not isinstance(view, dict) or (has_units and unit_of.get(lid) not in units):
                 continue  # a lesson in a withdrawn (or missing) unit is not shown

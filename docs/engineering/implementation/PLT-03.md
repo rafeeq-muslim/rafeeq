@@ -22,3 +22,15 @@ Backend: `test_knw03_glossary.py::test_plt03_r5_term_is_shown_with_its_approved_
 Frontend `src/app/lesson/GlossaryText.test.tsx` (`plt03_r5_*`): «Tawhid» shown with its approved explanation, text never changed, alternates and whole words, Arabic terms, no approved term → the card as it is, terms fetched for the learner's language.
 
 Frontend `src/app/platform.rules.test.tsx` (`plt-03 …`): change language keeps three lessons; directions and the back arrow; verse RTL with meaning after; Latin digits and «244°»; missing Tagalog → English, never a key.
+
+## 3. Urdu, the fourth language: backend (2026-12-10, branch `plt-03-urdu-backend`)
+
+Urdu (`ur`) is accepted wherever a language is: one list in `backend/app/core/langs.py` (`LANGS`, `Lang`, `RTL`, `FALLBACK`, `pick`, `chain`) replaces the copies of {ar, en, tl} in the backend modules. No migration: every language column is a plain `String(5)` with no check constraint.
+
+| Rule | Module | Behaviour |
+| --- | --- | --- |
+| R1 four languages, progress kept | `core/langs.py`; profiles (`PATCH /api/me` locale, languages), mentors, groups, help and urgent requests, organisation codes and dashboard, challenges, push and e-mail text | `ur` valid everywhere; push, notification and e-mail texts and suggested names have Urdu (written by Claude, for native review) |
+| R1 content | `learning/content.py::lang_view`, `knowledge/review.py::published` | A text object with `ur` is still text; a lesson, unit, card, term, dhikr, recitation or line with no Urdu version is served in English |
+| R3 meaning under the verse | `knowledge/scripture.py` (`urdu_junagarhi`), `knowledge/sources/quranenc.py`, `hadeethenc.py` (`ur`), `sources/sync.py`, `infra/scripts/deploy.sh::sync_sources` | The Urdu meaning is the stored QuranEnc record (Muhammad Junagarhi); until it is loaded, the English one (`translation_lang` says which). The deploy fetches a key or language it has never fetched, then `load_corpus` loads the changed file |
+| R3 assistant | `knowledge/ai/agents.py`, prompts (composer, explainer, guide), `ai/textcheck.py` (`arabic_in`, `language_matches`), `ai/screen.py` (`match_form`) | Urdu questions get Urdu answers from Urdu passages; an Arabic quotation inside an Urdu answer is refused (Arabic-only letters or vowel marks), Urdu prose is not; danger and screen phrases in `ur` are read, with Urdu and Arabic keyboard letters folded (ی/ي, ک/ك, ہ ۃ ھ/ه, ے/ي) |
+| R6 missing Urdu → English | `core/langs.py::pick`, `review.published(fallback=True)` | Display only: the search index (`cards.py`), the glossary terms given to a model, and the glossary gap record use each language's own text (`fallback=False`) |

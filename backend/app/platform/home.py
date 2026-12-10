@@ -22,6 +22,7 @@ from app.core import clientkey, limits
 from app.core.config import get_settings
 from app.core.db import release
 from app.core.deps import OptionalUser, Session
+from app.core.langs import Lang
 from app.knowledge.ai import agents, gate
 from app.knowledge.ai.client import AiUnavailable
 from app.knowledge.request_context import call_budget
@@ -48,7 +49,7 @@ class OrderIn(BaseModel):
     """The learning summary given to the guide (LRN-07), plus the bucket. Nothing else."""
 
     model_config = ConfigDict(extra="forbid")
-    lang: Literal["ar", "en", "tl"]
+    lang: Lang
     bucket: Bucket
     mastered: list[Id] = Field(default_factory=list, max_length=60)
     reviewing: list[Id] = Field(default_factory=list, max_length=60)

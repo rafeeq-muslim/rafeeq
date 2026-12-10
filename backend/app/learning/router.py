@@ -2,7 +2,7 @@
 
 import re
 from datetime import UTC, datetime
-from typing import Annotated, Literal
+from typing import Annotated
 
 from fastapi import APIRouter, HTTPException, Response, status
 from fastapi.responses import FileResponse
@@ -12,6 +12,7 @@ from sqlalchemy import select
 from app.core import ratelimit
 from app.core.config import get_settings
 from app.core.deps import CurrentUser, OptionalUser, Session
+from app.core.langs import Lang
 from app.knowledge.review import published
 from app.learning.content import build_content, store
 from app.learning.models import LessonCompletion, ObjectiveMastery, UnitUnlock
@@ -21,9 +22,7 @@ PREVIEW_ROLES = ("team", "sharia_reviewer", "admin")
 
 
 @router.get("/content")
-async def content(
-    session: Session, user: OptionalUser, response: Response, lang: Literal["ar", "en", "tl"] = "ar", preview: bool = False
-) -> dict:
+async def content(session: Session, user: OptionalUser, response: Response, lang: Lang = "ar", preview: bool = False) -> dict:
     if preview and not (user and any(user.has(r) for r in PREVIEW_ROLES)):
         raise HTTPException(status.HTTP_403_FORBIDDEN, "preview_requires_team")
     units_live = await published(session, "unit", lang)

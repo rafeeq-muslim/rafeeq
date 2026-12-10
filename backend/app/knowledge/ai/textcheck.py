@@ -8,6 +8,11 @@ ARABIC = re.compile(r"[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]")
 SALLA = "ﷺ"  # ﷺ, appears in the source translations themselves (plan 4.6 check 4)
 _DIACRITICS = re.compile(r"[ؐ-ًؚ-ٰٟۖ-ۭـ]")
 _FOLD = str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ى": "ي", "ة": "ه", "ؤ": "و", "ئ": "ي"})
+# PLT-03: Urdu is written in Arabic script with its own yeh, kaf and heh, and people type
+# either form (an Arabic keyboard gives ي ك ه). Phrase screens fold both sides with this, so
+# an Urdu danger phrase matches however it is typed. Not part of `normalize`: the stored
+# full-text vectors (models.TSV_SQL) keep Urdu letters as written.
+_UR_FOLD = str.maketrans({"ی": "ي", "ې": "ي", "ے": "ي", "ۓ": "ي", "ک": "ك", "ہ": "ه", "ۂ": "ه", "ۃ": "ه", "ھ": "ه"})
 MARKER = re.compile(r"\{\{q:([^{}\s]+)\}\}")
 WORD = re.compile(r"[\w؀-ۿ']+", re.U)
 
@@ -23,6 +28,11 @@ def normalize(text: str) -> str:
     t = _AR_PUNCT.sub(" ", t)
     t = re.sub(r"[^\w؀-ۿ\s']", " ", t)
     return re.sub(r"\s+", " ", t).strip()
+
+
+def match_form(text: str) -> str:
+    """`normalize`, with Urdu letters folded to their Arabic forms: for phrase screens only."""
+    return normalize(text).translate(_UR_FOLD)
 
 
 def words(text: str) -> list[str]:
@@ -127,6 +137,26 @@ def has_arabic(text: str) -> bool:
     return bool(ARABIC.search(text.replace(SALLA, "")))
 
 
+# Letters Arabic writes and Urdu does not (Urdu has ی ک ہ/ۃ), and the short vowels
+# a quoted verse or hadith carries; Urdu prose writes neither (a tanween as in «فوراً» is fine).
+_ARABIC_ONLY_LETTERS = re.compile("[يكةى]")
+_ARABIC_VOWELS = re.compile("[َ-ْ]")
+
+
+def arabic_in(text: str, lang: str) -> bool:
+    """Arabic text in a `lang` text, where it does not belong (verify check 4,
+    KNW-10 R2). English and Tagalog: any Arabic script. Urdu is written in
+    Arabic script itself, so only Arabic that is not Urdu counts: several
+    Arabic-only letters or voweled words (PLT-03 R3: the verse is shown as
+    the stored Arabic, never inside the Urdu text)."""
+    if lang == "ar":
+        return False
+    t = text.replace(SALLA, "")
+    if lang == "ur":
+        return len(_ARABIC_ONLY_LETTERS.findall(t)) >= 3 or len(_ARABIC_VOWELS.findall(t)) >= 4
+    return bool(ARABIC.search(t))
+
+
 # Quoted spans: "…", “…”, «…», ﴿…﴾, „…“
 _QUOTE_END = {'"': '"', "“": "”", "«": "»", "﴿": "﴾", "„": "“"}
 
@@ -182,18 +212,28 @@ _STOP = {
         "din",
     },
 }
+# PLT-03: function words that tell Urdu from Arabic (both in Arabic script), as `normalize` leaves them.
+_STOP_UR = {normalize(w) for w in ("ہے", "ہیں", "کے", "کی", "کا", "میں", "اور", "سے", "نہیں", "کو", "یہ", "وہ", "بھی", "کر", "ہو")}
+_STOP_AR = {normalize(w) for w in ("في", "من", "على", "إلى", "عن", "أن", "هذا", "هذه", "التي", "الذي", "هو", "هي", "كان", "لا", "ما")}
 
 
 def language_matches(text: str, lang: str) -> bool:
-    """Plan 4.6 check 6. Arabic: most letters are Arabic. en vs tl: function
-    words decide; short or ambiguous text passes."""
+    """Plan 4.6 check 6. Arabic and Urdu: most letters are Arabic script, and
+    function words tell the two apart. en vs tl: function words decide; short
+    or ambiguous text passes."""
     body = strip_markers(text)
     letters = [c for c in body if c.isalpha()]
     if not letters:
         return False
     arabic_share = sum(1 for c in letters if ARABIC.match(c)) / len(letters)
-    if lang == "ar":
-        return arabic_share >= 0.6
+    if lang in ("ar", "ur"):
+        if arabic_share < 0.6:
+            return False
+        ws = words(body)
+        ur, ar = sum(1 for w in ws if w in _STOP_UR), sum(1 for w in ws if w in _STOP_AR)
+        if ur + ar < 4:
+            return True
+        return (ur >= ar) if lang == "ur" else (ar >= ur)
     if arabic_share > 0.2:
         return False
     ws = words(body)

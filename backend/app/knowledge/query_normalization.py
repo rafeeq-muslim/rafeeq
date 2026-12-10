@@ -46,6 +46,7 @@ _LEADING = {
     "ar": ("ما معنى", "ما هو", "ما هي", "ما حكم", "ماذا", "ما", "هل", "كيف", "لماذا", "متى", "اين", "أين"),
     "en": ("what does", "what is", "what are", "what", "how do i", "how do", "how", "why", "when", "is it", "can i"),
     "tl": ("ano ang", "ano", "paano", "bakit", "kailan"),
+    "ur": ("کیا", "کیسے", "کیوں", "کب"),
 }
 
 

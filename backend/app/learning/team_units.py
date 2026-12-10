@@ -16,6 +16,8 @@ import re
 from pathlib import Path
 from typing import Any
 
+from app.core.langs import LANGS
+
 MEDIA_ROUTE = "/api/content/media"
 
 
@@ -50,14 +52,14 @@ def convert(unit: dict, unit_dir: str) -> tuple[dict, list[dict]]:
             quran = _ref(c.get("ref") or c.get("quran_ref")) if kind in ("quran", "fatiha") else None
             if quran and c.get("excerpt"):
                 # LRN-01 R2: the book quotes part of the verse; per language a word span of
-                # the stored Arabic and, for en/tl, the book's own translation of that part.
+                # the stored Arabic and, for en/tl/ur, the book's own translation of that part.
                 quran["excerpt"] = c["excerpt"]
             card: dict[str, Any] = {
                 "id": c["id"],
                 "kind": "step" if c.get("image") else "text",
                 # Verse-only card: an empty string per language, never {} (issue #9: an
                 # empty object reached the page as card text and crashed lesson 1).
-                "text": dict.fromkeys(("ar", "en", "tl"), "") if (kind == "quran" and quran) else c.get("text", {}),
+                "text": dict.fromkeys(LANGS, "") if (kind == "quran" and quran) else c.get("text", {}),
                 "image_url": _image(unit_dir, c.get("image")),
                 "extra_images": [_image(unit_dir, i) for i in c.get("extra_images", [])],
                 "quran": quran,
