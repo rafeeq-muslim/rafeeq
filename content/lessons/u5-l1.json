@@ -29,7 +29,7 @@
         "ar": "في حالِ لُبس الخُفين أو الجوربين فيُمكن المسحُ عليهما دون الحاجةِ إلى غسلِ الرجلين، بشروط هي:\n1. أن يكونَ لُبسهما بعد طهارةٍ كاملةٍ من الحدث الأصغر والحدث الأكبر، غُسلت فيها الأرجل.\n2. أن يكونا طاهرين غير نجسين.\n3. أن يكون المسح في المدة المحدد له.\n4. أن يكونا حلالين، فلا يكونا مثلا مسروقين أو مغصوبين.",
         "en": "When a person wears socks or Khuffs, he may wipe over them during ablution, without washing the feet, with the following conditions:\n1. Putting them on after entering a state of complete purification, with no minor or major impurity, and after washing his feet.\n2. The socks or Khuffs should be pure, not touched by impurity.\n3. The wiping should occur within the permissible time limit.\n4. The socks or Khuffs should be lawfully earned, not stolen or seized by force.",
         "tl": "Maaari mong punasan ang iyong medyas o Khuff kapag isinasaalang-alang ang mga sumusunod na kundisyon:\n1 Dapat mong isuot ang mga ito pagkatapos magsagawa ng isang paghuhugas kung saan hugasan mo ang iyong mga paa.\n2 Ang medyas at Khuff ay dapat na maging malinis sa anumang karumihan.\n3 Ang oras ng pagpahid sa medyas at ang Khuff ay mayroong limitisyon.\n4 Ang medyas at Khuff ay dapat mula sa halal hindi ito ninakaw o kinuha ng sapilitan halimbawa.",
-        "ur": "چمڑے یا کپڑے کے موزے پہنے ہونے کی صورت میں انھیں نکال کر دھونے کے بجائے ان پر مسح کیا جا سکتا ہے، لیکن اس کے لیے درج ذیل شرطیں ہیں:\n1. انھیں حدث اصغر اور حدث اکبر سے ایسی مکمل طہارت حاصل کرنے کے بعد پہنا گیا ہو جس میں پیروں کو دھویا گیا ہو۔\n2. دونوں موزے پاک ہوں، گندے نہ ہوں۔\n3. مسح اس کے لیے مقررہ وقت کے اندر کیا گیا ہو۔\n4. دونوں موزے حلال ہوں، چرائے ہوئے یا غصب کیے ہوئے نہ ہوں۔"
+        "ur": "چمڑے یا کپڑے کے موزے پہنے ہونے کی صورت میں انھیں نکال کر دھونے کے بجائے ان پر مسح کیا جا سکتا ہے، لیکن اس کے لیے درج ذیل شرطیں ہیں:\n1. انھیں حدث اصغر اور حدث اکبر سے ایسی مکمل طہارت حاصل کرنے کے بعد پہنا گیا ہو جس میں پیروں کو دھویا گیا ہو۔\n2. دونوں پاؤں پاک ہوں، گندے نہ ہوں۔\n3. مسح اس کے لیے مقررہ وقت کے اندر کیا گیا ہو۔\n4. دونوں موزے حلال ہوں، چرائے ہوئے یا غصب کیے ہوئے نہ ہوں۔"
       },
       "image_url": null,
       "quran": null,
@@ -94,7 +94,7 @@
         "ar": "مبطلات المسح:\n01 ما يوجب الوضوء أو الغسل.\n02 انتهاء وقت مدة المسح.",
         "en": "What makes the wiping invalid:\n1. What makes Wudū' or Ghusl obligatory.\n2. The expiration of the fixed time limit for wiping.",
         "tl": "Mga bagay na nakakawala ng bisa nito:\n1 Ang anumang nag-oobliga ng wudhu o paligo.\n2 Kapag natapos na ang limit o tagal ng pagpunas.",
-        "ur": "مسح کو باطل کرنے والی چیزیں:\n1. وضو یا غسل کو واجب کرنے والی ساری چیزیں۔\n2. مسح کی مدت کا ختم ہو جانا۔"
+        "ur": "مسح کو باطل کرنے والی چیزیں:\n1. غسل کو واجب کرنے والی ساری چیزیں۔\n2. مسح کی مدت کا ختم ہو جانا۔"
       },
       "image_url": null,
       "quran": null,
@@ -275,7 +275,7 @@
             "ar": "أن يكونا طاهرين، حلالين غير مسروقين ولا مغصوبين",
             "en": "They must be pure, and lawfully owned — not stolen or seized",
             "tl": "Dapat malinis ang mga ito at mula sa halal, hindi ninakaw o kinuha nang sapilitan",
-            "ur": "دونوں موزے پاک اور حلال ہوں، چرائے ہوئے یا غصب کیے ہوئے نہ ہوں"
+            "ur": "دونوں پاؤں پاک ہوں، اور موزے حلال ہوں، چرائے ہوئے یا غصب کیے ہوئے نہ ہوں"
           }
         },
         {
@@ -661,25 +661,11 @@
       "why": "decision 2026-10-06 (2): the printed Arabic edition is the reference (what requires wudu or ghusl); AUTHORED Tagalog wording"
     },
     {
-      "card": "u5-l1-c1",
-      "lang": "ur",
-      "from": "دونوں پاؤں پاک ہوں",
-      "to": "دونوں موزے پاک ہوں",
-      "why": "decision 2026-10-06 (2): the printed Arabic edition is the reference: the Urdu edition says the feet must be pure; the Arabic says the khuffs or socks («أن يكونا طاهرين»)"
-    },
-    {
       "card": "u5-l1-c2",
       "lang": "ur",
       "from": "خف› سے مراد",
       "to": "لفظ (خف) سے مراد",
       "why": "a broken quotation mark in the Urdu edition written as in the next line «لفظ (جورب)»"
-    },
-    {
-      "card": "u5-l1-c6",
-      "lang": "ur",
-      "from": "",
-      "to": "وضو یا ",
-      "why": "decision 2026-10-06 (2): the printed Arabic edition is the reference: the Urdu edition says only what requires ghusl; the Arabic says what requires wudu or ghusl («ما يوجب الوضوء أو الغسل»), as decided for Filipino; AUTHORED"
     },
     {
       "card": "u5-l1-c7",
