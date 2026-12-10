@@ -5,7 +5,8 @@
   "title": {
     "ar": "المسح على الخفين والجوربين",
     "en": "Wiping over Khuffs and Socks",
-    "tl": "Pagpahid sa Khuff at Medyas"
+    "tl": "Pagpahid sa Khuff at Medyas",
+    "ur": "چمڑے اور کپڑے کے موزوں پر مسح"
   },
   "source": {
     "site_section": "المسح على الخفين والجوربين (intro + tab7_1…tab7_4)",
@@ -17,7 +18,8 @@
   "review_status": {
     "ar": "in_review",
     "en": "in_review",
-    "tl": "in_review"
+    "tl": "in_review",
+    "ur": "in_review"
   },
   "cards": [
     {
@@ -26,7 +28,8 @@
       "text": {
         "ar": "في حالِ لُبس الخُفين أو الجوربين فيُمكن المسحُ عليهما دون الحاجةِ إلى غسلِ الرجلين، بشروط هي:\n1. أن يكونَ لُبسهما بعد طهارةٍ كاملةٍ من الحدث الأصغر والحدث الأكبر، غُسلت فيها الأرجل.\n2. أن يكونا طاهرين غير نجسين.\n3. أن يكون المسح في المدة المحدد له.\n4. أن يكونا حلالين، فلا يكونا مثلا مسروقين أو مغصوبين.",
         "en": "When a person wears socks or Khuffs, he may wipe over them during ablution, without washing the feet, with the following conditions:\n1. Putting them on after entering a state of complete purification, with no minor or major impurity, and after washing his feet.\n2. The socks or Khuffs should be pure, not touched by impurity.\n3. The wiping should occur within the permissible time limit.\n4. The socks or Khuffs should be lawfully earned, not stolen or seized by force.",
-        "tl": "Maaari mong punasan ang iyong medyas o Khuff kapag isinasaalang-alang ang mga sumusunod na kundisyon:\n1 Dapat mong isuot ang mga ito pagkatapos magsagawa ng isang paghuhugas kung saan hugasan mo ang iyong mga paa.\n2 Ang medyas at Khuff ay dapat na maging malinis sa anumang karumihan.\n3 Ang oras ng pagpahid sa medyas at ang Khuff ay mayroong limitisyon.\n4 Ang medyas at Khuff ay dapat mula sa halal hindi ito ninakaw o kinuha ng sapilitan halimbawa."
+        "tl": "Maaari mong punasan ang iyong medyas o Khuff kapag isinasaalang-alang ang mga sumusunod na kundisyon:\n1 Dapat mong isuot ang mga ito pagkatapos magsagawa ng isang paghuhugas kung saan hugasan mo ang iyong mga paa.\n2 Ang medyas at Khuff ay dapat na maging malinis sa anumang karumihan.\n3 Ang oras ng pagpahid sa medyas at ang Khuff ay mayroong limitisyon.\n4 Ang medyas at Khuff ay dapat mula sa halal hindi ito ninakaw o kinuha ng sapilitan halimbawa.",
+        "ur": "چمڑے یا کپڑے کے موزے پہنے ہونے کی صورت میں انھیں نکال کر دھونے کے بجائے ان پر مسح کیا جا سکتا ہے، لیکن اس کے لیے درج ذیل شرطیں ہیں:\n1. انھیں حدث اصغر اور حدث اکبر سے ایسی مکمل طہارت حاصل کرنے کے بعد پہنا گیا ہو جس میں پیروں کو دھویا گیا ہو۔\n2. دونوں موزے پاک ہوں، گندے نہ ہوں۔\n3. مسح اس کے لیے مقررہ وقت کے اندر کیا گیا ہو۔\n4. دونوں موزے حلال ہوں، چرائے ہوئے یا غصب کیے ہوئے نہ ہوں۔"
       },
       "image_url": null,
       "quran": null,
@@ -38,7 +41,8 @@
       "text": {
         "ar": "الخفان هما: ما يُلبَس في الرِّجلِ مِن جلدٍ رقيقٍ ونحوه، ومثلها الأحذية التي تستر القدمين.\nالجوربان هما: ما يَلبسهُ الإنسانُ في قدميهِ من القماش ونحوه وهو ما يُعرف (بالشراب).",
         "en": "Khuffs: are footwear made of thin leather; the same ruling applies to shoes that cover feet.\nSocks: are footwear made of fabric and the like.",
-        "tl": "Ang Khuff: bagay na sinusuot ng tao mula sa manipis na balat ng hayop o kahalintulad nito, tulad ng pagsuot ng sapatos na tumatakip sa dalawang paa.\nAng Jawrab: bagay na sinusuot ng tao sa kanyang paa mula sa tela o kapareho nito at ito at tinatawag na medyas."
+        "tl": "Ang Khuff: bagay na sinusuot ng tao mula sa manipis na balat ng hayop o kahalintulad nito, tulad ng pagsuot ng sapatos na tumatakip sa dalawang paa.\nAng Jawrab: bagay na sinusuot ng tao sa kanyang paa mula sa tela o kapareho nito at ito at tinatawag na medyas.",
+        "ur": "لفظ (خف) سے مراد پیروں میں پہنے جانے والے پتلے چمڑے وغیرہ کے موزے ہیں، اسی کے حکم میں وہ جوتے بھی آ جاتے ہیں، جو دونوں قدموں کو ڈھانک کر رکھتے ہیں۔\nجب کہ لفظ (جورب) سے مراد کپڑے وغیرہ کے موزے ہیں، جو پیروں میں پہنے جاتے ہیں۔"
       },
       "image_url": null,
       "quran": null,
@@ -50,7 +54,8 @@
       "text": {
         "ar": "حِكمةُ مشروعيَّة المسحِ على الخُفَّينِ:\nالحِكمةُ من المسحِ على الخُفَّين هي التيسيرُ والتَّخفيفُ عن المسلمين، الذين يشقُّ عليهم نزْعُ الخُفِّ أو الجورب وغَسلُ الرِّجلين، خاصَّةً في أوقاتِ الشِّتاء والبَردِ الشَّديد، وفي السَّفَر.",
         "en": "Wisdom behind prescribing the wiping over Khuffs:\nWiping over the Khuffs is meant to make things easier for Muslims who find it hard to take the socks or Khuffs to wash their feet, especially during winter and severe cold as well as travel.",
-        "tl": "Ang karunungan sa likod ng pagsasabatas nito:\nUpang mapadali ang mga pagsamba para sa mga Muslim, gawing madali para sa mga hindi mahuhubad ang kanilang mga medyas at paghugas ng dalawang paa lalo na sa panahon ng taglamig, at sa oras ng paglalakbay."
+        "tl": "Ang karunungan sa likod ng pagsasabatas nito:\nUpang mapadali ang mga pagsamba para sa mga Muslim, gawing madali para sa mga hindi mahuhubad ang kanilang mga medyas at paghugas ng dalawang paa lalo na sa panahon ng taglamig, at sa oras ng paglalakbay.",
+        "ur": "موزوں پر مسح کرنے کی اجازت دینے کی حکمت:\nموزوں پر مسح کی حکمت ہے مسلمانوں کے لیے آسانی فراہم کرنا، جنھیں موزے اتار کر پیروں کو دھونے میں پریشانی ہوتی ہے خاص طور سے جاڑے اور سخت ٹھنڈی کے وقت اور سفر کی حالت میں۔"
       },
       "image_url": null,
       "quran": null,
@@ -62,7 +67,8 @@
       "text": {
         "ar": "مدة المسح:\nالمقيم: يوم وليلة (24 ساعة).\nالمسافر: ثلاثة أيام بلياليها (72 ساعة).\nيبدأ حساب مدة المسح من أول مسح على الخفين أو الجوربين بعد الحدث.",
         "en": "Permissible time limit for wiping:\nFor non-travelers: one day and one night (24 hours).\nFor travelers: three days and three nights (72 hours).\nThe permissible time limit for wiping over the socks or Khuffs begins from the first such wiping after breaking one's Wudū'.",
-        "tl": "Limitasyon o bisa ng pagpahid:\nIsang araw at gabi (24 na oras) para sa mga residente.\nTatlong araw at gabi (72 oras) para sa mga manlalakbay\nAng tagal ay nagsisimula mula sa unang pagpunas sa khuff o medyas pagkatapos na mawala ang estado ng ritwal na karumihan."
+        "tl": "Limitasyon o bisa ng pagpahid:\nIsang araw at gabi (24 na oras) para sa mga residente.\nTatlong araw at gabi (72 oras) para sa mga manlalakbay\nAng tagal ay nagsisimula mula sa unang pagpunas sa khuff o medyas pagkatapos na mawala ang estado ng ritwal na karumihan.",
+        "ur": "مسح کی مدت:\nمقیم کے لیے ایک دن اور ایک رات (چوبیس گھنٹے)۔\nمسافر کے لیے تین دن اور تین رات (72 گھنٹے)۔\nمسح کی مدت کی شروعات حدث کے بعد موزوں پر کیے جانے والے پہلے مسح سے ہوتی ہے۔"
       },
       "image_url": null,
       "quran": null,
@@ -74,7 +80,8 @@
       "text": {
         "ar": "صفة المسح على الخفين أو الجوربين:\n1. تُبلُّ اليدين.\n2. تُمررُ اليدُ على ظاهرِ القدمِ (من أطرافِ الأصابع إلى أول الساق).\n3. تُمسحُ القدمُ اليمنى باليدِ اليمنى والقدمُ اليسرى باليدِ اليسرى.",
         "en": "How to wipe over the socks or Khuffs:\n1. Get your hands wet.\n2. Pass your hand over the foot (from the toe to the shin).\n3. The right foot is wiped with the right hand and the left foot with the left hand.",
-        "tl": "Paraan ng pagpahid sa medyas at Kuff:\n1 Basain ang iyong mga kamay ng tubig.\n2 Ipahid ang iyong kamay sa ibabaw ng iyong mga paa na nagsisimula sa mga daliri sa paa at nagtatapos sa bukung-bukong.\n3 Gamitin ang iyong kanang kamay nang isang beses para sa iyong kanang paa at ang kaliwang kamay isang beses para sa kaliwang paa."
+        "tl": "Paraan ng pagpahid sa medyas at Kuff:\n1 Basain ang iyong mga kamay ng tubig.\n2 Ipahid ang iyong kamay sa ibabaw ng iyong mga paa na nagsisimula sa mga daliri sa paa at nagtatapos sa bukung-bukong.\n3 Gamitin ang iyong kanang kamay nang isang beses para sa iyong kanang paa at ang kaliwang kamay isang beses para sa kaliwang paa.",
+        "ur": "چمڑے یا کپڑے وغیرہ سے بنے موزوں پر مسح کرنے کا طریقہ:\n1. دونوں ہاتھوں کو بھگویا جائے گا۔\n2. ہاتھ کو قدم کے ظاہری حصے پر پھیرا جائے گا (انگلیوں کے کناروں سے پنڈلی کے آغاز تک)۔\n3. دائیں قدم کا دائیں ہاتھ سے اور بائیں قدم کا بائیں ہاتھ سے مسح کیا جائے گا۔"
       },
       "image_url": null,
       "quran": null,
@@ -86,7 +93,8 @@
       "text": {
         "ar": "مبطلات المسح:\n01 ما يوجب الوضوء أو الغسل.\n02 انتهاء وقت مدة المسح.",
         "en": "What makes the wiping invalid:\n1. What makes Wudū' or Ghusl obligatory.\n2. The expiration of the fixed time limit for wiping.",
-        "tl": "Mga bagay na nakakawala ng bisa nito:\n1 Ang anumang nag-oobliga ng wudhu o paligo.\n2 Kapag natapos na ang limit o tagal ng pagpunas."
+        "tl": "Mga bagay na nakakawala ng bisa nito:\n1 Ang anumang nag-oobliga ng wudhu o paligo.\n2 Kapag natapos na ang limit o tagal ng pagpunas.",
+        "ur": "مسح کو باطل کرنے والی چیزیں:\n1. وضو یا غسل کو واجب کرنے والی ساری چیزیں۔\n2. مسح کی مدت کا ختم ہو جانا۔"
       },
       "image_url": null,
       "quran": null,
@@ -98,7 +106,8 @@
       "text": {
         "ar": "وفي بعض مسائل هذا الدرس خلاف بين العلماء، وما ذُكر هنا قولٌ معتبر من أقوالهم، فتعلّم تفاصيلها مع مرشدك.",
         "en": "Scholars differ on some points in this lesson; what is given here is one recognised view among theirs. Learn the details with your mentor.",
-        "tl": "May pagkakaiba ng pananaw ang mga iskolar sa ilang punto ng araling ito; ang nakasaad dito ay isa sa kanilang kinikilalang pananaw. Pag-aralan ang mga detalye kasama ang iyong mentor."
+        "tl": "May pagkakaiba ng pananaw ang mga iskolar sa ilang punto ng araling ito; ang nakasaad dito ay isa sa kanilang kinikilalang pananaw. Pag-aralan ang mga detalye kasama ang iyong mentor.",
+        "ur": "اس سبق کے بعض مسائل میں علما کے درمیان اختلاف ہے، اور یہاں جو بیان ہوا ہے وہ ان کے معتبر اقوال میں سے ایک ہے۔ ان کی تفصیلات اپنے رہنما (مینٹر) کے ساتھ سیکھیں۔"
       },
       "image_url": null,
       "quran": null,
@@ -113,12 +122,14 @@
       "text": {
         "ar": "يعرف متى يجوز المسح على الخفين والجوربين وشروطه",
         "en": "Knows when wiping over khuffs and socks is allowed, and its conditions",
-        "tl": "Alam kung kailan maaaring magpahid sa khuff at medyas, at ang mga kondisyon nito"
+        "tl": "Alam kung kailan maaaring magpahid sa khuff at medyas, at ang mga kondisyon nito",
+        "ur": "جانتا ہے کہ موزوں پر مسح کب جائز ہے اور اس کی شرطیں کیا ہیں"
       },
       "label": {
         "ar": "متى يجوز المسح على الخفين والجوربين",
         "en": "When wiping over leather and cloth socks is allowed",
-        "tl": "Kailan pinapayagan ang pagpunas sa khuff at medyas"
+        "tl": "Kailan pinapayagan ang pagpunas sa khuff at medyas",
+        "ur": "موزوں پر مسح کب جائز ہے"
       },
       "cards": [
         "u5-l1-c1",
@@ -132,12 +143,14 @@
       "text": {
         "ar": "يعرف مدة المسح للمقيم والمسافر",
         "en": "Knows how long wiping lasts for a resident and for a traveller",
-        "tl": "Alam ang tagal ng pagpahid para sa residente at sa manlalakbay"
+        "tl": "Alam ang tagal ng pagpahid para sa residente at sa manlalakbay",
+        "ur": "مقیم اور مسافر کے لیے مسح کی مدت جانتا ہے"
       },
       "label": {
         "ar": "مدة المسح",
         "en": "How long wiping is allowed",
-        "tl": "Gaano katagal pinapayagan ang pagpunas"
+        "tl": "Gaano katagal pinapayagan ang pagpunas",
+        "ur": "مسح کی مدت"
       },
       "cards": [
         "u5-l1-c4"
@@ -149,12 +162,14 @@
       "text": {
         "ar": "يصف صفة المسح",
         "en": "Describes how to wipe",
-        "tl": "Nailalarawan ang paraan ng pagpahid"
+        "tl": "Nailalarawan ang paraan ng pagpahid",
+        "ur": "مسح کا طریقہ بیان کرتا ہے"
       },
       "label": {
         "ar": "صفة المسح",
         "en": "How to wipe",
-        "tl": "Kung paano magpunas"
+        "tl": "Kung paano magpunas",
+        "ur": "مسح کا طریقہ"
       },
       "cards": [
         "u5-l1-c5"
@@ -166,12 +181,14 @@
       "text": {
         "ar": "يعرف ما يبطل المسح",
         "en": "Knows what makes the wiping invalid",
-        "tl": "Alam ang nakasisira sa bisa ng pagpahid"
+        "tl": "Alam ang nakasisira sa bisa ng pagpahid",
+        "ur": "جانتا ہے کہ مسح کن چیزوں سے باطل ہوتا ہے"
       },
       "label": {
         "ar": "ما يبطل المسح",
         "en": "What ends the wiping allowance",
-        "tl": "Ang nakakasira sa pagpunas"
+        "tl": "Ang nakakasira sa pagpunas",
+        "ur": "مسح کو باطل کرنے والی چیزیں"
       },
       "cards": [
         "u5-l1-c6"
@@ -192,7 +209,8 @@
       "prompt": {
         "ar": "يُشترط أن يكون لبس الخفين أو الجوربين:",
         "en": "The khuffs or socks must be put on:",
-        "tl": "Dapat isuot ang medyas o khuff:"
+        "tl": "Dapat isuot ang medyas o khuff:",
+        "ur": "موزے پہننے کی شرط یہ ہے کہ انہیں پہنا گیا ہو:"
       },
       "options": [
         {
@@ -200,7 +218,8 @@
           "text": {
             "ar": "بعد طهارة كاملة غُسلت فيها الرجلان",
             "en": "after a complete purification in which the feet were washed",
-            "tl": "pagkatapos ng paghuhugas kung saan hinugasan ang mga paa"
+            "tl": "pagkatapos ng paghuhugas kung saan hinugasan ang mga paa",
+            "ur": "ایسی مکمل طہارت کے بعد جس میں پیروں کو دھویا گیا ہو"
           }
         },
         {
@@ -208,7 +227,8 @@
           "text": {
             "ar": "قبل الوضوء",
             "en": "before wudu",
-            "tl": "bago mag-wudhu"
+            "tl": "bago mag-wudhu",
+            "ur": "وضو سے پہلے"
           }
         },
         {
@@ -216,7 +236,8 @@
           "text": {
             "ar": "في أي وقت ولو بلا طهارة",
             "en": "At any time, even without purity",
-            "tl": "Kahit kailan, kahit walang kalinisan"
+            "tl": "Kahit kailan, kahit walang kalinisan",
+            "ur": "کسی بھی وقت، چاہے طہارت نہ ہو"
           }
         }
       ],
@@ -235,7 +256,8 @@
       "prompt": {
         "ar": "أيّ هذه من شروط المسح؟",
         "en": "Which of these is a condition for wiping?",
-        "tl": "Alin dito ang kondisyon sa pagpunas?"
+        "tl": "Alin dito ang kondisyon sa pagpunas?",
+        "ur": "ان میں سے کون سی بات مسح کی شرطوں میں سے ہے؟"
       },
       "options": [
         {
@@ -243,7 +265,8 @@
           "text": {
             "ar": "أن يكون المسح بعد انتهاء المدة",
             "en": "The wiping must be after the time limit has ended",
-            "tl": "Ang pagpahid ay dapat pagkatapos ng limitasyon ng oras"
+            "tl": "Ang pagpahid ay dapat pagkatapos ng limitasyon ng oras",
+            "ur": "مسح مدت ختم ہونے کے بعد کیا جائے"
           }
         },
         {
@@ -251,7 +274,8 @@
           "text": {
             "ar": "أن يكونا طاهرين، حلالين غير مسروقين ولا مغصوبين",
             "en": "They must be pure, and lawfully owned — not stolen or seized",
-            "tl": "Dapat malinis ang mga ito at mula sa halal, hindi ninakaw o kinuha nang sapilitan"
+            "tl": "Dapat malinis ang mga ito at mula sa halal, hindi ninakaw o kinuha nang sapilitan",
+            "ur": "دونوں موزے پاک اور حلال ہوں، چرائے ہوئے یا غصب کیے ہوئے نہ ہوں"
           }
         },
         {
@@ -259,7 +283,8 @@
           "text": {
             "ar": "أن يكونا جديدين",
             "en": "That they are new",
-            "tl": "Na bago ang mga ito"
+            "tl": "Na bago ang mga ito",
+            "ur": "دونوں موزے نئے ہوں"
           }
         }
       ],
@@ -277,7 +302,8 @@
       "prompt": {
         "ar": "الحكمة من المسح على الخفين:",
         "en": "The wisdom behind wiping over khuffs:",
-        "tl": "Ang karunungan sa likod ng pagpahid:"
+        "tl": "Ang karunungan sa likod ng pagpahid:",
+        "ur": "موزوں پر مسح کی حکمت:"
       },
       "options": [
         {
@@ -285,7 +311,8 @@
           "text": {
             "ar": "التشديد على المسلمين",
             "en": "to make things harder for Muslims",
-            "tl": "upang pahirapan ang mga Muslim"
+            "tl": "upang pahirapan ang mga Muslim",
+            "ur": "مسلمانوں پر سختی کرنا"
           }
         },
         {
@@ -293,7 +320,8 @@
           "text": {
             "ar": "عادة لا حكمة فيها",
             "en": "A habit with no wisdom behind it",
-            "tl": "Isang kaugalian lamang na walang karunungan"
+            "tl": "Isang kaugalian lamang na walang karunungan",
+            "ur": "ایک عادت جس میں کوئی حکمت نہیں"
           }
         },
         {
@@ -301,7 +329,8 @@
           "text": {
             "ar": "التيسير والتخفيف على المسلمين، خاصة في الشتاء والبرد الشديد والسفر",
             "en": "to make things easier for Muslims, especially in winter and severe cold, and in travel",
-            "tl": "upang mapadali para sa mga Muslim, lalo na sa panahon ng taglamig at sa paglalakbay"
+            "tl": "upang mapadali para sa mga Muslim, lalo na sa panahon ng taglamig at sa paglalakbay",
+            "ur": "مسلمانوں کے لیے آسانی فراہم کرنا، خاص طور سے جاڑے، سخت ٹھنڈک اور سفر میں"
           }
         }
       ],
@@ -319,7 +348,8 @@
       "prompt": {
         "ar": "صِل كل شخص بمدة المسح له",
         "en": "Match each person with how long he may wipe",
-        "tl": "Itugma ang bawat tao sa tagal ng kanyang pagpahid"
+        "tl": "Itugma ang bawat tao sa tagal ng kanyang pagpahid",
+        "ur": "ہر شخص کو اس کے مسح کی مدت سے ملائیں"
       },
       "left": [
         {
@@ -327,7 +357,8 @@
           "text": {
             "ar": "المقيم",
             "en": "A non-traveller (resident)",
-            "tl": "Ang residente"
+            "tl": "Ang residente",
+            "ur": "مقیم"
           }
         },
         {
@@ -335,7 +366,8 @@
           "text": {
             "ar": "المسافر",
             "en": "A traveller",
-            "tl": "Ang manlalakbay"
+            "tl": "Ang manlalakbay",
+            "ur": "مسافر"
           }
         }
       ],
@@ -345,7 +377,8 @@
           "text": {
             "ar": "ثلاثة أيام بلياليها (72 ساعة)",
             "en": "three days and three nights (72 hours)",
-            "tl": "tatlong araw at gabi (72 oras)"
+            "tl": "tatlong araw at gabi (72 oras)",
+            "ur": "تین دن اور تین رات (72 گھنٹے)"
           }
         },
         {
@@ -353,7 +386,8 @@
           "text": {
             "ar": "يوم وليلة (24 ساعة)",
             "en": "one day and one night (24 hours)",
-            "tl": "isang araw at gabi (24 na oras)"
+            "tl": "isang araw at gabi (24 na oras)",
+            "ur": "ایک دن اور ایک رات (24 گھنٹے)"
           }
         }
       ],
@@ -380,7 +414,8 @@
       "prompt": {
         "ar": "كم مدة المسح للمسافر؟",
         "en": "How long may a traveller wipe?",
-        "tl": "Gaano katagal maaaring magpahid ang manlalakbay?"
+        "tl": "Gaano katagal maaaring magpahid ang manlalakbay?",
+        "ur": "مسافر کے لیے مسح کی مدت کتنی ہے؟"
       },
       "options": [
         {
@@ -388,7 +423,8 @@
           "text": {
             "ar": "يوم وليلة (24 ساعة)",
             "en": "One day and one night (24 hours)",
-            "tl": "Isang araw at gabi (24 na oras)"
+            "tl": "Isang araw at gabi (24 na oras)",
+            "ur": "ایک دن اور ایک رات (24 گھنٹے)"
           }
         },
         {
@@ -396,7 +432,8 @@
           "text": {
             "ar": "ثلاثة أيام بلياليها (72 ساعة)",
             "en": "Three days and three nights (72 hours)",
-            "tl": "Tatlong araw at gabi (72 oras)"
+            "tl": "Tatlong araw at gabi (72 oras)",
+            "ur": "تین دن اور تین رات (72 گھنٹے)"
           }
         },
         {
@@ -404,7 +441,8 @@
           "text": {
             "ar": "سبعة أيام",
             "en": "Seven days",
-            "tl": "Pitong araw"
+            "tl": "Pitong araw",
+            "ur": "سات دن"
           }
         }
       ],
@@ -422,7 +460,8 @@
       "prompt": {
         "ar": "رتّب صفة المسح",
         "en": "Put the way of wiping in order",
-        "tl": "Isaayos ang paraan ng pagpahid"
+        "tl": "Isaayos ang paraan ng pagpahid",
+        "ur": "مسح کے طریقے کو ترتیب دیں"
       },
       "items": [
         {
@@ -430,7 +469,8 @@
           "text": {
             "ar": "تُمسح اليمنى باليمنى واليسرى باليسرى",
             "en": "The right foot with the right hand, the left foot with the left hand",
-            "tl": "Kanang kamay para sa kanang paa, kaliwang kamay para sa kaliwang paa"
+            "tl": "Kanang kamay para sa kanang paa, kaliwang kamay para sa kaliwang paa",
+            "ur": "دائیں قدم کا دائیں ہاتھ سے اور بائیں قدم کا بائیں ہاتھ سے مسح"
           }
         },
         {
@@ -438,7 +478,8 @@
           "text": {
             "ar": "تُمرّر اليد على ظاهر القدم من أطراف الأصابع إلى أول الساق",
             "en": "Pass your hand over the foot, from the toes to the shin",
-            "tl": "Ipahid ang kamay sa ibabaw ng paa mula sa mga daliri hanggang sa bukung-bukong"
+            "tl": "Ipahid ang kamay sa ibabaw ng paa mula sa mga daliri hanggang sa bukung-bukong",
+            "ur": "ہاتھ کو قدم کے ظاہری حصے پر انگلیوں کے کناروں سے پنڈلی کے آغاز تک پھیرنا"
           }
         },
         {
@@ -446,7 +487,8 @@
           "text": {
             "ar": "تُبلّ اليدان",
             "en": "Get your hands wet",
-            "tl": "Basain ang mga kamay ng tubig"
+            "tl": "Basain ang mga kamay ng tubig",
+            "ur": "دونوں ہاتھوں کو بھگونا"
           }
         }
       ],
@@ -468,7 +510,8 @@
       "prompt": {
         "ar": "تُمسح القدم اليمنى:",
         "en": "The right foot is wiped:",
-        "tl": "Ang kanang paa ay pinapahiran:"
+        "tl": "Ang kanang paa ay pinapahiran:",
+        "ur": "دائیں قدم کا مسح کیا جاتا ہے:"
       },
       "options": [
         {
@@ -476,7 +519,8 @@
           "text": {
             "ar": "باليد اليمنى",
             "en": "with the right hand",
-            "tl": "gamit ang kanang kamay"
+            "tl": "gamit ang kanang kamay",
+            "ur": "دائیں ہاتھ سے"
           }
         },
         {
@@ -484,7 +528,8 @@
           "text": {
             "ar": "باليد اليسرى",
             "en": "with the left hand",
-            "tl": "gamit ang kaliwang kamay"
+            "tl": "gamit ang kaliwang kamay",
+            "ur": "بائیں ہاتھ سے"
           }
         },
         {
@@ -492,7 +537,8 @@
           "text": {
             "ar": "بالرجل الأخرى",
             "en": "With the other foot",
-            "tl": "Gamit ang kabilang paa"
+            "tl": "Gamit ang kabilang paa",
+            "ur": "دوسرے پیر سے"
           }
         }
       ],
@@ -510,7 +556,8 @@
       "prompt": {
         "ar": "مما يبطل المسح:",
         "en": "Among what makes the wiping invalid:",
-        "tl": "Kabilang sa nakakawala ng bisa ng pagpunas:"
+        "tl": "Kabilang sa nakakawala ng bisa ng pagpunas:",
+        "ur": "مسح کو باطل کرنے والی چیزوں میں سے:"
       },
       "options": [
         {
@@ -518,7 +565,8 @@
           "text": {
             "ar": "بلّ اليدين",
             "en": "Getting the hands wet",
-            "tl": "Ang pagbasa ng mga kamay"
+            "tl": "Ang pagbasa ng mga kamay",
+            "ur": "ہاتھوں کو بھگونا"
           }
         },
         {
@@ -526,7 +574,8 @@
           "text": {
             "ar": "انتهاء مدة المسح",
             "en": "The end of the time limit for wiping",
-            "tl": "Kapag natapos na ang tagal ng pagpunas"
+            "tl": "Kapag natapos na ang tagal ng pagpunas",
+            "ur": "مسح کی مدت کا ختم ہو جانا"
           }
         },
         {
@@ -534,7 +583,8 @@
           "text": {
             "ar": "المشي بهما",
             "en": "Walking in them",
-            "tl": "Paglakad habang suot ang mga ito"
+            "tl": "Paglakad habang suot ang mga ito",
+            "ur": "موزے پہن کر چلنا"
           }
         }
       ],
@@ -552,7 +602,8 @@
       "prompt": {
         "ar": "إذا وجب على الماسح الغسل:",
         "en": "If ghusl becomes obligatory on the person who wiped:",
-        "tl": "Kapag naging obligado ang paligo sa nagpahid:"
+        "tl": "Kapag naging obligado ang paligo sa nagpahid:",
+        "ur": "اگر مسح کرنے والے پر غسل واجب ہو جائے:"
       },
       "options": [
         {
@@ -560,7 +611,8 @@
           "text": {
             "ar": "بقي المسح صحيحًا",
             "en": "the wiping stays valid",
-            "tl": "may bisa pa rin ang pagpahid"
+            "tl": "may bisa pa rin ang pagpahid",
+            "ur": "مسح باقی رہتا ہے"
           }
         },
         {
@@ -568,7 +620,8 @@
           "text": {
             "ar": "يمسح على الخفين بدل الغسل",
             "en": "He wipes over the khuffs instead of ghusl",
-            "tl": "Magpupunas siya sa khuff sa halip na maligo"
+            "tl": "Magpupunas siya sa khuff sa halip na maligo",
+            "ur": "غسل کے بجائے موزوں پر مسح کر لے"
           }
         },
         {
@@ -576,7 +629,8 @@
           "text": {
             "ar": "بطل المسح",
             "en": "the wiping is invalid",
-            "tl": "nawawalan ng bisa ang pagpahid"
+            "tl": "nawawalan ng bisa ang pagpahid",
+            "ur": "مسح باطل ہو جاتا ہے"
           }
         }
       ],
@@ -605,6 +659,34 @@
       "from": "1 na magiging obligado ang paligo.",
       "to": "1 Ang anumang nag-oobliga ng wudhu o paligo.",
       "why": "decision 2026-10-06 (2): the printed Arabic edition is the reference (what requires wudu or ghusl); AUTHORED Tagalog wording"
+    },
+    {
+      "card": "u5-l1-c1",
+      "lang": "ur",
+      "from": "دونوں پاؤں پاک ہوں",
+      "to": "دونوں موزے پاک ہوں",
+      "why": "decision 2026-10-06 (2): the printed Arabic edition is the reference: the Urdu edition says the feet must be pure; the Arabic says the khuffs or socks («أن يكونا طاهرين»)"
+    },
+    {
+      "card": "u5-l1-c2",
+      "lang": "ur",
+      "from": "خف› سے مراد",
+      "to": "لفظ (خف) سے مراد",
+      "why": "a broken quotation mark in the Urdu edition written as in the next line «لفظ (جورب)»"
+    },
+    {
+      "card": "u5-l1-c6",
+      "lang": "ur",
+      "from": "",
+      "to": "وضو یا ",
+      "why": "decision 2026-10-06 (2): the printed Arabic edition is the reference: the Urdu edition says only what requires ghusl; the Arabic says what requires wudu or ghusl («ما يوجب الوضوء أو الغسل»), as decided for Filipino; AUTHORED"
+    },
+    {
+      "card": "u5-l1-c7",
+      "lang": "ur",
+      "from": "",
+      "to": "اس سبق کے بعض مسائل میں علما کے درمیان اختلاف ہے، اور یہاں جو بیان ہوا ہے وہ ان کے معتبر اقوال میں سے ایک ہے۔ ان کی تفصیلات اپنے رہنما (مینٹر) کے ساتھ سیکھیں۔",
+      "why": "decision 2026-10-06: the madhhab note (edits.py NOTES), not in the Urdu edition; translated from the Arabic edition for Rafeeq (AUTHORED)"
     }
   ]
 }

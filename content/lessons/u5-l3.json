@@ -5,7 +5,8 @@
   "title": {
     "ar": "التيمم",
     "en": "Tayammum (Dry Purification)",
-    "tl": "Ang Tayammum"
+    "tl": "Ang Tayammum",
+    "ur": "تیمم"
   },
   "source": {
     "site_section": "التيمم (intro + tab9_1, tab9_2)",
@@ -17,7 +18,8 @@
   "review_status": {
     "ar": "in_review",
     "en": "in_review",
-    "tl": "in_review"
+    "tl": "in_review",
+    "ur": "in_review"
   },
   "cards": [
     {
@@ -26,7 +28,8 @@
       "text": {
         "ar": "إذا لم يجد المسلم الماء الذي يتطهر به أو لم يستطع استعمال الماء لمرض ونحوه وخشي أن يفوته وقت الصلاة فإنه يتيمم بالتراب.",
         "en": "If the Muslim cannot find water to use for purification, or if he is unable to use water because of an illness or the like, and he fears that he might miss performing the prayer on time, then he may make Tayammum with sand or dust.",
-        "tl": "Sa panahon na walang mahanap na tubig ang isang muslim upang gamitin sa pagwu-wudhu o paglilinis, o hindi kaya’y wala siyang kakayahan upang gamitin ang tubig sanhi ng sakit o iba pang dahilan at siya ay nangangamba na mawala ang oras ng salah, pinapahintulutan sa kanya ang tayammum gamit ang lupa."
+        "tl": "Sa panahon na walang mahanap na tubig ang isang muslim upang gamitin sa pagwu-wudhu o paglilinis, o hindi kaya’y wala siyang kakayahan upang gamitin ang tubig sanhi ng sakit o iba pang dahilan at siya ay nangangamba na mawala ang oras ng salah, pinapahintulutan sa kanya ang tayammum gamit ang lupa.",
+        "ur": "جب کسی کو طہارت حاصل کرنے کے لیے پانی نہ مل سکے یا بیماری وغیرہ کی وجہ سے پانی استعمال نہ کر سکے اور نماز کا وقت نکل جانے کا خوف ہو تو مٹی سے تیمم کرے گا۔"
       },
       "image_url": null,
       "quran": null,
@@ -38,7 +41,8 @@
       "text": {
         "ar": "وصفة ذلك أن يضرب بيديه ضربة واحدة ثم يمسح بهما وجهه وكفيه فقط. ويُشترط أن يكونَ الترابُ طاهرًا.",
         "en": "Tayammum is achieved by striking the soil with the hands once then wiping his face and hands up to the wrist, provided that the dust or the soil is pure.",
-        "tl": "Ang pamamaraan ng pag-tayammum ay sa pamamagitan ng pagdampi sa lupa ng mga kamay nang isang beses at punasan ang mukha at mga kamay, sa kondisyon na ang alikabok o lupa ay malinis."
+        "tl": "Ang pamamaraan ng pag-tayammum ay sa pamamagitan ng pagdampi sa lupa ng mga kamay nang isang beses at punasan ang mukha at mga kamay, sa kondisyon na ang alikabok o lupa ay malinis.",
+        "ur": "اس کا طریقہ یہ ہے کہ دونوں ہاتھوں کو ایک بار مٹی پر مارے اور پھر ان سے اپنے چہرے اور دونوں ہتھیلیوں کا مسح کرے۔ مسح کرنے کے لیے مٹی کا پاک ہونا ضروری ہے۔"
       },
       "image_url": null,
       "quran": null,
@@ -50,7 +54,8 @@
       "text": {
         "ar": "يبطل التيمم بهذه الأمور:\n1- يَبطُل التيمُّمُ بما يَبطُلُ به الوضوءُ.\n2- إذا وُجد الماء قبل البدء في العبادة التي تم التيمم لها.",
         "en": "Tayammum is nullified by:\n1- Whatever nullifies ablution also nullifies Tayammum.\n2- If water is found before starting the worship for which the Tayammum was made.",
-        "tl": "Mga bagay na mawawalan ng bisa ang Tayammum:\n1 Mawawalan ng bisa ang tayammum sa mga bagay na makakasira sa wudhu.\n2 Kapag nakahanap ng tubig bago simulan ang pagsamba kung saan ginawa ang tayammum."
+        "tl": "Mga bagay na mawawalan ng bisa ang Tayammum:\n1 Mawawalan ng bisa ang tayammum sa mga bagay na makakasira sa wudhu.\n2 Kapag nakahanap ng tubig bago simulan ang pagsamba kung saan ginawa ang tayammum.",
+        "ur": "ان باتوں سے تیمم باطل ہو جاتا ہے:\n1. تیمم ان تمام چیزوں سے باطل ہو جاتا ہے جن سے وضو باطل ہوتا ہے۔\n2. جب اس عبادت کو شروع کرنے سے پہلے، جس کے لیے تیمم کیا گیا تھا، پانی مل جائے یا پانی کے استعمال کی قدرت حاصل ہو جائے۔"
       },
       "image_url": null,
       "quran": null,
@@ -62,7 +67,8 @@
       "text": {
         "ar": "وفي بعض مسائل هذا الدرس خلاف بين العلماء، وما ذُكر هنا قولٌ معتبر من أقوالهم، فتعلّم تفاصيلها مع مرشدك.",
         "en": "Scholars differ on some points in this lesson; what is given here is one recognised view among theirs. Learn the details with your mentor.",
-        "tl": "May pagkakaiba ng pananaw ang mga iskolar sa ilang punto ng araling ito; ang nakasaad dito ay isa sa kanilang kinikilalang pananaw. Pag-aralan ang mga detalye kasama ang iyong mentor."
+        "tl": "May pagkakaiba ng pananaw ang mga iskolar sa ilang punto ng araling ito; ang nakasaad dito ay isa sa kanilang kinikilalang pananaw. Pag-aralan ang mga detalye kasama ang iyong mentor.",
+        "ur": "اس سبق کے بعض مسائل میں علما کے درمیان اختلاف ہے، اور یہاں جو بیان ہوا ہے وہ ان کے معتبر اقوال میں سے ایک ہے۔ ان کی تفصیلات اپنے رہنما (مینٹر) کے ساتھ سیکھیں۔"
       },
       "image_url": null,
       "quran": null,
@@ -77,12 +83,14 @@
       "text": {
         "ar": "يعرف متى يتيمم المسلم",
         "en": "Knows when a Muslim makes tayammum",
-        "tl": "Alam kung kailan nagta-tayammum ang Muslim"
+        "tl": "Alam kung kailan nagta-tayammum ang Muslim",
+        "ur": "جانتا ہے کہ مسلمان کب تیمم کرتا ہے"
       },
       "label": {
         "ar": "متى يتيمم المسلم",
         "en": "When to do tayammum",
-        "tl": "Kailan gagawin ang tayammum"
+        "tl": "Kailan gagawin ang tayammum",
+        "ur": "تیمم کب کیا جاتا ہے"
       },
       "cards": [
         "u5-l3-c1"
@@ -94,12 +102,14 @@
       "text": {
         "ar": "يصف صفة التيمم",
         "en": "Describes how tayammum is done",
-        "tl": "Nailalarawan ang paraan ng tayammum"
+        "tl": "Nailalarawan ang paraan ng tayammum",
+        "ur": "تیمم کا طریقہ بیان کرتا ہے"
       },
       "label": {
         "ar": "صفة التيمم",
         "en": "How to do tayammum",
-        "tl": "Kung paano gawin ang tayammum"
+        "tl": "Kung paano gawin ang tayammum",
+        "ur": "تیمم کا طریقہ"
       },
       "cards": [
         "u5-l3-c2"
@@ -111,12 +121,14 @@
       "text": {
         "ar": "يعرف مبطلات التيمم",
         "en": "Knows what invalidates tayammum",
-        "tl": "Alam ang nakasisira sa tayammum"
+        "tl": "Alam ang nakasisira sa tayammum",
+        "ur": "جانتا ہے کہ تیمم کن چیزوں سے باطل ہوتا ہے"
       },
       "label": {
         "ar": "ما يبطل التيمم",
         "en": "What breaks tayammum",
-        "tl": "Ang nakakasira sa tayammum"
+        "tl": "Ang nakakasira sa tayammum",
+        "ur": "تیمم کو باطل کرنے والی چیزیں"
       },
       "cards": [
         "u5-l3-c3"
@@ -137,7 +149,8 @@
       "prompt": {
         "ar": "متى يتيمم المسلم؟",
         "en": "When does a Muslim make tayammum?",
-        "tl": "Kailan nagta-tayammum ang isang Muslim?"
+        "tl": "Kailan nagta-tayammum ang isang Muslim?",
+        "ur": "مسلمان کب تیمم کرتا ہے؟"
       },
       "options": [
         {
@@ -145,7 +158,8 @@
           "text": {
             "ar": "إذا لم يجد الماء أو لم يستطع استعماله لمرض ونحوه، وخشي فوات وقت الصلاة",
             "en": "when he cannot find water or cannot use it because of illness or the like, and fears missing the prayer time",
-            "tl": "kapag walang mahanap na tubig o hindi magamit dahil sa sakit, at nangangamba na mawala ang oras ng salah"
+            "tl": "kapag walang mahanap na tubig o hindi magamit dahil sa sakit, at nangangamba na mawala ang oras ng salah",
+            "ur": "جب پانی نہ ملے یا بیماری وغیرہ کی وجہ سے استعمال نہ کر سکے، اور نماز کا وقت نکل جانے کا خوف ہو"
           }
         },
         {
@@ -153,7 +167,8 @@
           "text": {
             "ar": "إذا وجد الماء واستطاع استعماله",
             "en": "when he has water and is able to use it",
-            "tl": "kapag may tubig at kaya itong gamitin"
+            "tl": "kapag may tubig at kaya itong gamitin",
+            "ur": "جب پانی ہو اور اسے استعمال کر سکے"
           }
         },
         {
@@ -161,7 +176,8 @@
           "text": {
             "ar": "إذا أراد أن يصلي بسرعة",
             "en": "When he wants to pray quickly",
-            "tl": "Kapag nais niyang magdasal nang mabilis"
+            "tl": "Kapag nais niyang magdasal nang mabilis",
+            "ur": "جب جلدی نماز پڑھنا چاہے"
           }
         }
       ],
@@ -179,7 +195,8 @@
       "prompt": {
         "ar": "بماذا يتيمم المسلم؟",
         "en": "With what is tayammum made?",
-        "tl": "Gamit ang ano ang tayammum?"
+        "tl": "Gamit ang ano ang tayammum?",
+        "ur": "تیمم کس چیز سے کیا جاتا ہے؟"
       },
       "options": [
         {
@@ -187,7 +204,8 @@
           "text": {
             "ar": "بالماء",
             "en": "With water",
-            "tl": "Gamit ang tubig"
+            "tl": "Gamit ang tubig",
+            "ur": "پانی سے"
           }
         },
         {
@@ -195,7 +213,8 @@
           "text": {
             "ar": "بالتراب",
             "en": "With sand or dust (earth)",
-            "tl": "Gamit ang lupa"
+            "tl": "Gamit ang lupa",
+            "ur": "مٹی سے"
           }
         },
         {
@@ -203,7 +222,8 @@
           "text": {
             "ar": "بالزيت",
             "en": "With oil",
-            "tl": "Gamit ang langis"
+            "tl": "Gamit ang langis",
+            "ur": "تیل سے"
           }
         }
       ],
@@ -221,7 +241,8 @@
       "prompt": {
         "ar": "ماذا يمسح المتيمم؟",
         "en": "What does one wipe in tayammum?",
-        "tl": "Ano ang pinupunasan sa tayammum?"
+        "tl": "Ano ang pinupunasan sa tayammum?",
+        "ur": "تیمم میں کن اعضا کا مسح کیا جاتا ہے؟"
       },
       "options": [
         {
@@ -229,7 +250,8 @@
           "text": {
             "ar": "الرأس والرجلين",
             "en": "The head and the feet",
-            "tl": "Ang ulo at mga paa"
+            "tl": "Ang ulo at mga paa",
+            "ur": "سر اور دونوں پیر"
           }
         },
         {
@@ -237,7 +259,8 @@
           "text": {
             "ar": "الظهر والبطن",
             "en": "The back and the stomach",
-            "tl": "Ang likod at ang tiyan"
+            "tl": "Ang likod at ang tiyan",
+            "ur": "پیٹھ اور پیٹ"
           }
         },
         {
@@ -245,7 +268,8 @@
           "text": {
             "ar": "الوجه والكفين",
             "en": "The face and the hands",
-            "tl": "Ang mukha at mga kamay"
+            "tl": "Ang mukha at mga kamay",
+            "ur": "چہرہ اور دونوں ہتھیلیاں"
           }
         }
       ],
@@ -263,7 +287,8 @@
       "prompt": {
         "ar": "يُشترط في التراب الذي يُتيمم به:",
         "en": "The earth used for tayammum must be:",
-        "tl": "Ang lupang ginagamit sa tayammum ay dapat:"
+        "tl": "Ang lupang ginagamit sa tayammum ay dapat:",
+        "ur": "تیمم کی مٹی کے لیے شرط ہے کہ:"
       },
       "options": [
         {
@@ -271,7 +296,8 @@
           "text": {
             "ar": "أن يكون طاهرًا",
             "en": "pure",
-            "tl": "malinis"
+            "tl": "malinis",
+            "ur": "وہ پاک ہو"
           }
         },
         {
@@ -279,7 +305,8 @@
           "text": {
             "ar": "أن يكون مبلولًا بالماء",
             "en": "wet with water",
-            "tl": "basa ng tubig"
+            "tl": "basa ng tubig",
+            "ur": "وہ پانی سے بھیگی ہو"
           }
         },
         {
@@ -287,7 +314,8 @@
           "text": {
             "ar": "أن يكون من بلد معين",
             "en": "That it comes from a certain land",
-            "tl": "Na ito ay mula sa isang tiyak na lugar"
+            "tl": "Na ito ay mula sa isang tiyak na lugar",
+            "ur": "وہ کسی خاص ملک کی ہو"
           }
         }
       ],
@@ -305,7 +333,8 @@
       "prompt": {
         "ar": "يبطل التيمم:",
         "en": "Tayammum is invalidated:",
-        "tl": "Nawawalan ng bisa ang tayammum:"
+        "tl": "Nawawalan ng bisa ang tayammum:",
+        "ur": "تیمم باطل ہو جاتا ہے:"
       },
       "options": [
         {
@@ -313,7 +342,8 @@
           "text": {
             "ar": "بمسح الوجه والكفين",
             "en": "by wiping the face and hands",
-            "tl": "sa pagpunas ng mukha at kamay"
+            "tl": "sa pagpunas ng mukha at kamay",
+            "ur": "چہرے اور ہتھیلیوں کا مسح کرنے سے"
           }
         },
         {
@@ -321,7 +351,8 @@
           "text": {
             "ar": "بما يبطل به الوضوء، وإذا وُجد الماء قبل البدء في العبادة",
             "en": "by whatever invalidates wudu, and if water is found before starting the worship",
-            "tl": "sa mga bagay na nakasisira sa wudhu, at kapag nakahanap ng tubig bago simulan ang pagsamba"
+            "tl": "sa mga bagay na nakasisira sa wudhu, at kapag nakahanap ng tubig bago simulan ang pagsamba",
+            "ur": "ان چیزوں سے جن سے وضو باطل ہوتا ہے، اور جب عبادت شروع کرنے سے پہلے پانی مل جائے"
           }
         },
         {
@@ -329,7 +360,8 @@
           "text": {
             "ar": "بمرور ساعة عليه",
             "en": "When an hour has passed",
-            "tl": "Pagkalipas ng isang oras"
+            "tl": "Pagkalipas ng isang oras",
+            "ur": "ایک گھنٹہ گزر جانے سے"
           }
         }
       ],
@@ -347,7 +379,8 @@
       "prompt": {
         "ar": "إذا وجد المتيمم الماء قبل البدء في العبادة التي تيمم لها:",
         "en": "If water is found before starting the worship for which tayammum was made:",
-        "tl": "Kapag nakahanap ng tubig bago simulan ang pagsamba kung saan ginawa ang tayammum:"
+        "tl": "Kapag nakahanap ng tubig bago simulan ang pagsamba kung saan ginawa ang tayammum:",
+        "ur": "اگر تیمم کرنے والے کو اس عبادت کو شروع کرنے سے پہلے پانی مل جائے جس کے لیے تیمم کیا تھا:"
       },
       "options": [
         {
@@ -355,7 +388,8 @@
           "text": {
             "ar": "بقي تيممه صحيحًا",
             "en": "the tayammum stays valid",
-            "tl": "may bisa pa rin ang tayammum"
+            "tl": "may bisa pa rin ang tayammum",
+            "ur": "اس کا تیمم باقی رہتا ہے"
           }
         },
         {
@@ -363,7 +397,8 @@
           "text": {
             "ar": "يصلي بالتيمم ثم يتوضأ",
             "en": "He prays with tayammum, then makes wudu",
-            "tl": "Magdarasal siya sa tayammum at saka magwudhu"
+            "tl": "Magdarasal siya sa tayammum at saka magwudhu",
+            "ur": "تیمم سے نماز پڑھے، پھر وضو کرے"
           }
         },
         {
@@ -371,7 +406,8 @@
           "text": {
             "ar": "بطل تيممه",
             "en": "the tayammum is invalid",
-            "tl": "nawawalan ng bisa ang tayammum"
+            "tl": "nawawalan ng bisa ang tayammum",
+            "ur": "اس کا تیمم باطل ہو جاتا ہے"
           }
         }
       ],
@@ -379,5 +415,14 @@
     }
   ],
   "dropped": [],
-  "notes": "Section «التيمم». The English (and Filipino) says the hands are wiped \"up to the wrist\"; the Arabic says «وكفيه فقط»; exercises say \"face and hands\" only. The number of strikes is taught on the card (one) but not tested against another number, since scholars differ on it."
+  "notes": "Section «التيمم». The English (and Filipino) says the hands are wiped \"up to the wrist\"; the Arabic says «وكفيه فقط»; exercises say \"face and hands\" only. The number of strikes is taught on the card (one) but not tested against another number, since scholars differ on it.",
+  "edited": [
+    {
+      "card": "u5-l3-c4",
+      "lang": "ur",
+      "from": "",
+      "to": "اس سبق کے بعض مسائل میں علما کے درمیان اختلاف ہے، اور یہاں جو بیان ہوا ہے وہ ان کے معتبر اقوال میں سے ایک ہے۔ ان کی تفصیلات اپنے رہنما (مینٹر) کے ساتھ سیکھیں۔",
+      "why": "decision 2026-10-06: the madhhab note (edits.py NOTES), not in the Urdu edition; translated from the Arabic edition for Rafeeq (AUTHORED)"
+    }
+  ]
 }

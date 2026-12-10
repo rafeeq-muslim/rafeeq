@@ -116,17 +116,20 @@
     "title": {
       "ar": "أتطهّر",
       "en": "I Purify Myself",
-      "tl": "Naglilinis Ako (Taharah)"
+      "tl": "Naglilinis Ako (Taharah)",
+      "ur": "میں پاکی حاصل کرتا ہوں"
     },
     "badge_name": {
       "ar": "أكملت وحدة أتطهّر",
       "en": "Completed I Purify Myself",
-      "tl": "Natapos ang Naglilinis Ako (Taharah)"
+      "tl": "Natapos ang Naglilinis Ako (Taharah)",
+      "ur": "میں پاکی حاصل کرتا ہوں مکمل کر لیا"
     },
     "source_credit": {
       "ar": "دروس هذه الوحدة من كتاب «المختصر المفيد للمسلم الجديد» لمحمد بن الشيبة الشهري، من الموقع الرسمي للكتاب newmuslimguideline.com.",
       "en": "The lessons in this unit are from the book New Muslim Guideline by Muhammad al-Shehri, from the book’s official site newmuslimguideline.com.",
-      "tl": "Ang mga aralin sa yunit na ito ay mula sa aklat na Patnubay Para Sa Bagong Muslim ni Muhammad Ash-Shahrīy, mula sa opisyal na website ng aklat, newmuslimguideline.com."
+      "tl": "Ang mga aralin sa yunit na ito ay mula sa aklat na Patnubay Para Sa Bagong Muslim ni Muhammad Ash-Shahrīy, mula sa opisyal na website ng aklat, newmuslimguideline.com.",
+      "ur": "اس یونٹ کے اسباق محمد بن الشیبہ الشہری کی کتاب «المختصر المفید للمسلم الجدید» کے اردو ایڈیشن سے ہیں، جو کتاب کی سرکاری ویب سائٹ newmuslimguideline.com پر ہے۔"
     },
     "lessons": [
       "u5-l1",
